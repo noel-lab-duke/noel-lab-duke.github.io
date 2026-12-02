@@ -14,11 +14,8 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
 - Python scripts need only PyYAML (`scripts/requirements.txt`).
 
 ## Previews before launch
-- Private preview: `.github/workflows/preview.yml` deploys to Cloudflare Pages project
-  `noel-lab-preview` (guarded by Cloudflare Access, Duke emails) on every push. It needs
-  secrets CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID and variable PREVIEW_ACCESS_READY=true
-  (set only once Access protects noel-lab-preview.pages.dev and *.noel-lab-preview.pages.dev).
-  `_config.preview.yml` adds noindex + a "Preview" ribbon. Delete both after launch.
+- A Cloudflare Pages + Access private preview was built and then dropped (2026-12-02): the user
+  found the setup too complicated and chose to launch publicly instead.
 - `.devcontainer/devcontainer.json` (Ruby 3.3 dev-container image) lets members preview in
   Codespaces: gems install on create, `jekyll serve` on port 4000 starts on attach. Not tested
   in a real codespace from here (no Docker on this machine).
@@ -61,13 +58,8 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
   from the old Drupal site's Quantum Computation banner with no credit; who took it is unknown.
   Confirm with Crystal it's the lab's own image.
 - Hosted at github.com/noel-lab-duke/noel-lab-duke.github.io (org created by Joseph 2026-12-02, free plan) → https://noel-lab-duke.github.io. Goal: point noellab.pratt.duke.edu at it (needs Pratt IT DNS change).
-- **Not public yet (user's request, 2026-12-02):** the repo is private, Pages is off and the
-  "Update and deploy site" workflow is disabled (a private repo can't host Pages on the free
-  plan, so deploy runs would just fail). To launch:
-  `gh repo edit noel-lab-duke/noel-lab-duke.github.io --visibility public --accept-visibility-change-consequences`,
-  `gh api -X POST repos/noel-lab-duke/noel-lab-duke.github.io/pages -f build_type=workflow`,
-  `gh workflow enable "Update and deploy site" -R noel-lab-duke/noel-lab-duke.github.io`, then
-  `gh workflow run "Update and deploy site" -R noel-lab-duke/noel-lab-duke.github.io`.
-  GitHub refuses to switch off Pages directly for an <org>.github.io repo; going private does it.
+- **Public since 2026-12-02** (user's call). To take it offline again: make the repo private
+  (GitHub refuses to switch off Pages directly for an <org>.github.io repo) and disable the
+  "Update and deploy site" workflow.
 - Contact page "Joining the lab" text is a draft written by Claude; Crystal should approve it.
 - Google Scholar profile id for Crystal not known yet (Scholar blocks scripted lookups).

@@ -73,14 +73,11 @@ Either way, Scholar entries are merged with the other sources like everything el
 
 ## Previewing the site
 
-### The private preview link (easiest)
+### Just edit on github.com
 
-Until the site launches, every change pushed to `main` is published within a minute or two to
-a private preview at **https://noel-lab-preview.pages.dev**. Open it, enter your Duke email, and
-type the code Cloudflare emails you. To change something, open the file here on github.com,
-click the pencil icon, edit, and **Commit changes**; then refresh the preview a minute later.
-
-(Setup notes for maintainers are at the top of `.github/workflows/preview.yml`.)
+You don't need a preview for small changes: open the file on github.com, click the pencil
+icon, edit, and **Commit changes**. The live site updates a minute or two later (watch the
+**Actions** tab).
 
 ### In your browser, with live editing: GitHub Codespaces
 
