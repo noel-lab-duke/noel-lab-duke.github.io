@@ -5,10 +5,23 @@
 #
 #   - image: /images/gallery/2027-01-lab-dinner.jpg   (or any image already on the site)
 #     caption: "Lab dinner after the winter group meeting."
-#     date: 2027-01-15
+#     date: 2027-01-15        (optional; undated photos go at the end)
 #     album: Lab life        # Lab life | Conferences | In the lab (or a new one)
 #
 # Photos can be any size; ~1600 px on the long side is plenty.
+
+- image: /images/gallery/lab-camping-outing.webp
+  caption: "Lab camping outing"
+  album: Lab life
+
+- image: /images/gallery/congrats-on-the-ions.webp
+  caption: "Congrats on the ions!"
+  album: Lab life
+
+- image: /images/gallery/2024-09-first-surface-trap-ions.webp
+  caption: "First surface trap ions"
+  date: 2024-09-11
+  album: In the lab
 
 - image: /images/gallery/2026-10-les-houches-school.webp
   caption: "Joseph at the Les Houches school on measurement and dissipation in cold atomic systems."
