@@ -77,9 +77,9 @@ Either way, Scholar entries are merged with the other sources like everything el
 
 1. On the repo's page on github.com, click the green **Code** button → **Codespaces** →
    **Create codespace on main**.
-2. Wait a few minutes the first time while it installs everything. The site then opens in a
-   new browser tab (if it doesn't, open the **Ports** tab at the bottom and click the globe
-   next to port 4000). Only you can see this preview.
+2. Wait a few minutes the first time while it installs everything. When the site is ready, a
+   notification in the corner offers **Open in Browser**; click it. (Or open the **Ports** tab
+   at the bottom and click the globe icon next to port 4000.) Only you can see this preview.
 3. Edit files in the codespace's file list, save, and refresh the preview tab. To keep your
    changes, commit them from the **Source Control** panel (the branch icon on the left).
 4. When you're done, stop the codespace at [github.com/codespaces](https://github.com/codespaces)

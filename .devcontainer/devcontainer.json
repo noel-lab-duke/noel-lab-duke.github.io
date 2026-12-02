@@ -1,8 +1,10 @@
 // Preview the site in GitHub Codespaces (or VS Code's "Dev Containers").
 //
 // On github.com: Code > Codespaces > Create codespace on main. The first start takes a few
-// minutes while Ruby gems install; then the site starts on port 4000 and opens in a new
-// browser tab that only you can see. Edit files and refresh the tab to see changes.
+// minutes while Ruby gems install; then the site starts on port 4000 and a notification
+// offers "Open in Browser" (or use the Ports tab: the globe icon next to port 4000).
+// Only you can see the preview. Edit files and refresh the tab to see changes.
+// ("notify" rather than "openBrowser": browsers block tabs opened without a click.)
 // When you're done, stop the codespace (github.com/codespaces) so it doesn't use up
 // your free hours.
 {
@@ -21,7 +23,7 @@
   "portsAttributes": {
     "4000": {
       "label": "Site preview",
-      "onAutoForward": "openBrowser"
+      "onAutoForward": "notify"
     }
   },
 
