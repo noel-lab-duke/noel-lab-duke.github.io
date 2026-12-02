@@ -20,4 +20,6 @@ title: Postdoctoral Associate
 alumni: true
 order: 40
 orcid: 0000-0001-7863-9726
+now: "HyperLight"
+scholar: https://scholar.google.com/citations?user=cMpx3YEAAAAJ
 ---
