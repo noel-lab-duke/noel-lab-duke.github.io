@@ -39,6 +39,9 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
   cream → cool off-white, no blue italic hero word, no "01—03" numbering. The hero accent is the
   lab's own 27-ion fluorescence strip. Footer has an AI disclosure modeled on Hudson's.
 - Mitch Peaks is a Research Scientist (confirmed by the user).
+- Tab icon (2026-12-02): four glowing trapped ions between two trap electrodes on a navy tile,
+  replacing a plain "N" the user found ugly. `images/site/favicon.svg` plus PNG/ICO versions drawn
+  by `scripts/make_icons.py` (Pillow; no SVG rasterizer on this machine).
 - `other_publications:` in a person's file → `_data/personal_publications.json` (person page
   only, never the lab list). Joseph's Monroe paper (arXiv:2610.09047) lives there by request.
 - Home "Recent highlight" = Debo's holographic-codes paper (arXiv:2607.12047), set via
