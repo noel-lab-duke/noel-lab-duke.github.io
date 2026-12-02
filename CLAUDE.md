@@ -13,6 +13,11 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
   ruby=3.3 compilers make`), gems in `vendor/bundle`.
 - Python scripts need only PyYAML (`scripts/requirements.txt`).
 
+## Previews before launch
+- `.devcontainer/devcontainer.json` (Ruby 3.3 dev-container image) lets members preview in
+  Codespaces: gems install on create, `jekyll serve` on port 4000 starts on attach. Not tested
+  in a real codespace from here (no Docker on this machine).
+
 ## Publications pipeline (scripts/update_publications.py)
 - Listed sources (decide what appears): ORCID 0000-0002-2977-2747, Scholars@Duke widgets API
   (per3373153), Google Scholar (SerpAPI or a BibTeX export; no id configured yet).
@@ -51,5 +56,13 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
   from the old Drupal site's Quantum Computation banner with no credit; who took it is unknown.
   Confirm with Crystal it's the lab's own image.
 - Hosted at github.com/noel-lab-duke/noel-lab-duke.github.io (org created by Joseph 2026-12-02, free plan) → https://noel-lab-duke.github.io. Goal: point noellab.pratt.duke.edu at it (needs Pratt IT DNS change).
+- **Not public yet (user's request, 2026-12-02):** the repo is private, Pages is off and the
+  "Update and deploy site" workflow is disabled (a private repo can't host Pages on the free
+  plan, so deploy runs would just fail). To launch:
+  `gh repo edit noel-lab-duke/noel-lab-duke.github.io --visibility public --accept-visibility-change-consequences`,
+  `gh api -X POST repos/noel-lab-duke/noel-lab-duke.github.io/pages -f build_type=workflow`,
+  `gh workflow enable "Update and deploy site" -R noel-lab-duke/noel-lab-duke.github.io`, then
+  `gh workflow run "Update and deploy site" -R noel-lab-duke/noel-lab-duke.github.io`.
+  GitHub refuses to switch off Pages directly for an <org>.github.io repo; going private does it.
 - Contact page "Joining the lab" text is a draft written by Claude; Crystal should approve it.
 - Google Scholar profile id for Crystal not known yet (Scholar blocks scripted lookups).

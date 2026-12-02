@@ -71,9 +71,27 @@ Google Scholar has no API and blocks automated requests, so it's read in one of 
 
 Either way, Scholar entries are merged with the other sources like everything else.
 
-## Previewing locally (optional)
+## Previewing the site
 
-You only need this for bigger design changes. With Ruby 3.x and Bundler:
+### In your browser (no installs): GitHub Codespaces
+
+1. On the repo's page on github.com, click the green **Code** button → **Codespaces** →
+   **Create codespace on main**.
+2. Wait a few minutes the first time while it installs everything. The site then opens in a
+   new browser tab (if it doesn't, open the **Ports** tab at the bottom and click the globe
+   next to port 4000). Only you can see this preview.
+3. Edit files in the codespace's file list, save, and refresh the preview tab. To keep your
+   changes, commit them from the **Source Control** panel (the branch icon on the left).
+4. When you're done, stop the codespace at [github.com/codespaces](https://github.com/codespaces)
+   (⋯ → Stop codespace). Personal accounts get a free monthly allowance; a stopped codespace
+   doesn't use it up.
+
+Reopening a stopped codespace starts the preview again automatically. The setup lives in
+`.devcontainer/devcontainer.json`.
+
+### On your own computer
+
+With Ruby 3.x and Bundler (on a Mac, the built-in Ruby is too old; use Homebrew or conda):
 
 ```bash
 bundle install

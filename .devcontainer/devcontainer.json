@@ -1,0 +1,36 @@
+// Preview the site in GitHub Codespaces (or VS Code's "Dev Containers").
+//
+// On github.com: Code > Codespaces > Create codespace on main. The first start takes a few
+// minutes while Ruby gems install; then the site starts on port 4000 and opens in a new
+// browser tab that only you can see. Edit files and refresh the tab to see changes.
+// When you're done, stop the codespace (github.com/codespaces) so it doesn't use up
+// your free hours.
+{
+  "name": "Noel Lab website",
+  "image": "mcr.microsoft.com/devcontainers/ruby:3-3.3-bookworm",
+
+  // Install the site's gems once, when the codespace is created.
+  "postCreateCommand": "bundle config set --local path vendor/bundle && bundle install",
+
+  // Start the preview server every time the codespace is opened.
+  "postAttachCommand": {
+    "preview": "bundle exec jekyll serve --port 4000"
+  },
+
+  "forwardPorts": [4000],
+  "portsAttributes": {
+    "4000": {
+      "label": "Site preview",
+      "onAutoForward": "openBrowser"
+    }
+  },
+
+  "customizations": {
+    "vscode": {
+      "extensions": ["redhat.vscode-yaml"]
+    },
+    "codespaces": {
+      "openFiles": ["README.md"]
+    }
+  }
+}
