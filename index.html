@@ -64,10 +64,10 @@ body_class: home
     </div>
     <div class="featured">
       <div>
-        <h3><a href="{{ featured.url }}">{{ featured.title }}</a></h3>
-        {%- if featured.abstract != "" %}<p class="lede">{{ featured.abstract | truncatewords: 60 }}</p>{% endif %}
-        <p class="muted">{{ featured.venue }}</p>
-        <a class="arrow-link" href="{{ featured.url }}">Read the paper</a>
+        <h3><a href="{{ featured.url | escape }}">{{ featured.title | escape }}</a></h3>
+        {%- if featured.abstract != "" %}<p class="lede">{{ featured.abstract | truncatewords: 60 | escape }}</p>{% endif %}
+        <p class="muted">{{ featured.venue | escape }}</p>
+        <a class="arrow-link" href="{{ featured.url | escape }}">Read the paper</a>
       </div>
       {%- if featured.image %}
       <div class="featured-img"><img src="{{ featured.image | relative_url }}" alt="{{ featured.image_alt | default: 'Figure from the paper' }}" loading="lazy"></div>
@@ -80,22 +80,22 @@ body_class: home
 <section class="section">
   <div class="wrap two-col">
     <div>
-      <div class="section-head" style="grid-template-columns:1fr">
+      <div class="section-head single">
         <p class="eyebrow">Recent work</p>
         <h2>Publications</h2>
       </div>
       <ul class="mini-list">
         {%- for p in pubs limit: 5 %}
         <li>
-          <div class="meta">{{ p.year }} · {% if p.type == "preprint" %}Preprint{% else %}{{ p.venue | split: " " | slice: 0, 4 | join: " " | remove: "," }}{% endif %}</div>
-          <h4><a href="{{ p.url }}">{{ p.title }}</a></h4>
+          <div class="meta">{{ p.year }} · {% if p.type == "preprint" %}Preprint{% else %}{{ p.venue | split: " " | slice: 0, 4 | join: " " | remove: "," | escape }}{% endif %}</div>
+          <h4><a href="{{ p.url | escape }}">{{ p.title | escape }}</a></h4>
         </li>
         {%- endfor %}
       </ul>
-      <p style="margin-top:24px"><a class="arrow-link" href="{{ '/publications/' | relative_url }}">All {{ pubs.size }} publications</a></p>
+      <p class="mt"><a class="arrow-link" href="{{ '/publications/' | relative_url }}">All {{ pubs.size }} publications</a></p>
     </div>
     <div>
-      <div class="section-head" style="grid-template-columns:1fr">
+      <div class="section-head single">
         <p class="eyebrow">Lab life</p>
         <h2>News</h2>
       </div>
@@ -107,7 +107,7 @@ body_class: home
         </li>
         {%- endfor %}
       </ul>
-      <p style="margin-top:24px"><a class="arrow-link" href="{{ '/news/' | relative_url }}">All news</a></p>
+      <p class="mt"><a class="arrow-link" href="{{ '/news/' | relative_url }}">All news</a></p>
     </div>
   </div>
 </section>
@@ -119,7 +119,7 @@ body_class: home
         <p class="eyebrow">People</p>
         <h2>Physicists and engineers, side by side</h2>
         <p>Research scientists, PhD students and undergraduates from ECE and Physics, working together at the Duke Quantum Center.</p>
-        <p style="margin-top:24px; display:flex; gap:28px; flex-wrap:wrap">
+        <p class="mt link-row">
           <a class="arrow-link" href="{{ '/people/' | relative_url }}">Meet the lab</a>
           <a class="arrow-link" href="{{ '/talks/' | relative_url }}">Where we've spoken</a>
         </p>

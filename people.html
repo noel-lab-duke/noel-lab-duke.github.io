@@ -20,7 +20,7 @@ description: Members and alumni of the Noel Lab at Duke University.
 
 <div class="wrap">
   {%- if pi %}
-  <section class="section" style="padding-bottom:0">
+  <section class="section pb-0">
     <div class="pi-card">
       <a href="{{ pi.url | relative_url }}"><img src="{{ pi.photo | relative_url }}" alt="Portrait of {{ pi.name }}"></a>
       <div>
@@ -28,7 +28,7 @@ description: Members and alumni of the Noel Lab at Duke University.
         <h2><a class="plain" href="{{ pi.url | relative_url }}">{{ pi.name }}</a></h2>
         <p class="role">{{ pi.title }}</p>
         <p class="subrole">{{ pi.subtitle }}</p>
-        <p style="margin-top:22px"><a class="arrow-link" href="{{ pi.url | relative_url }}">Full profile</a></p>
+        <p class="mt"><a class="arrow-link" href="{{ pi.url | relative_url }}">Full profile</a></p>
       </div>
     </div>
   </section>

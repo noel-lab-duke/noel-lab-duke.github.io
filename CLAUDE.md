@@ -49,6 +49,15 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
 - Avoid "small team" wording (user asked). The AI disclosure deliberately has no "please
   verify" sentence.
 
+## Security (set up 2026-12-02 at the user's request)
+- Repo: ruleset "Protect main" (no deletion, no force-push), secret scanning + push
+  protection, Dependabot alerts + security updates, `.github/dependabot.yml` (monthly, grouped).
+- Code: CSP meta in production builds (no inline styles/scripts allowed: use classes), SRI on
+  jsdelivr scripts and the world-atlas fetch, `| escape` on database-sourced fields,
+  `safe_url()` in the updater keeps only http(s) links.
+- Still the user's to do (needs org owner; token lacks admin:org): everyone turns on 2FA then the
+  org requires it; reduce owners to Joseph + Crystal and give others Write via a "lab" team.
+
 ## Talks map
 - `_data/talks.yml` → `assets/js/talks-map.js` (D3 7.9.0 + topojson-client 3.1.0 + world-atlas
   2.0.2 from jsdelivr). Coordinates come from `_data/geocodes.yml`, filled by

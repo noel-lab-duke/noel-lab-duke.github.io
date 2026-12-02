@@ -10,6 +10,7 @@
   var ALL = JSON.parse(document.getElementById("talks-data").textContent);
   var GEO = JSON.parse(document.getElementById("geo-data").textContent) || {};
   var WORLD_URL = stage.getAttribute("data-world");
+  var WORLD_INTEGRITY = stage.getAttribute("data-world-integrity");
   var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
   ALL.forEach(function (t, i) {
@@ -240,7 +241,7 @@
   });
 
   /* ── boot ─────────────────────────────────────────────── */
-  d3.json(WORLD_URL).then(function (world) {
+  d3.json(WORLD_URL, WORLD_INTEGRITY ? { integrity: WORLD_INTEGRITY, mode: "cors" } : undefined).then(function (world) {
     var countries = topojson.feature(world, world.objects.countries);
     countries.features = countries.features.filter(function (f) { return f.id !== "010"; }); // drop Antarctica
     land = countries;

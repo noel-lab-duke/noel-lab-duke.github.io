@@ -107,6 +107,24 @@ bundle exec jekyll serve
 Then open http://localhost:4000. To refresh publications locally: `pip install pyyaml`, then
 `python scripts/update_publications.py`.
 
+## Security
+
+- Only members of the noel-lab-duke organization can change the site. `main` can't be
+  force-pushed or deleted (repo Settings → Rules), so its history can't be wiped.
+- GitHub secret scanning with push protection is on: a commit containing a password or API key
+  is refused. Never put keys in files; use repository secrets.
+- Dependabot opens a monthly pull request with updates to the GitHub Actions and Ruby gems
+  (`.github/dependabot.yml`), and security fixes as soon as they're known. An owner merges them.
+- Pages tell browsers to load scripts only from this site and cdn.jsdelivr.net, styles only from
+  this site and Google Fonts (a Content-Security-Policy in `_layouts/default.html`, production
+  builds only). Don't add inline `style="…"` or `<script>` code to pages; use `assets/css/site.css`
+  and `assets/js/`.
+- The talks map's outside files carry integrity hashes (`talks.html` and the `data-world-integrity`
+  attribute). If you change a version, update its hash:
+  `curl -s URL | openssl dgst -sha384 -binary | openssl base64 -A` and prefix `sha384-`.
+- Text from publication databases is escaped before it goes on a page, and only http(s) links
+  are kept.
+
 ## How it's put together
 
 - `_layouts/default.html`, `_layouts/person.html` (each person's page), `_includes/` (header,

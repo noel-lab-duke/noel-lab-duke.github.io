@@ -3,6 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- if jekyll.environment == "production" %}
+  {%- comment -%} Browsers only run scripts and load styles, fonts and data from these places. {%- endcomment %}
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cdn.jsdelivr.net; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  {%- endif %}
   {% if page.collection == "people" %}{% assign full_title = page.name | append: " | " | append: site.title %}
   {% elsif page.title and page.url != "/" %}{% assign full_title = page.title | append: " | " | append: site.title %}{% else %}{% assign full_title = site.title | append: " | " | append: site.tagline %}{% endif %}
   <title>{{ full_title }}</title>
@@ -28,6 +33,6 @@
   </main>
   {% include footer.html %}
   <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
-  {% if page.scripts %}{% for s in page.scripts %}<script src="{{ s | relative_url }}" defer></script>{% endfor %}{% endif %}
+  {% if page.scripts %}{% for s in page.scripts %}{% if s.src %}<script src="{{ s.src }}" integrity="{{ s.integrity }}" crossorigin="anonymous" defer></script>{% else %}<script src="{{ s | relative_url }}" defer></script>{% endif %}{% endfor %}{% endif %}
 </body>
 </html>

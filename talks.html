@@ -4,9 +4,13 @@ title: Talks
 permalink: /talks/
 body_class: talks
 description: Talks and posters by members of the Noel Lab, on a map.
+# Outside scripts carry an integrity hash: browsers refuse a file that doesn't match.
+# If you change a version, update its hash too (see README, "Security").
 scripts:
-  - https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js
-  - https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js
+  - src: https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js
+    integrity: sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i
+  - src: https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js
+    integrity: sha384-Ukv1p/xTma6P4/2bY5KzWBw+ydSpXmhCMtyciIQVDJ1RmOxtCYNMF1uXT9T63H67
   - /assets/js/talks-map.js
 ---
 {%- assign talks = site.data.talks | sort: "date" | reverse -%}
@@ -36,7 +40,7 @@ scripts:
     </div>
 
     <div class="map-shell">
-      <div class="map-stage" id="map-stage" data-world="https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json">
+      <div class="map-stage" id="map-stage" data-world="https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json" data-world-integrity="sha384-yOCJ+8ShBm8UDqtAVtAvxTDDf4gXo5edxl/YG0FmVC5OTmqVLl7utuVGBDEeZWHf">
         <div class="map-controls" role="group" aria-label="Map zoom">
           <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
           <button type="button" id="zoom-in" aria-label="Zoom in">+</button>

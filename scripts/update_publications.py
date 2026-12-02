@@ -769,6 +769,12 @@ def topics_for(item, areas) -> list[str]:
             if any(keyword_re(k).search(text) for k in a.get("keywords") or [])]
 
 
+def safe_url(u) -> str:
+    """Links from outside databases end up in href attributes: keep only http(s)."""
+    u = (u or "").strip()
+    return u if re.match(r"https?://", u, re.I) else ""
+
+
 def slug_of(item) -> str:
     base = item["doi"] or (f"arxiv-{item['arxiv']}" if item["arxiv"] else norm_title(item["title"])[:60])
     return re.sub(r"[^a-z0-9]+", "-", base.lower()).strip("-")
@@ -822,6 +828,7 @@ def personal_publications(people, keys, max_n, offline) -> dict:
             for k in ("venue", "note", "type", "url"):
                 if e.get(k):
                     it[k] = e[k]
+            it["url"], it["pdf"] = safe_url(it.get("url")), safe_url(it.get("pdf"))
             it["authors_shown"], it["authors_truncated"] = short_authors(it["authors"], keys, max_n)
             it["n_authors"] = len(it["authors"])
             it["id"] = slug + "-" + slug_of(it)
@@ -933,6 +940,7 @@ def main() -> int:
         shown, truncated = short_authors(it["authors"], keys, max_n)
         it["authors_shown"] = shown
         it["authors_truncated"] = truncated
+        it["url"], it["pdf"] = safe_url(it.get("url")), safe_url(it.get("pdf"))
         it["n_authors"] = len(it["authors"])
         it["people"] = sorted({lab_slug(a, keys) for a in it["authors"]} - {""})
         it["id"] = slug_of(it)
