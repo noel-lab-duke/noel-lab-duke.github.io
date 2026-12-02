@@ -14,6 +14,11 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
 - Python scripts need only PyYAML (`scripts/requirements.txt`).
 
 ## Previews before launch
+- Private preview: `.github/workflows/preview.yml` deploys to Cloudflare Pages project
+  `noel-lab-preview` (guarded by Cloudflare Access, Duke emails) on every push. It needs
+  secrets CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID and variable PREVIEW_ACCESS_READY=true
+  (set only once Access protects noel-lab-preview.pages.dev and *.noel-lab-preview.pages.dev).
+  `_config.preview.yml` adds noindex + a "Preview" ribbon. Delete both after launch.
 - `.devcontainer/devcontainer.json` (Ruby 3.3 dev-container image) lets members preview in
   Codespaces: gems install on create, `jekyll serve` on port 4000 starts on attach. Not tested
   in a real codespace from here (no Docker on this machine).

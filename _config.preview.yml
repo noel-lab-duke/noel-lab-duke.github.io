@@ -1,0 +1,4 @@
+# Extra settings for the private preview build (.github/workflows/preview.yml).
+# Loaded after _config.yml, so these values win.
+url: "https://noel-lab-preview.pages.dev"
+preview: true   # adds a noindex tag and a small "Preview" ribbon

@@ -406,3 +406,6 @@ a.person:hover h3 { color: var(--accent-ink); }
 
 /* ── AI note ────────────────────────────────────────────── */
 .ai-note { font-size: 12px; line-height: 1.5; color: #8094b8; margin-top: 12px; margin-bottom: 0; }
+
+/* ── preview build only (_config.preview.yml) ───────────── */
+.preview-ribbon { position: fixed; z-index: 60; left: max(12px, env(safe-area-inset-left, 0px)); bottom: max(12px, env(safe-area-inset-bottom, 0px)); background: var(--gold); color: var(--navy); font: 600 11px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; padding: 8px 12px; border-radius: 99px; box-shadow: 0 2px 8px rgba(0,0,0,.2); pointer-events: none; }
