@@ -1,0 +1,68 @@
+---
+layout: default
+title: People
+permalink: /people/
+description: Members and alumni of the Noel Lab at Duke University.
+---
+{%- comment -%} Each person is a file in _people/. Order within a group comes from `order:`. {%- endcomment -%}
+{%- assign people = site.people | sort: "order" -%}
+{%- assign current = people | where_exp: "p", "p.alumni != true" -%}
+{%- assign alumni = people | where: "alumni", true -%}
+{%- assign pi = current | where: "group", "pi" | first -%}
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Noel Lab <span class="sep">/</span> current members</p>
+    <h1>People</h1>
+    <p class="lede">Physicists and engineers from ECE and Physics, building and using trapped-ion quantum systems at the Duke Quantum Center.</p>
+  </div>
+</section>
+
+<div class="wrap">
+  {%- if pi %}
+  <section class="section" style="padding-bottom:0">
+    <div class="pi-card">
+      <a href="{{ pi.url | relative_url }}"><img src="{{ pi.photo | relative_url }}" alt="Portrait of {{ pi.name }}"></a>
+      <div>
+        <p class="eyebrow">Principal investigator</p>
+        <h2><a class="plain" href="{{ pi.url | relative_url }}">{{ pi.name }}</a></h2>
+        <p class="role">{{ pi.title }}</p>
+        <p class="subrole">{{ pi.subtitle }}</p>
+        <p style="margin-top:22px"><a class="arrow-link" href="{{ pi.url | relative_url }}">Full profile</a></p>
+      </div>
+    </div>
+  </section>
+  {%- endif %}
+
+  {%- assign groups = "staff|Research scientists & postdocs,grad|PhD students,masters|Master's students,undergrad|Undergraduates,visitor|Visitors" | split: "," -%}
+  {%- for g in groups %}
+    {%- assign parts = g | split: "|" -%}
+    {%- assign members = current | where: "group", parts[0] -%}
+    {%- if members.size > 0 %}
+  <div class="group-title"><h2>{{ parts[1] }}</h2><span class="count">{{ members.size | prepend: "0" | slice: -2, 2 }}</span></div>
+  <div class="people-grid">
+    {%- for m in members %}
+    <a class="person" href="{{ m.url | relative_url }}">
+      {%- if m.photo and m.photo != "" %}<img src="{{ m.photo | relative_url }}" alt="Portrait of {{ m.name }}" loading="lazy">
+      {%- else %}<div class="no-photo" aria-hidden="true">{{ m.name | slice: 0 }}</div>{% endif %}
+      <h3>{{ m.name }}</h3>
+      <div class="role">{{ m.title }}</div>
+    </a>
+    {%- endfor %}
+  </div>
+    {%- endif %}
+  {%- endfor %}
+
+  {%- if alumni.size > 0 %}
+  <div class="group-title"><h2>Alumni</h2><span class="count">{{ alumni.size }}</span></div>
+  <table class="alumni-table">
+    <thead><tr><th>Name</th><th>In the lab as</th><th class="hide-sm">Now</th></tr></thead>
+    <tbody>
+      {%- for m in alumni %}
+      <tr><td><a class="plain" href="{{ m.url | relative_url }}">{{ m.name }}</a></td><td>{{ m.title }}{% if m.years %} <span class="muted">· {{ m.years }}</span>{% endif %}</td><td class="hide-sm">{{ m.now }}</td></tr>
+      {%- endfor %}
+    </tbody>
+  </table>
+  {%- endif %}
+</div>
+<div class="section"></div>

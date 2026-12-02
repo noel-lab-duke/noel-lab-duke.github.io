@@ -1,0 +1,41 @@
+---
+layout: default
+title: Research
+permalink: /research/
+description: Quantum computation, surface sensing, and integrated technology with trapped ions.
+---
+{%- assign pubs = site.data.publications.items -%}
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Research <span class="sep">/</span> overview</p>
+    <h1>Research</h1>
+    <p class="lede">In the Noel lab we explore the current and future capabilities of trapped ions as qubits, sensors, and controllable quantum systems. We tackle challenges to scaling to large numbers of qubits by deepening our understanding of physical noise processes, integrating new technologies, and exploring new architectures for quantum computing, simulation, and communication.</p>
+  </div>
+</section>
+
+<div class="wrap">
+  {%- for a in site.data.research %}
+  <section class="area-block" id="{{ a.id }}">
+    <div class="area-block-grid">
+      <div>
+        <p class="eyebrow">{{ a.short }}</p>
+        <h2>{{ a.name }}</h2>
+        <div class="body"><p>{{ a.body }}</p></div>
+      </div>
+      <figure>
+        <img src="{{ a.image | relative_url }}" alt="{{ a.image_alt }}" loading="lazy">
+        <figcaption>{{ a.image_alt }}</figcaption>
+      </figure>
+    </div>
+    {%- assign area_pubs = pubs | where_exp: "p", "p.topics contains a.id" %}
+    {%- if area_pubs.size > 0 %}
+    <div class="area-pubs">
+      <h3>Selected papers</h3>
+      {%- for p in area_pubs limit: 3 %}{% include pub-item.html pub=p compact=true %}{% endfor %}
+      <a class="arrow-link" href="{{ '/publications/' | relative_url }}?topic={{ a.id }}">All {{ area_pubs.size }} papers in {{ a.name }}</a>
+    </div>
+    {%- endif %}
+  </section>
+  {%- endfor %}
+</div>
+<div class="section"></div>

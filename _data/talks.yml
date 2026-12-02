@@ -1,0 +1,107 @@
+# Talks and posters by lab members, shown on the Talks page map and archive.
+#
+# Add a new entry anywhere (the page sorts by date). Fields:
+#   date:     YYYY-MM-DD (required)
+#   approx:   true if you only know the month; the page then shows "Sep 2024"
+#   speaker:  lab member's name, as on their file in _people/ (required)
+#   type:     Talk | Invited talk | Seminar | Colloquium | Poster | Keynote | Presentation
+#   title:    talk title (optional; the event name is shown if missing)
+#   summary:  one line about it (optional)
+#   event:    conference / seminar series (required)
+#   venue:    building or institution (optional)
+#   location: "City, State" or "City, Country" (required). The map position is
+#             looked up automatically the first time a place appears and saved in
+#             _data/geocodes.yml. To place a pin by hand, add lat: and lon: instead.
+#   url, slides, video: links (optional)
+#
+# Seeded from the old site's news posts. Entries marked "approx" use the month of the
+# event; please fill in exact dates and titles where you know them.
+
+- date: 2026-10-26
+  speaker: Joseph Ryan
+  type: Poster
+  title: "Robust single-shot parity measurement of a bosonic mode"
+  event: "Les Houches Cold Atoms 2026: Measurement and dissipation in cold atomic systems"
+  location: "Les Houches, France"
+  url: https://cold-atoms-2026.leshouches.science/
+
+- date: 2026-09-15
+  approx: true
+  speaker: Mitch Peaks
+  type: Presentation
+  summary: "Presented the ultra-low-noise DAC designed in the lab with Crystal Noel and Mia Kaarls (arXiv:2605.01132)."
+  event: "IEEE Quantum Week 2026"
+  location: "Toronto, Canada"
+
+- date: 2025-09-01
+  approx: true
+  speaker: Crystal Noel
+  type: Presentation
+  summary: "Crystal presented new work from the lab."
+  event: "European Conference on Trapped Ions (ECTI 2025)"
+  location: "Amsterdam, Netherlands"
+
+- date: 2025-06-02
+  approx: true
+  speaker: Joseph Ryan
+  type: Talk
+  title: "Noise-driven quantum first-passage-time distributions in ion traps"
+  event: "APS DAMOP 2025"
+  location: "Portland, Oregon"
+
+- date: 2025-03-31
+  approx: true
+  speaker: Crystal Noel
+  type: Invited talk
+  title: "How to build a quantum computer one atom at a time"
+  event: "Optical Fiber Communication Conference (OFC 2025)"
+  location: "San Francisco, California"
+  url: https://doi.org/10.1364/ofc.2025.m1a.3
+
+- date: 2024-12-01
+  approx: true
+  speaker: Simon Gorbaty
+  type: Presentation
+  event: "Duke Advanced Multifunctional Metamaterials Workshop 2024"
+  venue: "Duke University"
+  location: "Durham, North Carolina"
+
+- date: 2024-09-15
+  approx: true
+  speaker: Crystal Noel
+  type: Presentation
+  event: "IEEE Quantum Week 2024"
+  location: "Montreal, Canada"
+
+- date: 2024-08-15
+  approx: true
+  speaker: Simon Gorbaty
+  type: Presentation
+  summary: "Research on fabricating novel surface-electrode ion-trap architectures."
+  event: "QSim 2024 summer school and conference"
+  location: "Providence, Rhode Island"
+
+- date: 2024-08-15
+  approx: true
+  speaker: Jerry (Zuoyao) Chen
+  type: Presentation
+  summary: "Progress on building the lab's barium-based system."
+  event: "North American Conference on Trapped Ions (NACTI 2024)"
+  location: "Los Angeles, California"
+
+- date: 2024-05-08
+  approx: true
+  speaker: Tom Kessler
+  type: Poster
+  title: "Integrating thin-film lithium niobate photonics and surface-electrode ion traps"
+  event: "CLEO 2024"
+  location: "Charlotte, North Carolina"
+  url: https://doi.org/10.1364/cleo_at.2024.jw2a.91
+
+- date: 2024-03-04
+  approx: true
+  speaker: Joseph Ryan
+  type: Talk
+  title: "Noise-driven escape times in trapped ion systems"
+  event: "APS March Meeting 2024"
+  location: "Minneapolis, Minnesota"

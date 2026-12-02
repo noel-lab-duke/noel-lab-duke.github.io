@@ -1,0 +1,2325 @@
+{
+ "updated": "2026-12-02T20:08Z",
+ "count": 28,
+ "sources": [
+  "ORCID",
+  "Scholars@Duke"
+ ],
+ "items": [
+  {
+   "title": "Quantum-classical crossover in noisy monitored oscillators",
+   "authors": [
+    "J. M. Ryan",
+    "S. Gorbaty",
+    "S. W. Teitsworth",
+    "C. Noel"
+   ],
+   "date": "2026-08-08",
+   "year": 2026,
+   "venue": "arXiv:2608.08267",
+   "venue_short": "",
+   "type": "preprint",
+   "doi": "",
+   "arxiv": "2608.08267",
+   "url": "https://arxiv.org/abs/2608.08267",
+   "pdf": "https://arxiv.org/pdf/2608.08267",
+   "abstract": "The quantum first-passage problem involves stochastic trajectories conditioned on measurement outcomes. The timing statistics of such trajectories remain largely unexplored in open quantum systems. Here, we investigate the first-passage time to an energy threshold for a ubiquitous model: a harmonic oscillator driven by classical additive noise. We find that projective measurements and energy quantization lead to substantial differences between the quantum and classical first-passage-time distributions at low thresholds, while these differences gradually diminish as the threshold energy increases. We treat the problem using both ensemble-averaged conditioned density-matrix dynamics and trajectory-resolved stochastic pure-state dynamics. The two descriptions yield indistinguishable timing statistics. Quantization effects appear in the ensemble-level phase-space distributions of the surviving states and vanish at larger threshold energies. Individual trajectories reveal emergent quantum signatures from the repeated measurements, such as persistent Wigner negativity. Our results provide a framework for using first-passage processes to create measurement-induced nonclassical resource states and to study the quantum-classical crossover of monitored systems",
+   "sources": [
+    "arxiv",
+    "openalex",
+    "scholars_duke"
+   ],
+   "topics": [
+    "quantum-computation",
+    "surface-sensing"
+   ],
+   "authors_shown": [
+    {
+     "name": "J. M. Ryan",
+     "lab": true
+    },
+    {
+     "name": "S. Gorbaty",
+     "lab": true
+    },
+    {
+     "name": "S. W. Teitsworth",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 4,
+   "people": [
+    "crystal-noel",
+    "joseph-ryan",
+    "simon-gorbaty"
+   ],
+   "id": "arxiv-2608-08267",
+   "merged_from": 4,
+   "source_labels": [
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Observation of gravity-like signatures in holographic codes on a quantum computer",
+   "authors": [
+    "D. Biswas",
+    "G. Cheng",
+    "K. Karthikeyan",
+    "D. Muñoz-Valencia",
+    "V. P. Su",
+    "H. Gharibyan",
+    "D. Zhu",
+    "G. Salton",
+    "E. Epifanovsky",
+    "M. Roetteler",
+    "C. Monroe",
+    "J. Preskill",
+    "N. M. Linke",
+    "C. Cao",
+    "C. Noel"
+   ],
+   "date": "2026-07-13",
+   "year": 2026,
+   "venue": "arXiv:2607.12047",
+   "venue_short": "",
+   "type": "preprint",
+   "doi": "",
+   "arxiv": "2607.12047",
+   "url": "https://arxiv.org/abs/2607.12047",
+   "pdf": "https://arxiv.org/pdf/2607.12047",
+   "abstract": "The unification of quantum mechanics and general relativity remains one of the major open problems of theoretical physics. The Anti-de Sitter/Conformal Field Theory (AdS/CFT) correspondence provides a valuable theoretical framework for this effort via a holographic duality between a theory of quantum gravity in asymptotically AdS spacetime and a conformal quantum field theory on the lower-dimensional boundary. Here, we implement a toy model of this duality called the HaPPY code, a quantum error-correcting code in the form of a tensor network with hyperbolic entanglement patterns, on a trapped-ion quantum computer. We present the first experimental confirmation of the Faulkner-Lewkowycz-Maldacena formula in this model - a key test of the holographic correspondence. We then enrich it with non-stabilizerness, or magic, and observe entropic precursors expected of emergent gravity. Finally, we present and measure a code construction whose entropic behavior is reminiscent of a highly quantum wormhole. Our experiments illustrate how quantum computers can serve as testbeds for modeling the emergence of spacetime",
+   "sources": [
+    "arxiv",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "featured": true,
+   "image": "/images/news/2026-07-holographic-paper.webp",
+   "image_alt": "Schematic from the paper: flat and curved spacetime alongside a HaPPY holographic code without and with non-local magic.",
+   "topics": [
+    "quantum-computation"
+   ],
+   "authors_shown": [
+    {
+     "name": "D. Biswas",
+     "lab": true
+    },
+    {
+     "name": "G. Cheng",
+     "lab": false
+    },
+    {
+     "name": "K. Karthikeyan",
+     "lab": false
+    },
+    {
+     "name": "D. Muñoz-Valencia",
+     "lab": false
+    },
+    {
+     "name": "V. P. Su",
+     "lab": false
+    },
+    {
+     "name": "H. Gharibyan",
+     "lab": false
+    },
+    {
+     "name": "D. Zhu",
+     "lab": false
+    },
+    {
+     "name": "G. Salton",
+     "lab": false
+    },
+    {
+     "name": "E. Epifanovsky",
+     "lab": false
+    },
+    {
+     "name": "M. Roetteler",
+     "lab": false
+    },
+    {
+     "name": "C. Monroe",
+     "lab": false
+    },
+    {
+     "name": "J. Preskill",
+     "lab": false
+    },
+    {
+     "name": "N. M. Linke",
+     "lab": false
+    },
+    {
+     "name": "C. Cao",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 15,
+   "people": [
+    "crystal-noel",
+    "debopriyo-biswas"
+   ],
+   "id": "arxiv-2607-12047",
+   "merged_from": 4,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Reconfigurable quantum computer juggles 98 qubits",
+   "authors": [
+    "C. Noel"
+   ],
+   "date": "2026-06-17",
+   "year": 2026,
+   "venue": "Nature 655, 42-43 (2026)",
+   "venue_short": "Nature",
+   "type": "other",
+   "doi": "10.1038/d41586-026-01702-6",
+   "arxiv": "",
+   "url": "https://doi.org/10.1038/d41586-026-01702-6",
+   "pdf": "",
+   "abstract": "",
+   "sources": [
+    "crossref",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "note": "News & Views",
+   "topics": [
+    "quantum-computation"
+   ],
+   "authors_shown": [
+    {
+     "name": "C. Noel",
+     "lab": true
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 1,
+   "people": [
+    "crystal-noel"
+   ],
+   "id": "10-1038-d41586-026-01702-6",
+   "merged_from": 4,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Design and fabrication of ion traps for low RF power dissipation",
+   "authors": [
+    "J. D. Sterk",
+    "M. G. Blain",
+    "M. Delaney",
+    "R. Haltli",
+    "E. Heller",
+    "A. L. Holterhoff",
+    "T. Jennings",
+    "N. Jimenez",
+    "O. Katz",
+    "A. Kozhanov",
+    "Z. Meinelt",
+    "T. D. Morrison",
+    "E. Ou",
+    "J. Van Der Wall",
+    "C. Noel",
+    "D. Stick"
+   ],
+   "date": "2026-06-01",
+   "year": 2026,
+   "venue": "AVS Quantum Science 8, 023802 (2026)",
+   "venue_short": "",
+   "type": "journal",
+   "doi": "10.1116/5.0332336",
+   "arxiv": "2403.00208",
+   "url": "https://doi.org/10.1116/5.0332336",
+   "pdf": "https://arxiv.org/pdf/2403.00208",
+   "abstract": "Surface ion traps with two-dimensional layouts of trapping regions are natural architectures for storing large numbers of ions and supporting the connectivity needed to implement quantum algorithms. Many of the components and operations needed to fully exploit this architecture have already been demonstrated, including operation at cryogenic temperatures with low heating, low excitation transport, and ion control and detection with integrated photonics. Here we demonstrate a trap that addresses the scaling challenge of increasing power dissipation as the RF electrode increases in size. By raising the RF electrode and removing most of the insulating dielectric layer below it we reduce both ohmic and dielectric power dissipation. We also measure heating rates across a range of motional frequencies and for different voltage sources in a trap with a raised RF electrode but solid dielectric",
+   "sources": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "topics": [
+    "integrated-tech"
+   ],
+   "authors_shown": [
+    {
+     "name": "J. D. Sterk",
+     "lab": false
+    },
+    {
+     "name": "M. G. Blain",
+     "lab": false
+    },
+    {
+     "name": "M. Delaney",
+     "lab": false
+    },
+    {
+     "name": "R. Haltli",
+     "lab": false
+    },
+    {
+     "name": "E. Heller",
+     "lab": false
+    },
+    {
+     "name": "A. L. Holterhoff",
+     "lab": false
+    },
+    {
+     "name": "T. Jennings",
+     "lab": false
+    },
+    {
+     "name": "N. Jimenez",
+     "lab": false
+    },
+    {
+     "name": "O. Katz",
+     "lab": false
+    },
+    {
+     "name": "A. Kozhanov",
+     "lab": false
+    },
+    {
+     "name": "Z. Meinelt",
+     "lab": false
+    },
+    {
+     "name": "T. D. Morrison",
+     "lab": false
+    },
+    {
+     "name": "E. Ou",
+     "lab": false
+    },
+    {
+     "name": "J. Van Der Wall",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    },
+    {
+     "name": "D. Stick",
+     "lab": false
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 16,
+   "people": [
+    "crystal-noel"
+   ],
+   "id": "10-1116-5-0332336",
+   "merged_from": 7,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Experimental measurement of quantum first-passage time distributions",
+   "authors": [
+    "J. M. Ryan",
+    "S. Gorbaty",
+    "T. J. Kessler",
+    "M. G. Peaks",
+    "S. W. Teitsworth",
+    "C. Noel"
+   ],
+   "date": "2026-05-07",
+   "year": 2026,
+   "venue": "Physical Review Research 8, L022025 (2026)",
+   "venue_short": "Phys. Rev. Research",
+   "type": "journal",
+   "doi": "10.1103/p3pl-1m6n",
+   "arxiv": "2508.21790",
+   "url": "https://doi.org/10.1103/p3pl-1m6n",
+   "pdf": "https://arxiv.org/pdf/2508.21790",
+   "abstract": "Classical First-Passage-Time Distributions (FPTDs) have been extensively studied both theoretically and experimentally. Their quantum counterparts-Quantum First-Passage-Time Distributions (QFPTDs)-remain largely unexplored and have deep implications for both fundamental physics and the development of emerging quantum technologies. We measure the first QFPTDs using a motional mode of a single trapped ion. We develop a novel composite-phase laser pulse sequence to perform tunable stroboscopic single-shot projective measurements of the motional state of a trapped ion. We measure QFPTDs of the ion energy when coupled to electric-field noise. The measurement protocol developed here is broadly applicable to other quantum systems and provides a powerful method for exploring a broad range of QFPTD phenomena. With these results we open a new field of experimental investigations of QFPT processes with potential future relevance to quantum search algorithms, unraveling connections between classical and quantum dynamics, and study of the quantum measurement problem",
+   "sources": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "topics": [
+    "surface-sensing"
+   ],
+   "authors_shown": [
+    {
+     "name": "J. M. Ryan",
+     "lab": true
+    },
+    {
+     "name": "S. Gorbaty",
+     "lab": true
+    },
+    {
+     "name": "T. J. Kessler",
+     "lab": true
+    },
+    {
+     "name": "M. G. Peaks",
+     "lab": true
+    },
+    {
+     "name": "S. W. Teitsworth",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 6,
+   "people": [
+    "crystal-noel",
+    "joseph-ryan",
+    "mitch-peaks",
+    "simon-gorbaty",
+    "tom-kessler"
+   ],
+   "id": "10-1103-p3pl-1m6n",
+   "merged_from": 6,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Low-cost Ultra-low Noise DAC System-on-Module for Scalable Ion-Trap Electrode Control",
+   "authors": [
+    "M. G. Peaks",
+    "M. M. Kaarls",
+    "C. Noel"
+   ],
+   "date": "2026-05-01",
+   "year": 2026,
+   "venue": "arXiv:2605.01132",
+   "venue_short": "",
+   "type": "preprint",
+   "doi": "",
+   "arxiv": "2605.01132",
+   "url": "https://arxiv.org/abs/2605.01132",
+   "pdf": "https://arxiv.org/pdf/2605.01132",
+   "abstract": "A new design for an open-hardware Digital-to-Analog Converter System-on-Module is presented for low-noise ion-trap electrode control. The design specifications were established to fill the technical needs of a modular, scalable DC electrode control platform with sufficient bandwidth, noise characteristics and control flexibility. Critically, a priority was placed on supply-chain management considerations and cost effectiveness for scaling. The system is based upon the Texas Instruments DAC81416 and AMD Xilinx Spartan-7 FPGA for the analog signal and compute architecture respectively. Performance characterization of a prototype device suggests the design is suitable for a variety of ion-trap physics experiments and quantum computing applications",
+   "sources": [
+    "arxiv",
+    "openalex",
+    "scholars_duke"
+   ],
+   "topics": [
+    "quantum-computation",
+    "integrated-tech"
+   ],
+   "authors_shown": [
+    {
+     "name": "M. G. Peaks",
+     "lab": true
+    },
+    {
+     "name": "M. M. Kaarls",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 3,
+   "people": [
+    "crystal-noel",
+    "mitch-peaks"
+   ],
+   "id": "arxiv-2605-01132",
+   "merged_from": 3,
+   "source_labels": [
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Nonlocal Games as Cross-Platform Quantum Benchmarks: Exceeding unconditional classical bounds on trapped-ion processors",
+   "authors": [
+    "A. T. Than",
+    "J. Furches",
+    "D. Biswas",
+    "S. Chehade",
+    "K. Hamilton",
+    "B. Harraz",
+    "X. Liu",
+    "D. Luo",
+    "K. Yan",
+    "Y. Yu",
+    "V. N. Zhang",
+    "L. A. Zhukas",
+    "A. M. Green",
+    "A. Kozhanov",
+    "C. Monroe",
+    "C. Noel",
+    "C. O. Marrero",
+    "N. M. Linke"
+   ],
+   "date": "2026-03-18",
+   "year": 2026,
+   "venue": "arXiv:2603.18323",
+   "venue_short": "",
+   "type": "preprint",
+   "doi": "",
+   "arxiv": "2603.18323",
+   "url": "https://arxiv.org/abs/2603.18323",
+   "pdf": "https://arxiv.org/pdf/2603.18323",
+   "abstract": "Nonlocal games provide application-level benchmarks for quantum hardware whose classical performance bounds are information-theoretic, holding against all classical strategies regardless of computational resources. We implement a 14-vertex graph coloring game, the smallest graph exhibiting a quantum-classical separation for this game type, on four trapped-ion quantum processors across three institutions. One system achieved a win rate that surpasses the classical bound with statistical significance, marking the first violation of a classical bound in a graph coloring nonlocal game on quantum hardware. The remaining systems achieved win rates comparable to the best superconducting processors evaluated on the same game, further illustrating the potential of nonlocal games as cross-architecture quantum benchmarks",
+   "sources": [
+    "arxiv",
+    "openalex",
+    "scholars_duke"
+   ],
+   "topics": [
+    "quantum-computation"
+   ],
+   "authors_shown": [
+    {
+     "name": "A. T. Than",
+     "lab": false
+    },
+    {
+     "name": "J. Furches",
+     "lab": false
+    },
+    {
+     "name": "D. Biswas",
+     "lab": true
+    },
+    {
+     "name": "S. Chehade",
+     "lab": false
+    },
+    {
+     "name": "K. Hamilton",
+     "lab": false
+    },
+    {
+     "name": "B. Harraz",
+     "lab": false
+    },
+    {
+     "name": "X. Liu",
+     "lab": false
+    },
+    {
+     "name": "D. Luo",
+     "lab": false
+    },
+    {
+     "name": "K. Yan",
+     "lab": false
+    },
+    {
+     "name": "Y. Yu",
+     "lab": false
+    },
+    {
+     "name": "V. N. Zhang",
+     "lab": false
+    },
+    {
+     "name": "L. A. Zhukas",
+     "lab": false
+    },
+    {
+     "name": "A. M. Green",
+     "lab": false
+    },
+    {
+     "name": "A. Kozhanov",
+     "lab": false
+    },
+    {
+     "name": "C. Monroe",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    },
+    {
+     "name": "C. O. Marrero",
+     "lab": false
+    },
+    {
+     "name": "N. M. Linke",
+     "lab": false
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 18,
+   "people": [
+    "crystal-noel",
+    "debopriyo-biswas"
+   ],
+   "id": "arxiv-2603-18323",
+   "merged_from": 3,
+   "source_labels": [
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Noninvasive mid-circuit measurement and reset on atomic qubits",
+   "authors": [
+    "Z.-Y. Chen",
+    "I. Goetting",
+    "G. Toh",
+    "Y. Yu",
+    "M. Shalaev",
+    "S. Saha",
+    "A. Kalakuntla",
+    "H. B. Shi",
+    "C. Monroe",
+    "A. Kozhanov",
+    "C. Noel"
+   ],
+   "date": "2026-01-05",
+   "year": 2026,
+   "venue": "Physical Review A 113, 012606 (2026)",
+   "venue_short": "Phys. Rev. A",
+   "type": "journal",
+   "doi": "10.1103/ct8k-jgsn",
+   "arxiv": "2504.12538",
+   "url": "https://doi.org/10.1103/ct8k-jgsn",
+   "pdf": "https://arxiv.org/pdf/2504.12538",
+   "abstract": "Mid-circuit measurement and reset of subsets of qubits is a crucial ingredient of quantum error correction and many quantum information applications. Measurement of atomic qubits is accomplished through resonant fluorescence, which typically disturbs neighboring atoms due to photon scattering. We propose and prototype a new scheme for measurement that provides both spatial and spectral isolation by using tightly-focused individual laser beams and narrow atomic transitions. The unique advantage of this scheme is that all operations are applied exclusively to the read-out qubit, with negligible disturbance to the other qubits of the same species and little overhead. In this letter, we pave the way for non-invasive and high fidelity mid-circuit measurement and demonstrate all key building blocks on a single trapped barium ion",
+   "sources": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "topics": [
+    "quantum-computation"
+   ],
+   "authors_shown": [
+    {
+     "name": "Z.-Y. Chen",
+     "lab": true
+    },
+    {
+     "name": "I. Goetting",
+     "lab": false
+    },
+    {
+     "name": "G. Toh",
+     "lab": false
+    },
+    {
+     "name": "Y. Yu",
+     "lab": false
+    },
+    {
+     "name": "M. Shalaev",
+     "lab": false
+    },
+    {
+     "name": "S. Saha",
+     "lab": false
+    },
+    {
+     "name": "A. Kalakuntla",
+     "lab": false
+    },
+    {
+     "name": "H. B. Shi",
+     "lab": false
+    },
+    {
+     "name": "C. Monroe",
+     "lab": false
+    },
+    {
+     "name": "A. Kozhanov",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 11,
+   "people": [
+    "crystal-noel",
+    "jerry-chen"
+   ],
+   "id": "10-1103-ct8k-jgsn",
+   "merged_from": 6,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "In situ midcircuit qubit measurement and reset in a single-species trapped-ion quantum computing system",
+   "authors": [
+    "Y. Yu",
+    "K. Yan",
+    "D. Biswas",
+    "V. N. Zhang",
+    "B. Harraz",
+    "C. Noel",
+    "C. Monroe",
+    "A. Kozhanov"
+   ],
+   "date": "2025-12-31",
+   "year": 2025,
+   "venue": "Physical Review Research 7, 043355 (2025)",
+   "venue_short": "Phys. Rev. Research",
+   "type": "journal",
+   "doi": "10.1103/qfvd-93lw",
+   "arxiv": "2504.12544",
+   "url": "https://doi.org/10.1103/qfvd-93lw",
+   "pdf": "https://arxiv.org/pdf/2504.12544",
+   "abstract": "We implement in-situ mid-circuit measurement and reset (MCMR) operations on a trapped-ion quantum computing system by using metastable qubit states in ^171\\textrmYb^+ ions. We introduce and compare two methods for isolating data qubits from measured qubits: one shelves the data qubit into the metastable state and the other drives the measured qubit to the metastable state without disturbing the other qubits. We experimentally demonstrate both methods on a crystal of two ^171\\textrmYb^+ ions using both the S_1/2 ground state hyperfine clock qubit and the S_1/2-D_3/2 optical qubit. These MCMR methods result in errors on the data qubit of about 2\\% without degrading the measurement fidelity. With straightforward reductions in laser noise, these errors can be suppressed to less than 0.1\\%. The demonstrated method allows MCMR to be performed in a single-species ion chain without shuttling or additional qubit-addressing optics, greatly simplifying the architecture",
+   "sources": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "topics": [
+    "quantum-computation"
+   ],
+   "authors_shown": [
+    {
+     "name": "Y. Yu",
+     "lab": false
+    },
+    {
+     "name": "K. Yan",
+     "lab": false
+    },
+    {
+     "name": "D. Biswas",
+     "lab": true
+    },
+    {
+     "name": "V. N. Zhang",
+     "lab": false
+    },
+    {
+     "name": "B. Harraz",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    },
+    {
+     "name": "C. Monroe",
+     "lab": false
+    },
+    {
+     "name": "A. Kozhanov",
+     "lab": false
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 8,
+   "people": [
+    "crystal-noel",
+    "debopriyo-biswas"
+   ],
+   "id": "10-1103-qfvd-93lw",
+   "merged_from": 6,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "How to Build a Quantum Computer One Atom at a Time",
+   "authors": [
+    "C. Noel"
+   ],
+   "date": "2025-01-01",
+   "year": 2025,
+   "venue": "Optical Fiber Communication Conference (OFC) 2025, M1A.3",
+   "venue_short": "",
+   "type": "conference",
+   "doi": "10.1364/ofc.2025.m1a.3",
+   "arxiv": "",
+   "url": "https://doi.org/10.1364/ofc.2025.m1a.3",
+   "pdf": "",
+   "abstract": "The intrinsic properties of atoms combined with engineering innovation have made trapped ions the most controllable quantum system in use today – paving the way for precision sensing, secure communication, and powerful computation. Full-text article not available; see video presentation",
+   "sources": [
+    "crossref",
+    "openalex"
+   ],
+   "topics": [
+    "quantum-computation"
+   ],
+   "authors_shown": [
+    {
+     "name": "C. Noel",
+     "lab": true
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 1,
+   "people": [
+    "crystal-noel"
+   ],
+   "id": "10-1364-ofc-2025-m1a-3",
+   "merged_from": 2,
+   "source_labels": []
+  },
+  {
+   "title": "Ion-chain sympathetic cooling and gate dynamics",
+   "authors": [
+    "A. Paul",
+    "C. Noel"
+   ],
+   "date": "2024-10-15",
+   "year": 2024,
+   "venue": "Physical Review Applied 22, 044033 (2024)",
+   "venue_short": "Phys. Rev. Applied",
+   "type": "journal",
+   "doi": "10.1103/physrevapplied.22.044033",
+   "arxiv": "2405.13851",
+   "url": "https://doi.org/10.1103/physrevapplied.22.044033",
+   "pdf": "https://arxiv.org/pdf/2405.13851",
+   "abstract": "Sympathetic cooling is a technique often employed to mitigate motional heating in trapped-ion quantum computers. However, choosing system parameters such as number of coolants and cooling duty cycle for optimal gate performance requires evaluating trade-offs between motional errors and other slower errors such as qubit dephasing. The optimal parameters depend on cooling power, heating rate, and ion spacing in a particular system. In this study, we aim to analyze best practices for sympathetic cooling of long chains of trapped ions using analytical and computational methods. We use a case study to show that optimal cooling performance is achieved when coolants are placed at the center of the chain and provide a perturbative upper-bound on the cooling limit of a mode given a particular set of cooling parameters. In addition, using computational tools, we analyze the trade-off between the number of coolant ions in a chain and the center-of-mass mode heating rate. We also show that cooling as often as possible when running a circuit is optimal when the qubit coherence time is otherwise long. These results provide a roadmap for how to choose sympathetic cooling parameters to maximize circuit performance in trapped ion quantum computers using long chains of ions",
+   "sources": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "topics": [
+    "quantum-computation",
+    "surface-sensing"
+   ],
+   "authors_shown": [
+    {
+     "name": "A. Paul",
+     "lab": true
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 2,
+   "people": [
+    "aditya-paul",
+    "crystal-noel"
+   ],
+   "id": "10-1103-physrevapplied-22-044033",
+   "merged_from": 5,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Phase transition in magic with random quantum circuits",
+   "authors": [
+    "P. Niroula",
+    "C. D. White",
+    "Q. Wang",
+    "S. Johri",
+    "D. Zhu",
+    "C. Monroe",
+    "C. Noel",
+    "M. J. Gullans"
+   ],
+   "date": "2024-09-23",
+   "year": 2024,
+   "venue": "Nature Physics 20, 1786-1792 (2024)",
+   "venue_short": "Nat. Phys.",
+   "type": "journal",
+   "doi": "10.1038/s41567-024-02637-3",
+   "arxiv": "2304.10481",
+   "url": "https://doi.org/10.1038/s41567-024-02637-3",
+   "pdf": "https://arxiv.org/pdf/2304.10481",
+   "abstract": "Magic is a property of quantum states that enables universal fault-tolerant quantum computing using simple sets of gate operations. Understanding the mechanisms by which magic is created or destroyed is, therefore, a crucial step towards efficient and practical fault-tolerant computation. We observe that a random stabilizer code subject to coherent errors exhibits a phase transition in magic, which we characterize through analytic, numeric and experimental probes. Below a critical error rate, stabilizer syndrome measurements remove the accumulated magic in the circuit, effectively protecting against coherent errors; above the critical error rate syndrome measurements concentrate magic. A better understanding of such rich behavior in the resource theory of magic could shed more light on origins of quantum speedup and pave pathways for more efficient magic state generation",
+   "sources": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "topics": [
+    "quantum-computation"
+   ],
+   "authors_shown": [
+    {
+     "name": "P. Niroula",
+     "lab": false
+    },
+    {
+     "name": "C. D. White",
+     "lab": false
+    },
+    {
+     "name": "Q. Wang",
+     "lab": false
+    },
+    {
+     "name": "S. Johri",
+     "lab": false
+    },
+    {
+     "name": "D. Zhu",
+     "lab": false
+    },
+    {
+     "name": "C. Monroe",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    },
+    {
+     "name": "M. J. Gullans",
+     "lab": false
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 8,
+   "people": [
+    "crystal-noel"
+   ],
+   "id": "10-1038-s41567-024-02637-3",
+   "merged_from": 5,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Experimental implementation of an efficient test of quantumness",
+   "authors": [
+    "L. Lewis",
+    "D. Zhu",
+    "A. Gheorghiu",
+    "C. Noel",
+    "O. Katz",
+    "B. Harraz",
+    "Q. Wang",
+    "A. Risinger",
+    "L. Feng",
+    "D. Biswas",
+    "L. Egan",
+    "T. Vidick",
+    "M. Cetina",
+    "C. Monroe"
+   ],
+   "date": "2024-01-09",
+   "year": 2024,
+   "venue": "Physical Review A 109, 012610 (2024)",
+   "venue_short": "Phys. Rev. A",
+   "type": "journal",
+   "doi": "10.1103/physreva.109.012610",
+   "arxiv": "2209.14316",
+   "url": "https://doi.org/10.1103/physreva.109.012610",
+   "pdf": "https://arxiv.org/pdf/2209.14316",
+   "abstract": "A test of quantumness is a protocol where a classical user issues challenges to a quantum device to determine if it exhibits non-classical behavior, under certain cryptographic assumptions. Recent attempts to implement such tests on current quantum computers rely on either interactive challenges with efficient verification, or non-interactive challenges with inefficient (exponential time) verification. In this paper, we execute an efficient non-interactive test of quantumness on an ion-trap quantum computer. Our results significantly exceed the bound for a classical device's success",
+   "sources": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "topics": [
+    "quantum-computation"
+   ],
+   "authors_shown": [
+    {
+     "name": "L. Lewis",
+     "lab": false
+    },
+    {
+     "name": "D. Zhu",
+     "lab": false
+    },
+    {
+     "name": "A. Gheorghiu",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    },
+    {
+     "name": "O. Katz",
+     "lab": false
+    },
+    {
+     "name": "B. Harraz",
+     "lab": false
+    },
+    {
+     "name": "Q. Wang",
+     "lab": false
+    },
+    {
+     "name": "A. Risinger",
+     "lab": false
+    },
+    {
+     "name": "L. Feng",
+     "lab": false
+    },
+    {
+     "name": "D. Biswas",
+     "lab": true
+    },
+    {
+     "name": "L. Egan",
+     "lab": false
+    },
+    {
+     "name": "T. Vidick",
+     "lab": false
+    },
+    {
+     "name": "M. Cetina",
+     "lab": false
+    },
+    {
+     "name": "C. Monroe",
+     "lab": false
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 14,
+   "people": [
+    "crystal-noel",
+    "debopriyo-biswas"
+   ],
+   "id": "10-1103-physreva-109-012610",
+   "merged_from": 6,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Integrating Thin-Film Lithium Niobate Photonics and Surface-Electrode Ion Traps",
+   "authors": [
+    "T. J. Kessler",
+    "S. Gorbaty",
+    "L. Zhao",
+    "J. M. Ryan",
+    "C. Noel"
+   ],
+   "date": "2024-01-01",
+   "year": 2024,
+   "venue": "CLEO 2024, JW2A.91",
+   "venue_short": "",
+   "type": "conference",
+   "doi": "10.1364/cleo_at.2024.jw2a.91",
+   "arxiv": "",
+   "url": "https://doi.org/10.1364/cleo_at.2024.jw2a.91",
+   "pdf": "",
+   "abstract": "Integrated photonics offers trapped-ion experiments scalable performance advantages and opportunities for monolithic optical control. We present plans for adding thin-film lithium niobate to the trapped-ion photonics toolkit, enabling on-chip modulator inte-gration",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scholars_duke"
+   ],
+   "topics": [
+    "integrated-tech"
+   ],
+   "authors_shown": [
+    {
+     "name": "T. J. Kessler",
+     "lab": true
+    },
+    {
+     "name": "S. Gorbaty",
+     "lab": true
+    },
+    {
+     "name": "L. Zhao",
+     "lab": true
+    },
+    {
+     "name": "J. M. Ryan",
+     "lab": true
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 5,
+   "people": [
+    "crystal-noel",
+    "joseph-ryan",
+    "lingfei-zhao",
+    "simon-gorbaty",
+    "tom-kessler"
+   ],
+   "id": "10-1364-cleo-at-2024-jw2a-91",
+   "merged_from": 5,
+   "source_labels": [
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Digital quantum simulation of NMR experiments",
+   "authors": [
+    "K. Seetharam",
+    "D. Biswas",
+    "C. Noel",
+    "A. Risinger",
+    "D. Zhu",
+    "O. Katz",
+    "S. Chattopadhyay",
+    "M. Cetina",
+    "C. Monroe",
+    "E. Demler",
+    "D. Sels"
+   ],
+   "date": "2023-11-17",
+   "year": 2023,
+   "venue": "Science Advances 9, eadh2594 (2023)",
+   "venue_short": "Sci. Adv.",
+   "type": "journal",
+   "doi": "10.1126/sciadv.adh2594",
+   "arxiv": "2109.13298",
+   "url": "https://doi.org/10.1126/sciadv.adh2594",
+   "pdf": "https://arxiv.org/pdf/2109.13298",
+   "abstract": "Simulations of nuclear magnetic resonance (NMR) experiments can be an important tool for extracting information about molecular structure and optimizing experimental protocols but are often intractable on classical computers for large molecules such as proteins and for protocols such as zero-field NMR. We demonstrate the first quantum simulation of an NMR spectrum, computing the zero-field spectrum of the methyl group of acetonitrile using four qubits of a trapped-ion quantum computer. We reduce the sampling cost of the quantum simulation by an order of magnitude using compressed sensing techniques. We show how the intrinsic decoherence of NMR systems may enable the zero-field simulation of classically hard molecules on relatively near-term quantum hardware and discuss how the experimentally demonstrated quantum algorithm can be used to efficiently simulate scientifically and technologically relevant solid-state NMR experiments on more mature devices. Our work opens a practical application for quantum computation",
+   "sources": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "topics": [
+    "quantum-computation"
+   ],
+   "authors_shown": [
+    {
+     "name": "K. Seetharam",
+     "lab": false
+    },
+    {
+     "name": "D. Biswas",
+     "lab": true
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    },
+    {
+     "name": "A. Risinger",
+     "lab": false
+    },
+    {
+     "name": "D. Zhu",
+     "lab": false
+    },
+    {
+     "name": "O. Katz",
+     "lab": false
+    },
+    {
+     "name": "S. Chattopadhyay",
+     "lab": false
+    },
+    {
+     "name": "M. Cetina",
+     "lab": false
+    },
+    {
+     "name": "C. Monroe",
+     "lab": false
+    },
+    {
+     "name": "E. Demler",
+     "lab": false
+    },
+    {
+     "name": "D. Sels",
+     "lab": false
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 11,
+   "people": [
+    "crystal-noel",
+    "debopriyo-biswas"
+   ],
+   "id": "10-1126-sciadv-adh2594",
+   "merged_from": 5,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Interactive cryptographic proofs of quantumness using mid-circuit measurements",
+   "authors": [
+    "D. Zhu",
+    "G. D. Kahanamoku-Meyer",
+    "L. Lewis",
+    "C. Noel",
+    "O. Katz",
+    "B. Harraz",
+    "Q. Wang",
+    "A. Risinger",
+    "L. Feng",
+    "D. Biswas",
+    "L. Egan",
+    "A. Gheorghiu",
+    "Y. Nam",
+    "T. Vidick",
+    "U. Vazirani",
+    "N. Y. Yao",
+    "M. Cetina",
+    "C. Monroe"
+   ],
+   "date": "2023-08-03",
+   "year": 2023,
+   "venue": "Nature Physics 19, 1725-1731 (2023)",
+   "venue_short": "Nat. Phys.",
+   "type": "journal",
+   "doi": "10.1038/s41567-023-02162-9",
+   "arxiv": "2112.05156",
+   "url": "https://doi.org/10.1038/s41567-023-02162-9",
+   "pdf": "https://arxiv.org/pdf/2112.05156",
+   "abstract": "Achieving quantum computational advantage requires solving a classically intractable problem on a quantum device. Natural proposals rely upon the intrinsic hardness of classically simulating quantum mechanics; however, verifying the output is itself classically intractable. On the other hand, certain quantum algorithms (e.g. prime factorization via Shor's algorithm) are efficiently verifiable, but require more resources than what is available on near-term devices. One way to bridge the gap between verifiability and implementation is to use \"interactions\" between a prover and a verifier. By leveraging cryptographic functions, such protocols enable the classical verifier to enforce consistency in a quantum prover's responses across multiple rounds of interaction. In this work, we demonstrate the first implementation of an interactive quantum advantage protocol, using an ion trap quantum computer. We execute two complementary protocols -- one based upon the learning with errors problem and another where the cryptographic construction implements a computational Bell test. To perform multiple rounds of interaction, we implement mid-circuit measurements on a subset of trapped ion qubits, with subsequent coherent evolution. For both protocols, the performance exceeds the asymptotic bound for classical behavior; maintaining this fidelity at scale would conclusively demonstrate verifiable quantum advantage",
+   "sources": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "topics": [
+    "quantum-computation"
+   ],
+   "authors_shown": [
+    {
+     "name": "D. Zhu",
+     "lab": false
+    },
+    {
+     "name": "G. D. Kahanamoku-Meyer",
+     "lab": false
+    },
+    {
+     "name": "L. Lewis",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    },
+    {
+     "name": "O. Katz",
+     "lab": false
+    },
+    {
+     "name": "B. Harraz",
+     "lab": false
+    },
+    {
+     "name": "Q. Wang",
+     "lab": false
+    },
+    {
+     "name": "A. Risinger",
+     "lab": false
+    },
+    {
+     "name": "L. Feng",
+     "lab": false
+    },
+    {
+     "name": "D. Biswas",
+     "lab": true
+    },
+    {
+     "name": "L. Egan",
+     "lab": false
+    },
+    {
+     "name": "A. Gheorghiu",
+     "lab": false
+    },
+    {
+     "name": "Y. Nam",
+     "lab": false
+    },
+    {
+     "name": "T. Vidick",
+     "lab": false
+    },
+    {
+     "name": "U. Vazirani",
+     "lab": false
+    },
+    {
+     "name": "N. Y. Yao",
+     "lab": false
+    },
+    {
+     "name": "M. Cetina",
+     "lab": false
+    },
+    {
+     "name": "C. Monroe",
+     "lab": false
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 18,
+   "people": [
+    "crystal-noel",
+    "debopriyo-biswas"
+   ],
+   "id": "10-1038-s41567-023-02162-9",
+   "merged_from": 6,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Next-generation trapped-ion quantum computing system",
+   "authors": [
+    "A. Kozhanov",
+    "Y. Yu",
+    "L. Zhukas",
+    "L. Feng",
+    "D. Biswas",
+    "B. Harraz",
+    "K. Yan",
+    "V. Zhang",
+    "C. Noel",
+    "C. Monroe"
+   ],
+   "date": "2023-01-01",
+   "year": 2023,
+   "venue": "Optica Quantum 2.0 Conference and Exhibition, QM3A.2 (2023)",
+   "venue_short": "",
+   "type": "conference",
+   "doi": "10.1364/quantum.2023.qm3a.2",
+   "arxiv": "",
+   "url": "https://doi.org/10.1364/quantum.2023.qm3a.2",
+   "pdf": "",
+   "abstract": "In this work we discuss the progress of commissioning the next-generation trapped-ion quantum computing system. Heating rates, coherence times, background gas collision rates, individual-addressing cross-talk and other factors contributing to the gate fidelity are discussed",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scholars_duke"
+   ],
+   "topics": [
+    "quantum-computation"
+   ],
+   "authors_shown": [
+    {
+     "name": "A. Kozhanov",
+     "lab": false
+    },
+    {
+     "name": "Y. Yu",
+     "lab": false
+    },
+    {
+     "name": "L. Zhukas",
+     "lab": false
+    },
+    {
+     "name": "L. Feng",
+     "lab": false
+    },
+    {
+     "name": "D. Biswas",
+     "lab": true
+    },
+    {
+     "name": "B. Harraz",
+     "lab": false
+    },
+    {
+     "name": "K. Yan",
+     "lab": false
+    },
+    {
+     "name": "V. Zhang",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    },
+    {
+     "name": "C. Monroe",
+     "lab": false
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 10,
+   "people": [
+    "crystal-noel",
+    "debopriyo-biswas"
+   ],
+   "id": "10-1364-quantum-2023-qm3a-2",
+   "merged_from": 3,
+   "source_labels": [
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Cross-platform comparison of arbitrary quantum states",
+   "authors": [
+    "D. Zhu",
+    "Z. P. Cian",
+    "C. Noel",
+    "A. Risinger",
+    "D. Biswas",
+    "L. Egan",
+    "Y. Zhu",
+    "A. M. Green",
+    "C. H. Alderete",
+    "N. H. Nguyen",
+    "Q. Wang",
+    "A. Maksymov",
+    "Y. Nam",
+    "M. Cetina",
+    "N. M. Linke",
+    "M. Hafezi",
+    "C. Monroe"
+   ],
+   "date": "2022-11-04",
+   "year": 2022,
+   "venue": "Nature Communications 13, 6620 (2022)",
+   "venue_short": "Nat Commun",
+   "type": "journal",
+   "doi": "10.1038/s41467-022-34279-5",
+   "arxiv": "2107.11387",
+   "url": "https://doi.org/10.1038/s41467-022-34279-5",
+   "pdf": "https://arxiv.org/pdf/2107.11387",
+   "abstract": "As we approach the era of quantum advantage, when quantum computers (QCs) can outperform any classical computer on particular tasks, there remains the difficult challenge of how to validate their performance. While algorithmic success can be easily verified in some instances such as number factoring or oracular algorithms, these approaches only provide pass/fail information for a single QC. On the other hand, a comparison between different QCs on the same arbitrary circuit provides a lower-bound for generic validation: a quantum computation is only as valid as the agreement between the results produced on different QCs. Such an approach is also at the heart of evaluating metrological standards such as disparate atomic clocks. In this paper, we report a cross-platform QC comparison using randomized and correlated measurements that results in a wealth of information on the QC systems. We execute several quantum circuits on widely different physical QC platforms and analyze the cross-platform fidelities",
+   "sources": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "topics": [
+    "quantum-computation"
+   ],
+   "authors_shown": [
+    {
+     "name": "D. Zhu",
+     "lab": false
+    },
+    {
+     "name": "Z. P. Cian",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    },
+    {
+     "name": "A. Risinger",
+     "lab": false
+    },
+    {
+     "name": "D. Biswas",
+     "lab": true
+    },
+    {
+     "name": "L. Egan",
+     "lab": false
+    },
+    {
+     "name": "Y. Zhu",
+     "lab": false
+    },
+    {
+     "name": "A. M. Green",
+     "lab": false
+    },
+    {
+     "name": "C. H. Alderete",
+     "lab": false
+    },
+    {
+     "name": "N. H. Nguyen",
+     "lab": false
+    },
+    {
+     "name": "Q. Wang",
+     "lab": false
+    },
+    {
+     "name": "A. Maksymov",
+     "lab": false
+    },
+    {
+     "name": "Y. Nam",
+     "lab": false
+    },
+    {
+     "name": "M. Cetina",
+     "lab": false
+    },
+    {
+     "name": "N. M. Linke",
+     "lab": false
+    },
+    {
+     "name": "M. Hafezi",
+     "lab": false
+    },
+    {
+     "name": "C. Monroe",
+     "lab": false
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 17,
+   "people": [
+    "crystal-noel",
+    "debopriyo-biswas"
+   ],
+   "id": "10-1038-s41467-022-34279-5",
+   "merged_from": 5,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Changes in electric field noise due to thermal transformation of a surface ion trap",
+   "authors": [
+    "M. Berlin-Udi",
+    "C. Matthiesen",
+    "P. N. T. Lloyd",
+    "A. M. Alonso",
+    "C. Noel",
+    "B. Saarel",
+    "C. A. Orme",
+    "C.-E. Kim",
+    "A. J. Nelson",
+    "K. G. Ray",
+    "V. Lordi",
+    "H. Häffner"
+   ],
+   "date": "2022-07-11",
+   "year": 2022,
+   "venue": "Physical Review B 106, 035409 (2022)",
+   "venue_short": "Phys. Rev. B",
+   "type": "journal",
+   "doi": "10.1103/physrevb.106.035409",
+   "arxiv": "2103.04482",
+   "url": "https://doi.org/10.1103/physrevb.106.035409",
+   "pdf": "https://arxiv.org/pdf/2103.04482",
+   "abstract": "We aim to illuminate how the microscopic properties of a metal surface map to its electric-field noise characteristics. In our system, prolonged heat treatments of a metal film can induce a rise in the magnitude of the electric-field noise generated by the surface of that film. We refer to this heat-induced rise in noise magnitude as a thermal transformation. The underlying physics of this thermal transformation process is explored through a series of heating, milling, and electron treatments performed on a single surface ion trap. Between these treatments, ^40Ca^+ ions trapped 70~μm above the surface of the metal are used as detectors to monitor the electric-field noise at frequencies close to 1~MHz. An Auger spectrometer is used to track changes in the composition of the contaminated metal surface. With these tools we investigate contaminant deposition, chemical reactions, and atomic restructuring as possible drivers of thermal transformations",
+   "sources": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "topics": [
+    "surface-sensing"
+   ],
+   "authors_shown": [
+    {
+     "name": "M. Berlin-Udi",
+     "lab": false
+    },
+    {
+     "name": "C. Matthiesen",
+     "lab": false
+    },
+    {
+     "name": "P. N. T. Lloyd",
+     "lab": false
+    },
+    {
+     "name": "A. M. Alonso",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    },
+    {
+     "name": "B. Saarel",
+     "lab": false
+    },
+    {
+     "name": "C. A. Orme",
+     "lab": false
+    },
+    {
+     "name": "C.-E. Kim",
+     "lab": false
+    },
+    {
+     "name": "A. J. Nelson",
+     "lab": false
+    },
+    {
+     "name": "K. G. Ray",
+     "lab": false
+    },
+    {
+     "name": "V. Lordi",
+     "lab": false
+    },
+    {
+     "name": "H. Häffner",
+     "lab": false
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 12,
+   "people": [
+    "crystal-noel"
+   ],
+   "id": "10-1103-physrevb-106-035409",
+   "merged_from": 5,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Measurement-induced quantum phases realized in a trapped-ion quantum computer",
+   "authors": [
+    "C. Noel",
+    "P. Niroula",
+    "D. Zhu",
+    "A. Risinger",
+    "L. Egan",
+    "D. Biswas",
+    "M. Cetina",
+    "A. V. Gorshkov",
+    "M. J. Gullans",
+    "D. A. Huse",
+    "C. Monroe"
+   ],
+   "date": "2022-06-02",
+   "year": 2022,
+   "venue": "Nature Physics 18, 760-764 (2022)",
+   "venue_short": "Nat. Phys.",
+   "type": "journal",
+   "doi": "10.1038/s41567-022-01619-7",
+   "arxiv": "2106.05881",
+   "url": "https://doi.org/10.1038/s41567-022-01619-7",
+   "pdf": "https://arxiv.org/pdf/2106.05881",
+   "abstract": "Many-body open quantum systems balance internal dynamics against decoherence from interactions with an environment. Here, we explore this balance via random quantum circuits implemented on a trapped ion quantum computer, where the system evolution is represented by unitary gates with interspersed projective measurements. As the measurement rate is varied, a purification phase transition is predicted to emerge at a critical point akin to a fault-tolerent threshold. We probe the \"pure\" phase, where the system is rapidly projected to a deterministic state conditioned on the measurement outcomes, and the \"mixed\" or \"coding\" phase, where the initial state becomes partially encoded into a quantum error correcting codespace. We find convincing evidence of the two phases and show numerically that, with modest system scaling, critical properties of the transition clearly emerge",
+   "sources": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "topics": [
+    "quantum-computation"
+   ],
+   "authors_shown": [
+    {
+     "name": "C. Noel",
+     "lab": true
+    },
+    {
+     "name": "P. Niroula",
+     "lab": false
+    },
+    {
+     "name": "D. Zhu",
+     "lab": false
+    },
+    {
+     "name": "A. Risinger",
+     "lab": false
+    },
+    {
+     "name": "L. Egan",
+     "lab": false
+    },
+    {
+     "name": "D. Biswas",
+     "lab": true
+    },
+    {
+     "name": "M. Cetina",
+     "lab": false
+    },
+    {
+     "name": "A. V. Gorshkov",
+     "lab": false
+    },
+    {
+     "name": "M. J. Gullans",
+     "lab": false
+    },
+    {
+     "name": "D. A. Huse",
+     "lab": false
+    },
+    {
+     "name": "C. Monroe",
+     "lab": false
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 11,
+   "people": [
+    "crystal-noel",
+    "debopriyo-biswas"
+   ],
+   "id": "10-1038-s41567-022-01619-7",
+   "merged_from": 5,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Control of Transverse Motion for Quantum Gates on Individually Addressed Atomic Qubits",
+   "authors": [
+    "M. Cetina",
+    "L. N. Egan",
+    "C. Noel",
+    "M. L. Goldman",
+    "D. Biswas",
+    "A. R. Risinger",
+    "D. Zhu",
+    "C. Monroe"
+   ],
+   "date": "2022-03-02",
+   "year": 2022,
+   "venue": "PRX Quantum 3, 010334 (2022)",
+   "venue_short": "PRX Quantum",
+   "type": "journal",
+   "doi": "10.1103/prxquantum.3.010334",
+   "arxiv": "2007.06768",
+   "url": "https://doi.org/10.1103/prxquantum.3.010334",
+   "pdf": "https://arxiv.org/pdf/2007.06768",
+   "abstract": "Individual trapped atomic qubits represent one of the most promising technologies to scale quantum computers, owing to their negligible idle errors and the ability to implement a full set of reconfigurable gate operations via focused optical fields. However, the fidelity of quantum gate operations can be limited by weak confinement of the atoms transverse to the laser. We present measurements of this effect by performing individually-addressed entangling gates in chains of up to 25 trapped atomic ions that are weakly confined along the chain axis. We present a model that accurately describes the observed decoherence from the residual heating of the ions caused by noisy electric fields. We propose to suppress these effects through the use of ancilla ions interspersed in the chain to sympathetically cool the qubit ions throughout a quantum circuit",
+   "sources": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "topics": [
+    "quantum-computation"
+   ],
+   "authors_shown": [
+    {
+     "name": "M. Cetina",
+     "lab": false
+    },
+    {
+     "name": "L. N. Egan",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    },
+    {
+     "name": "M. L. Goldman",
+     "lab": false
+    },
+    {
+     "name": "D. Biswas",
+     "lab": true
+    },
+    {
+     "name": "A. R. Risinger",
+     "lab": false
+    },
+    {
+     "name": "D. Zhu",
+     "lab": false
+    },
+    {
+     "name": "C. Monroe",
+     "lab": false
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 8,
+   "people": [
+    "crystal-noel",
+    "debopriyo-biswas"
+   ],
+   "id": "10-1103-prxquantum-3-010334",
+   "merged_from": 6,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Optimizing Stabilizer Parities for Improved Logical Qubit Memories",
+   "authors": [
+    "D. M. Debroy",
+    "L. Egan",
+    "C. Noel",
+    "A. Risinger",
+    "D. Zhu",
+    "D. Biswas",
+    "M. Cetina",
+    "C. Monroe",
+    "K. R. Brown"
+   ],
+   "date": "2021-12-06",
+   "year": 2021,
+   "venue": "Physical Review Letters 127, 240501 (2021)",
+   "venue_short": "Phys. Rev. Lett.",
+   "type": "journal",
+   "doi": "10.1103/physrevlett.127.240501",
+   "arxiv": "2105.05068",
+   "url": "https://doi.org/10.1103/physrevlett.127.240501",
+   "pdf": "https://arxiv.org/pdf/2105.05068",
+   "abstract": "We study variants of Shor's code that are adept at handling single-axis correlated idling errors, which are commonly observed in many quantum systems. By using the repetition code structure of the Shor's code basis states, we calculate the logical channel applied to the encoded information when subjected to coherent and correlated single qubit idling errors, followed by stabilizer measurement. Changing the signs of the stabilizer generators allows us to change how the coherent errors interfere, leading to a quantum error correcting code which performs as well as a classical repetition code of equivalent distance against these errors. We demonstrate a factor of 4 improvement of the logical memory in a distance-3 logical qubit implemented on a trapped-ion quantum computer. Even-distance versions of our Shor code variants are decoherence-free subspaces and fully robust to identical and independent coherent idling noise",
+   "sources": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "topics": [
+    "quantum-computation"
+   ],
+   "authors_shown": [
+    {
+     "name": "D. M. Debroy",
+     "lab": false
+    },
+    {
+     "name": "L. Egan",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    },
+    {
+     "name": "A. Risinger",
+     "lab": false
+    },
+    {
+     "name": "D. Zhu",
+     "lab": false
+    },
+    {
+     "name": "D. Biswas",
+     "lab": true
+    },
+    {
+     "name": "M. Cetina",
+     "lab": false
+    },
+    {
+     "name": "C. Monroe",
+     "lab": false
+    },
+    {
+     "name": "K. R. Brown",
+     "lab": false
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 9,
+   "people": [
+    "crystal-noel",
+    "debopriyo-biswas"
+   ],
+   "id": "10-1103-physrevlett-127-240501",
+   "merged_from": 5,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Fault-tolerant control of an error-corrected qubit",
+   "authors": [
+    "L. Egan",
+    "D. M. Debroy",
+    "C. Noel",
+    "A. Risinger",
+    "D. Zhu",
+    "D. Biswas",
+    "M. Newman",
+    "M. Li",
+    "K. R. Brown",
+    "M. Cetina",
+    "C. Monroe"
+   ],
+   "date": "2021-10-04",
+   "year": 2021,
+   "venue": "Nature 598, 281-286 (2021)",
+   "venue_short": "Nature",
+   "type": "journal",
+   "doi": "10.1038/s41586-021-03928-y",
+   "arxiv": "2009.11482",
+   "url": "https://doi.org/10.1038/s41586-021-03928-y",
+   "pdf": "https://arxiv.org/pdf/2009.11482",
+   "abstract": "Quantum error correction protects fragile quantum information by encoding it into a larger quantum system. These extra degrees of freedom enable the detection and correction of errors, but also increase the operational complexity of the encoded logical qubit. Fault-tolerant circuits contain the spread of errors while operating the logical qubit, and are essential for realizing error suppression in practice. While fault-tolerant design works in principle, it has not previously been demonstrated in an error-corrected physical system with native noise characteristics. In this work, we experimentally demonstrate fault-tolerant preparation, measurement, rotation, and stabilizer measurement of a Bacon-Shor logical qubit using 13 trapped ion qubits. When we compare these fault-tolerant protocols to non-fault tolerant protocols, we see significant reductions in the error rates of the logical primitives in the presence of noise. The result of fault-tolerant design is an average state preparation and measurement error of 0.6% and a Clifford gate error of 0.3% after error correction. Additionally, we prepare magic states with fidelities exceeding the distillation threshold, demonstrating all of the key single-qubit ingredients required for universal fault-tolerant operation. These results demonstrate that fault-tolerant circuits enable highly accurate logical primitives in current quantum systems. With improved two-qubit gates and the use of intermediate measurements, a stabilized logical qubit can be achieved",
+   "sources": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "topics": [
+    "quantum-computation"
+   ],
+   "authors_shown": [
+    {
+     "name": "L. Egan",
+     "lab": false
+    },
+    {
+     "name": "D. M. Debroy",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    },
+    {
+     "name": "A. Risinger",
+     "lab": false
+    },
+    {
+     "name": "D. Zhu",
+     "lab": false
+    },
+    {
+     "name": "D. Biswas",
+     "lab": true
+    },
+    {
+     "name": "M. Newman",
+     "lab": false
+    },
+    {
+     "name": "M. Li",
+     "lab": false
+    },
+    {
+     "name": "K. R. Brown",
+     "lab": false
+    },
+    {
+     "name": "M. Cetina",
+     "lab": false
+    },
+    {
+     "name": "C. Monroe",
+     "lab": false
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 11,
+   "people": [
+    "crystal-noel",
+    "debopriyo-biswas"
+   ],
+   "id": "10-1038-s41586-021-03928-y",
+   "merged_from": 5,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Electric-field noise from thermally activated fluctuators in a surface ion trap",
+   "authors": [
+    "C. Noel",
+    "M. Berlin-Udi",
+    "C. Matthiesen",
+    "J. Yu",
+    "Y. Zhou",
+    "V. Lordi",
+    "H. Häffner"
+   ],
+   "date": "2019-06-26",
+   "year": 2019,
+   "venue": "Physical Review A 99, 063427 (2019)",
+   "venue_short": "Phys. Rev. A",
+   "type": "journal",
+   "doi": "10.1103/physreva.99.063427",
+   "arxiv": "1809.05624",
+   "url": "https://doi.org/10.1103/physreva.99.063427",
+   "pdf": "https://arxiv.org/pdf/1809.05624",
+   "abstract": "We probe electric-field noise near the metal surface of an ion trap chip in a previously unexplored high-temperature regime. We observe a non-trivial temperature dependence with the noise amplitude at 1-MHz frequency saturating around 500~K. Measurements of the noise spectrum reveal a 1/f^α\\approx1-dependence and a small decrease in α between low and high temperatures. This behavior can be explained by considering noise from a distribution of thermally-activated two-level fluctuators with activation energies between 0.35~eV and 0.65~eV. Processes in this energy range may be relevant to understanding electric-field noise in ion traps; for example defect motion in the solid state and surface adsorbate binding energies. Studying these processes may aid in identifying the origin of excess electric-field noise in ion traps -- a major source of ion motional decoherence limiting the performance of surface traps as quantum devices",
+   "sources": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "topics": [
+    "surface-sensing",
+    "integrated-tech"
+   ],
+   "authors_shown": [
+    {
+     "name": "C. Noel",
+     "lab": true
+    },
+    {
+     "name": "M. Berlin-Udi",
+     "lab": false
+    },
+    {
+     "name": "C. Matthiesen",
+     "lab": false
+    },
+    {
+     "name": "J. Yu",
+     "lab": false
+    },
+    {
+     "name": "Y. Zhou",
+     "lab": false
+    },
+    {
+     "name": "V. Lordi",
+     "lab": false
+    },
+    {
+     "name": "H. Häffner",
+     "lab": false
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 7,
+   "people": [
+    "crystal-noel"
+   ],
+   "id": "10-1103-physreva-99-063427",
+   "merged_from": 5,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "High temperature studies of electric-field noise in a surface ion trap",
+   "authors": [
+    "C. Noel"
+   ],
+   "date": "2019-01-01",
+   "year": 2019,
+   "venue": "PhD thesis, University of California, Berkeley (2019)",
+   "venue_short": "",
+   "type": "thesis",
+   "doi": "",
+   "arxiv": "",
+   "url": "https://escholarship.org/uc/item/9109r2nv",
+   "pdf": "",
+   "abstract": "Electric-field noise is a major limiting factor in the performance of ion traps and other quantum devices. Despite intensive research over the past decade, the nature and cause of electric field noise near surfaces is not well understood. This dissertation reports the high- temperature dependence of electric-field noise above an Al-Cu surface using a trapped 40Ca+ ion as a probe. We employ a novel setup with a surface ion trap mounted on a heater for studies of the temperature dependence of electric-field noise. To characterize the Al-Cu material, we explore the effects of heat treatment through ex situ annealing followed by inspection in a scanning electron microscope. To calibrate the temperature of the trap, we demonstrate the use of thermal imaging for monitoring the temperature of an ion trap in vacuum. The temperature and frequency dependence of electric-field noise above the surface is measured using the heating rate of a single ion in a surface-electrode Paul trap. We find that the heating rate saturates at temperatures greater than 450 K. We find that the frequency dependence shows a 1/f behavior, and has a lower frequency scaling exponent at high temperatures than at room temperature. We show that these results are a reflection of the surface-related noise by eliminating other possible sources of noise. Building on historical data for resistance fluctuations in thin films, we develop the thermally-activated fluctuator model to describe the results. We find that a broad distribution of fluctuators with energy barriers peaked around 0.5 eV accurately models both the temperature and frequency dependence of the electric-field noise measured. We present the interpretation of this model as a way to infer that the cause of electric-field noise in the trap is likely defect motion in the metal surface, connecting the problems faced in ion trapping to a large body of work in solid state physics",
+   "sources": [
+    "openalex"
+   ],
+   "topics": [
+    "surface-sensing",
+    "integrated-tech"
+   ],
+   "authors_shown": [
+    {
+     "name": "C. Noel",
+     "lab": true
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 1,
+   "people": [
+    "crystal-noel"
+   ],
+   "id": "high-temperature-studies-of-electric-field-noise-in-a-surfac",
+   "merged_from": 1,
+   "source_labels": []
+  },
+  {
+   "title": "Realization of Translational Symmetry in Trapped Cold Ion Rings",
+   "authors": [
+    "H.-K. Li",
+    "E. Urban",
+    "C. Noel",
+    "A. Chuang",
+    "Y. Xia",
+    "A. Ransford",
+    "B. Hemmerling",
+    "Y. Wang",
+    "T. Li",
+    "H. Häffner",
+    "X. Zhang"
+   ],
+   "date": "2017-01-31",
+   "year": 2017,
+   "venue": "Physical Review Letters 118, 053001 (2017)",
+   "venue_short": "Phys. Rev. Lett.",
+   "type": "journal",
+   "doi": "10.1103/physrevlett.118.053001",
+   "arxiv": "1605.02143",
+   "url": "https://doi.org/10.1103/physrevlett.118.053001",
+   "pdf": "https://arxiv.org/pdf/1605.02143",
+   "abstract": "Spontaneous symmetry breaking is a universal concept throughout science. For instance, the Landau-Ginzburg paradigm of translational symmetry breaking underlies the classification of nearly all quantum phases of matter and explains the emergence of crystals, insulators, and superconductors. Usually, the consequences of translational invariance are studied in large systems to suppress edge effects which cause undesired symmetry breaking. While this approach works for investigating global properties, studies of local observables and their correlations require access and control of the individual constituents. Periodic boundary conditions, on the other hand, could allow for translational symmetry in small systems where single particle control is achievable. Here, we crystallize up to fifteen 40Ca+ ions in a microscopic ring with inherent periodic boundary conditions. We show the ring's translational symmetry is preserved at millikelvin temperatures by delocalizing the Doppler laser cooled ions. This establishes an upper bound for undesired symmetry breaking at a level where quantum control becomes feasible. These findings pave the way towards studying quantum many-body physics with translational symmetry at the single particle level in a variety of disciplines from simulation of Hawking radiation to exploration of quantum phase transitions",
+   "sources": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "topics": [
+    "integrated-tech"
+   ],
+   "authors_shown": [
+    {
+     "name": "H.-K. Li",
+     "lab": false
+    },
+    {
+     "name": "E. Urban",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    },
+    {
+     "name": "A. Chuang",
+     "lab": false
+    },
+    {
+     "name": "Y. Xia",
+     "lab": false
+    },
+    {
+     "name": "A. Ransford",
+     "lab": false
+    },
+    {
+     "name": "B. Hemmerling",
+     "lab": false
+    },
+    {
+     "name": "Y. Wang",
+     "lab": false
+    },
+    {
+     "name": "T. Li",
+     "lab": false
+    },
+    {
+     "name": "H. Häffner",
+     "lab": false
+    },
+    {
+     "name": "X. Zhang",
+     "lab": false
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 11,
+   "people": [
+    "crystal-noel"
+   ],
+   "id": "10-1103-physrevlett-118-053001",
+   "merged_from": 5,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Surface traps for freely rotating ion ring crystals",
+   "authors": [
+    "P.-J. Wang",
+    "T. Li",
+    "C. Noel",
+    "A. Chuang",
+    "X. Zhang",
+    "H. Häffner"
+   ],
+   "date": "2015-09-16",
+   "year": 2015,
+   "venue": "Journal of Physics B: Atomic, Molecular and Optical Physics 48, 205002 (2015)",
+   "venue_short": "J. Phys. B: At. Mol. Opt. Phys.",
+   "type": "journal",
+   "doi": "10.1088/0953-4075/48/20/205002",
+   "arxiv": "1412.3551",
+   "url": "https://doi.org/10.1088/0953-4075/48/20/205002",
+   "pdf": "https://arxiv.org/pdf/1412.3551",
+   "abstract": "We present a design of an r.f. trap using planar electrodes with the goal to trap on the order of 100 ions in a small ring structure of diameters ranging between 100 μm and 200 μm. In order to minimize the influence of trap electrode imperfections due to the fabrication, we aim at trapping the ions around 400 μm above the trap electrodes. In view of experiments to create freely rotating crystals near the ground state, we numerically study factors breaking the rotational symmetry such as external stray electric fields, local charging of the trap electrodes, and fabrication imperfections. We conclude that these imperfections can be controlled sufficiently well under state-of-the-art experimental conditions to allow for freely rotating ion rings even at energies comparable to the ground state energy of the rotational degree-of-freedom",
+   "sources": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "topics": [
+    "integrated-tech"
+   ],
+   "authors_shown": [
+    {
+     "name": "P.-J. Wang",
+     "lab": false
+    },
+    {
+     "name": "T. Li",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    },
+    {
+     "name": "A. Chuang",
+     "lab": false
+    },
+    {
+     "name": "X. Zhang",
+     "lab": false
+    },
+    {
+     "name": "H. Häffner",
+     "lab": false
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 6,
+   "people": [
+    "crystal-noel"
+   ],
+   "id": "10-1088-0953-4075-48-20-205002",
+   "merged_from": 5,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  },
+  {
+   "title": "Experimental violation of three families of Bell's inequalities",
+   "authors": [
+    "L. Vermeyden",
+    "M. Bonsma",
+    "C. Noel",
+    "J. M. Donohue",
+    "E. Wolfe",
+    "K. J. Resch"
+   ],
+   "date": "2013-03-08",
+   "year": 2013,
+   "venue": "Physical Review A 87, 032105 (2013)",
+   "venue_short": "Phys. Rev. A",
+   "type": "journal",
+   "doi": "10.1103/physreva.87.032105",
+   "arxiv": "",
+   "url": "https://doi.org/10.1103/physreva.87.032105",
+   "pdf": "",
+   "abstract": "Bell's inequalities are important to our understanding of quantum foundations and critical to several quantum technologies. A recent work [E. Wolfe and S. F. Yelin, Phys. Rev. A 86, 012123 (2012)] derived three parametrized families of two-particle, two-setting Bell inequalities. These inequalities are important as they theoretically explore a larger volume of allowed quantum correlations over local hidden-variable models than previous results [A. Cabello, Phys. Rev. A 72, 012113 (2005)] by exploiting marginal, or single particle measurements. In this work we subject those predictions to experimental test using nonmaximally entangled photon pairs to optimize the expected violation. We find excellent agreement with the upper bounds predicted by quantum mechanics with violations of the limits imposed by local hidden-variable models as large as almost 30\\ensuremath\\sigma for the optimal parameters and a significant violation over a wide range of parameters",
+   "sources": [
+    "crossref",
+    "openalex",
+    "orcid",
+    "scholars_duke"
+   ],
+   "topics": [],
+   "authors_shown": [
+    {
+     "name": "L. Vermeyden",
+     "lab": false
+    },
+    {
+     "name": "M. Bonsma",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    },
+    {
+     "name": "J. M. Donohue",
+     "lab": false
+    },
+    {
+     "name": "E. Wolfe",
+     "lab": false
+    },
+    {
+     "name": "K. J. Resch",
+     "lab": false
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 6,
+   "people": [
+    "crystal-noel"
+   ],
+   "id": "10-1103-physreva-87-032105",
+   "merged_from": 4,
+   "source_labels": [
+    "ORCID",
+    "Scholars@Duke"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{%- comment -%}
+  One publication from _data/publications.json. Pass it as include.pub.
+  Set include.compact=true to hide the abstract button and tags.
+{%- endcomment -%}
+{%- assign p = include.pub -%}
+{%- assign type_label = p.type -%}
+{%- case p.type -%}
+  {%- when "journal" -%}{%- assign type_label = "Journal" -%}
+  {%- when "preprint" -%}{%- assign type_label = "Preprint" -%}
+  {%- when "conference" -%}{%- assign type_label = "Conference" -%}
+  {%- when "thesis" -%}{%- assign type_label = "Thesis" -%}
+  {%- else -%}{%- assign type_label = p.note | default: "Other" -%}
+{%- endcase -%}
+<article class="pub" data-type="{{ p.type }}" data-topics="{{ p.topics | join: ' ' }}"
+  data-search="{{ p.title | append: ' ' | append: p.venue | append: ' ' | append: p.arxiv | append: ' ' | append: p.doi | downcase | escape }} {% for a in p.authors %}{{ a | downcase | escape }} {% endfor %}">
+  {%- unless include.compact %}
+  <div class="pub-tags">
+    <span class="badge {{ p.type }}">{{ type_label }}</span>
+    {%- for t in p.topics -%}{%- assign area = site.data.research | where: "id", t | first -%}{%- if area %}<span>{{ area.name }}</span>{% endif -%}{%- endfor -%}
+  </div>
+  {%- endunless %}
+  <h3><a href="{{ p.url }}">{{ p.title }}</a></h3>
+  <p class="authors">
+    {%- for a in p.authors_shown -%}
+      {%- if a.gap -%}…{%- elsif a.lab -%}<b>{{ a.name }}</b>{%- else -%}{{ a.name }}{%- endif -%}
+      {%- unless forloop.last %}, {% endunless -%}
+    {%- endfor -%}
+    {%- if p.authors_truncated %}, et al.{% endif -%}
+  </p>
+  <div class="venue">{{ p.venue }}{% if p.note and p.type != "other" %} · {{ p.note }}{% endif %}</div>
+  {%- unless include.compact %}
+  <div class="pub-links">
+    {%- if p.doi != "" %}<a class="btn" href="https://doi.org/{{ p.doi }}">{% if p.type == "journal" %}Journal{% else %}DOI{% endif %} ↗</a>{% endif -%}
+    {%- if p.arxiv != "" %}<a class="btn" href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv ↗</a><a class="btn" href="{{ p.pdf }}">PDF ↗</a>{% endif -%}
+    {%- if p.doi == "" and p.arxiv == "" and p.url != "" %}<a class="btn" href="{{ p.url }}">Link ↗</a>{% endif -%}
+    {%- if p.abstract != "" %}<button class="btn" type="button" aria-expanded="false" data-toggle-abstract>Abstract</button>{% endif -%}
+  </div>
+  {%- if p.abstract != "" %}<div class="pub-abstract">{{ p.abstract | escape }}</div>{% endif -%}
+  {%- endunless %}
+</article>

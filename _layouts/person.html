@@ -1,0 +1,93 @@
+---
+layout: default
+---
+{%- assign p = page -%}
+{%- case p.group -%}
+  {%- when "pi" -%}{%- assign group_label = "Principal investigator" -%}
+  {%- when "staff" -%}{%- assign group_label = "Research scientists & postdocs" -%}
+  {%- when "grad" -%}{%- assign group_label = "PhD students" -%}
+  {%- when "masters" -%}{%- assign group_label = "Master's students" -%}
+  {%- when "undergrad" -%}{%- assign group_label = "Undergraduates" -%}
+  {%- else -%}{%- assign group_label = "Visitors" -%}
+{%- endcase -%}
+{%- if p.alumni -%}{%- assign group_label = "Alumni" -%}{%- endif -%}
+{%- comment -%} Lab papers with this person, plus their own `other_publications`, as one list {%- endcomment -%}
+{%- assign my_pubs = site.data.publications.items | where_exp: "x", "x.people contains p.slug" -%}
+{%- assign my_other = site.data.personal_publications[p.slug] -%}
+{%- if my_other -%}{%- assign my_pubs = my_pubs | concat: my_other | sort: "date" | reverse -%}{%- endif -%}
+{%- assign my_talks = site.data.talks | where: "speaker", p.name | sort: "date" | reverse -%}
+
+<section class="page-head person-head">
+  <div class="wrap">
+    <p class="eyebrow"><a href="{{ '/people/' | relative_url }}">People</a> <span class="sep">/</span> {{ group_label }}</p>
+    <h1>{{ p.name }}</h1>
+    <p class="person-role">{{ p.title }}{% if p.pronouns and p.pronouns != "" %} <span class="muted">· {{ p.pronouns }}</span>{% endif %}</p>
+    {%- if p.subtitle %}<p class="muted">{{ p.subtitle }}</p>{% endif %}
+  </div>
+</section>
+
+<div class="wrap person-grid">
+  <aside class="person-side">
+    {%- if p.photo and p.photo != "" %}
+    <img src="{{ p.photo | relative_url }}" alt="Portrait of {{ p.name }}">
+    {%- else %}
+    <div class="no-photo" aria-hidden="true">{{ p.name | slice: 0 }}</div>
+    {%- endif %}
+    <dl class="person-facts">
+      {%- if p.email and p.email != "" %}<dt>Email</dt><dd><a href="mailto:{{ p.email }}">{{ p.email }}</a></dd>{% endif %}
+      {%- if p.phone and p.phone != "" %}<dt>Phone</dt><dd>{{ p.phone }}</dd>{% endif %}
+      {%- if p.office and p.office != "" %}<dt>Office</dt><dd>{{ p.office }}</dd>{% endif %}
+      {%- if p.years and p.years != "" %}<dt>In the lab</dt><dd>{{ p.years }}</dd>{% endif %}
+      {%- if p.now and p.now != "" %}<dt>Now</dt><dd>{{ p.now }}</dd>{% endif %}
+    </dl>
+    <div class="links person-links">
+      {%- if p.website and p.website != "" %}<a href="{{ p.website }}">Website ↗</a>{% endif %}
+      {%- if p.scholar and p.scholar != "" %}<a href="{{ p.scholar }}">Google Scholar ↗</a>{% endif %}
+      {%- if p.orcid and p.orcid != "" %}<a href="https://orcid.org/{{ p.orcid }}">ORCID ↗</a>{% endif %}
+      {%- if p.scholars and p.scholars != "" %}<a href="{{ p.scholars }}">Scholars@Duke ↗</a>{% endif %}
+      {%- if p.github and p.github != "" %}<a href="https://github.com/{{ p.github }}">GitHub ↗</a>{% endif %}
+      {%- if p.linkedin and p.linkedin != "" %}<a href="{{ p.linkedin }}">LinkedIn ↗</a>{% endif %}
+    </div>
+  </aside>
+
+  <div class="person-main">
+    {%- assign bio = content | strip -%}
+    {%- if bio != "" %}
+    <div class="prose person-bio">{{ content }}</div>
+    {%- endif %}
+
+    {%- if p.interests and p.interests.size > 0 %}
+    <h2 class="person-h">Research interests</h2>
+    <ul class="tag-list">{% for i in p.interests %}<li>{{ i }}</li>{% endfor %}</ul>
+    {%- endif %}
+
+    {%- if p.education and p.education.size > 0 %}
+    <h2 class="person-h">Education</h2>
+    <ul class="plain-list">{% for e in p.education %}<li>{{ e }}</li>{% endfor %}</ul>
+    {%- endif %}
+
+    {%- if my_pubs.size > 0 %}
+    <h2 class="person-h">Papers <span class="count">{{ my_pubs.size }}</span></h2>
+    {%- for x in my_pubs %}{% include pub-item.html pub=x compact=true %}{% endfor %}
+    {%- endif %}
+
+    {%- if my_talks.size > 0 %}
+    <h2 class="person-h">Talks &amp; posters <span class="count">{{ my_talks.size }}</span></h2>
+    <ul class="plain-list talk-mini">
+      {%- for t in my_talks %}
+      <li><span class="muted">{% if t.approx %}{{ t.date | date: "%b %Y" }}{% else %}{{ t.date | date: "%b %-d, %Y" }}{% endif %}</span> · <strong>{{ t.title | default: t.event }}</strong>{% if t.title %}, {{ t.event }}{% endif %} <span class="muted">· {{ t.location }}</span></li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
+
+    {%- if bio == "" and my_pubs.size == 0 and my_talks.size == 0 %}
+    <p class="muted">More about {{ p.name | split: " " | first }} coming soon.</p>
+    {%- endif %}
+
+    <p class="edit-note">
+      Is this you? Add a bio, photo, interests or links by editing
+      {% if site.repository != "" %}<a href="https://github.com/{{ site.repository }}/edit/main/{{ page.path }}">your page on GitHub</a>{% else %}<code>{{ page.path }}</code>{% endif %}.
+    </p>
+  </div>
+</div>
+<div class="section"></div>

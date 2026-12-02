@@ -1,0 +1,58 @@
+---
+layout: default
+title: Gallery
+permalink: /gallery/
+description: Photos from the Noel Lab, in the lab, at conferences and around Durham.
+---
+{%- comment -%}
+  Photos come from _data/gallery.yml (with captions), plus any image uploaded to
+  images/gallery/ that isn't listed there yet (shown without a caption).
+{%- endcomment -%}
+{%- assign listed = site.data.gallery | map: "image" -%}
+{%- assign photos = site.data.gallery | sort: "date" | reverse -%}
+{%- assign extra = site.static_files | where_exp: "f", "f.path contains '/images/gallery/'" -%}
+{%- assign albums = site.data.gallery | map: "album" | compact | uniq -%}
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Gallery <span class="sep">/</span> {{ photos.size | plus: 0 }} photos</p>
+    <h1>Gallery</h1>
+    <p class="lede">The lab, the people, and the conferences in between.</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="gallery-tools chips" data-gallery-filter aria-label="Filter by album">
+    <button class="chip" type="button" data-value="" aria-pressed="true">All</button>
+    {%- for a in albums %}<button class="chip" type="button" data-value="{{ a }}" aria-pressed="false">{{ a }}</button>{% endfor %}
+  </div>
+
+  <div class="gallery" id="gallery">
+    {%- for ph in photos %}
+    <figure class="g-item" data-album="{{ ph.album }}">
+      <button type="button" class="g-open" aria-label="Open photo: {{ ph.caption | escape }}">
+        <img src="{{ ph.image | relative_url }}" alt="{{ ph.caption | escape }}" loading="lazy">
+      </button>
+      <figcaption>{{ ph.caption }}{% if ph.date %} <span>{{ ph.date | date: "%b %Y" }}</span>{% endif %}</figcaption>
+    </figure>
+    {%- endfor %}
+    {%- for f in extra %}
+      {%- unless listed contains f.path %}
+    <figure class="g-item" data-album="">
+      <button type="button" class="g-open" aria-label="Open photo"><img src="{{ f.path | relative_url }}" alt="" loading="lazy"></button>
+    </figure>
+      {%- endunless %}
+    {%- endfor %}
+  </div>
+</div>
+
+<dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+  <button type="button" class="lb-close" aria-label="Close">×</button>
+  <button type="button" class="lb-nav lb-prev" aria-label="Previous photo">←</button>
+  <figure>
+    <img alt="">
+    <figcaption></figcaption>
+  </figure>
+  <button type="button" class="lb-nav lb-next" aria-label="Next photo">→</button>
+</dialog>
+<div class="section"></div>

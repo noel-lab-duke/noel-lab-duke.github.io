@@ -1,0 +1,53 @@
+# Where the Publications page gets its papers.
+#
+# A GitHub Action (.github/workflows/site.yml) runs scripts/update_publications.py
+# every Monday (and whenever you press "Run workflow" on the Actions tab). It pulls
+# from every source below, merges duplicates, and writes _data/publications.json.
+# What it merged and why is written to publications/report.md.
+#
+# "Listed" sources decide WHICH papers appear. They are profiles the PI curates,
+# so anything on them is trusted.
+# "Helper" sources never add papers on their own; they link arXiv preprints to
+# their journal versions and fill in authors, abstracts and venues.
+
+listed:
+  orcid: "0000-0002-2977-2747"
+
+  # Scholars@Duke profile URI (the "per…" id is in the profile's widget builder link)
+  scholars_duke: "https://scholars.duke.edu/individual/per3373153"
+
+  google_scholar:
+    # The id from the profile URL: scholar.google.com/citations?user=THIS_PART
+    # Google Scholar has no public API and blocks automated requests, so it is read
+    # in one of two ways (either, both or neither):
+    #   1. Automatically through SerpAPI, if the repo has a SERPAPI_KEY secret
+    #      (free plan: 100 searches a month; this uses about 4 a month).
+    #   2. From a BibTeX export saved as publications/google-scholar.bib
+    #      (on the profile: tick the box above the list > Export > BibTeX).
+    user_id: ""
+    bibtex_file: publications/google-scholar.bib
+
+helpers:
+  # OpenAlex author id (openalex.org). Papers ONLY OpenAlex knows about are not
+  # published automatically; they are listed under "Candidates" in report.md and can
+  # be added with an `include:` entry in overrides.yml.
+  openalex: "A5063874922"
+  arxiv: true      # look up every arXiv id: abstracts, authors, journal DOI
+  crossref: true   # look up every DOI: full author list, journal, volume, pages
+
+filters:
+  # Item types that are never listed (talk abstracts, datasets, errata …)
+  exclude_types: [dataset, erratum, conference-abstract, peer-review, paratext, retraction]
+  # Titles matching these (case-insensitive regular expressions) are never listed
+  exclude_title_patterns:
+    - "^publisher'?s note"
+    - "^erratum"
+    - "^correction to"
+    - "^author correction"
+  # Ignore anything older than this year
+  min_year: 2010
+
+display:
+  # 0 shows every author. A number (e.g. 8) shortens long lists to that many names,
+  # plus any lab members further down the list, then "et al."
+  max_authors: 0

@@ -1,0 +1,56 @@
+# Hand corrections to the automatic publication list.
+#
+# The updater merges duplicates on its own (same DOI, same arXiv id, an arXiv entry
+# that names its journal DOI, a journal DOI that names its preprint, or near-identical
+# titles with shared authors). Use this file when it gets something wrong. Every entry
+# is matched by `doi:`, `arxiv:` or `title:` (titles are matched loosely: case and
+# punctuation don't matter).
+#
+# After editing, run the "Update site" workflow on the Actions tab (or wait for
+# Monday) and check publications/report.md.
+
+# Never show these.
+hide: []
+#  - title: "Some conference abstract"
+#  - doi: "10.xxxx/xxxxx"
+
+# Treat these as the same paper (e.g. a preprint whose title changed in the journal).
+merge: []
+#  - - { arxiv: "2101.00001" }
+#    - { doi: "10.1103/xxxxx" }
+
+# Add papers that only a helper source (OpenAlex) found. report.md lists candidates.
+include:
+  - doi: "10.1364/ofc.2025.m1a.3"   # Crystal's invited OFC 2025 paper
+  - title: "High temperature studies of electric-field noise in a surface ion trap"   # PhD thesis
+#  - doi: "10.xxxx/xxxxx"
+#  - title: "Exact title of the candidate"
+
+# Fix or add fields on a paper. Anything set here wins over every source.
+# Fields: title, venue, venue_short, year, date (YYYY-MM-DD), type
+# (journal | preprint | conference | thesis | other), topics, url, pdf, featured,
+# note, image + image_alt (a picture and its description, shown for featured papers).
+edit:
+  - match: { doi: "10.1038/d41586-026-01702-6" }
+    type: other
+    note: "News & Views"
+  # The home page's "Recent highlight" shows the newest paper marked featured
+  - match: { arxiv: "2607.12047" }
+    featured: true
+    image: /images/news/2026-07-holographic-paper.webp
+    image_alt: "Schematic from the paper: flat and curved spacetime alongside a HaPPY holographic code without and with non-local magic."
+  - match: { title: "High temperature studies of electric-field noise in a surface ion trap" }
+    type: thesis
+    venue: "PhD thesis, University of California, Berkeley (2019)"
+#  - match: { doi: "10.xxxx/xxxxx" }
+#    featured: true
+#    topics: [surface-sensing]
+
+# Papers that are in no database (book chapters …).
+add: []
+#  - title: "Title"
+#    authors: ["First Author", "Crystal Noel"]
+#    date: "2019-05-01"
+#    venue: "Book title, Publisher"
+#    type: other
+#    url: "https://..."

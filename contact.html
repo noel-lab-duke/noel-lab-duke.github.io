@@ -1,0 +1,37 @@
+---
+layout: default
+title: Contact
+permalink: /contact/
+description: How to reach the Noel Lab, and how to join.
+---
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Contact <span class="sep">/</span> join us</p>
+    <h1>Contact</h1>
+    <p class="lede">For individual lab members, see the <a href="{{ '/people/' | relative_url }}">People</a> page.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap contact-grid">
+    <div>
+      <h2>Find us</h2>
+      <address>
+        Duke University Noel Lab<br>
+        Department of Electrical and Computer Engineering<br>
+        {% for line in site.lab.address %}{{ line }}<br>{% endfor %}
+      </address>
+      <p style="margin-top:18px">
+        <a href="mailto:{{ site.lab.email }}">{{ site.lab.email }}</a><br>
+        {{ site.lab.phone }} (Crystal Noel's office)
+      </p>
+      <p style="margin-top:24px"><a class="arrow-link" href="https://www.openstreetmap.org/search?query=701%20West%20Main%20Street%20Durham%20NC">Open in a map</a></p>
+    </div>
+    <div class="prose">
+      <h2>Joining the lab</h2>
+      <p><strong>Prospective PhD students:</strong> apply to Duke's Electrical and Computer Engineering or Physics PhD program and mention the Noel Lab in your application. You're welcome to email Crystal with your CV and a few lines about your interests.</p>
+      <p><strong>Duke undergraduates and master's students:</strong> independent study and project positions open up most semesters. Email Crystal with your CV and transcript.</p>
+      <p><strong>Postdocs:</strong> positions are advertised through the Duke Quantum Center. Inquiries are welcome at any time.</p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,136 @@
+/* Noel Lab: mobile menu, abstract toggles, publication filters. No dependencies. */
+(function () {
+  "use strict";
+
+  /* Mobile menu */
+  var toggle = document.querySelector(".nav-toggle");
+  var nav = document.getElementById("site-nav");
+  if (toggle && nav) {
+    toggle.addEventListener("click", function () {
+      var open = toggle.getAttribute("aria-expanded") === "true";
+      toggle.setAttribute("aria-expanded", String(!open));
+      nav.classList.toggle("open", !open);
+    });
+  }
+
+  /* Abstract buttons */
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest("[data-toggle-abstract]");
+    if (!btn) return;
+    var box = btn.closest(".pub").querySelector(".pub-abstract");
+    var open = btn.getAttribute("aria-expanded") === "true";
+    btn.setAttribute("aria-expanded", String(!open));
+    box.classList.toggle("open", !open);
+  });
+
+  /* Gallery: album filter + lightbox */
+  var gallery = document.getElementById("gallery");
+  var lb = document.getElementById("lightbox");
+  if (gallery && lb) {
+    var items = function () {
+      return Array.prototype.filter.call(gallery.querySelectorAll(".g-item"), function (f) { return !f.hidden; });
+    };
+    var current = 0;
+    var lbImg = lb.querySelector("img");
+    var lbCap = lb.querySelector("figcaption");
+    var show = function (i) {
+      var list = items();
+      if (!list.length) return;
+      current = (i + list.length) % list.length;
+      var fig = list[current];
+      var img = fig.querySelector("img");
+      var cap = fig.querySelector("figcaption");
+      lbImg.src = img.currentSrc || img.src;
+      lbImg.alt = img.alt;
+      lbCap.innerHTML = cap ? cap.innerHTML : "";
+      lbCap.hidden = !cap;
+    };
+    gallery.addEventListener("click", function (e) {
+      var b = e.target.closest(".g-open");
+      if (!b) return;
+      show(items().indexOf(b.closest(".g-item")));
+      if (lb.showModal) lb.showModal(); else lb.setAttribute("open", "");
+    });
+    lb.querySelector(".lb-prev").addEventListener("click", function () { show(current - 1); });
+    lb.querySelector(".lb-next").addEventListener("click", function () { show(current + 1); });
+    lb.querySelector(".lb-close").addEventListener("click", function () { lb.close(); });
+    lb.addEventListener("click", function (e) { if (e.target === lb) lb.close(); });
+    lb.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") show(current - 1);
+      if (e.key === "ArrowRight") show(current + 1);
+    });
+    var gf = document.querySelector("[data-gallery-filter]");
+    if (gf) gf.addEventListener("click", function (e) {
+      var c = e.target.closest(".chip");
+      if (!c) return;
+      var v = c.getAttribute("data-value");
+      gf.querySelectorAll(".chip").forEach(function (x) { x.setAttribute("aria-pressed", String(x === c)); });
+      gallery.querySelectorAll(".g-item").forEach(function (f) { f.hidden = !!v && f.dataset.album !== v; });
+    });
+  }
+
+  /* Publication filters */
+  var list = document.getElementById("pub-list");
+  if (!list) return;
+  var q = document.getElementById("pub-q");
+  var count = document.getElementById("pub-count");
+  var empty = document.getElementById("pub-empty");
+  var state = { type: "", topic: "", q: "" };
+
+  var params = new URLSearchParams(location.search);
+  state.type = params.get("type") || "";
+  state.topic = params.get("topic") || "";
+  state.q = params.get("q") || "";
+  if (q) q.value = state.q;
+
+  function syncChips() {
+    document.querySelectorAll(".chips[data-filter]").forEach(function (group) {
+      var key = group.getAttribute("data-filter");
+      group.querySelectorAll(".chip").forEach(function (c) {
+        c.setAttribute("aria-pressed", String(c.getAttribute("data-value") === state[key]));
+      });
+    });
+  }
+
+  function apply() {
+    var words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+    var shown = 0;
+    list.querySelectorAll(".pub-year").forEach(function (year) {
+      var any = false;
+      year.querySelectorAll(".pub").forEach(function (p) {
+        var ok = (!state.type || p.dataset.type === state.type) &&
+          (!state.topic || (" " + p.dataset.topics + " ").indexOf(" " + state.topic + " ") >= 0) &&
+          words.every(function (w) { return p.dataset.search.indexOf(w) >= 0; });
+        p.hidden = !ok;
+        if (ok) { any = true; shown++; }
+      });
+      year.hidden = !any;
+    });
+    count.textContent = shown + (shown === 1 ? " paper" : " papers");
+    empty.style.display = shown ? "none" : "block";
+    syncChips();
+    var p = new URLSearchParams();
+    if (state.type) p.set("type", state.type);
+    if (state.topic) p.set("topic", state.topic);
+    if (state.q) p.set("q", state.q);
+    var qs = p.toString();
+    history.replaceState(null, "", location.pathname + (qs ? "?" + qs : ""));
+  }
+
+  document.querySelectorAll(".chips[data-filter]").forEach(function (group) {
+    var key = group.getAttribute("data-filter");
+    group.addEventListener("click", function (e) {
+      var c = e.target.closest(".chip");
+      if (!c) return;
+      var v = c.getAttribute("data-value");
+      state[key] = (key === "topic" && state.topic === v) ? "" : v;
+      apply();
+    });
+  });
+  if (q) q.addEventListener("input", function () { state.q = q.value.trim(); apply(); });
+  var reset = document.getElementById("pub-reset");
+  if (reset) reset.addEventListener("click", function () {
+    state = { type: "", topic: "", q: "" }; if (q) q.value = ""; apply();
+  });
+  apply();
+})();

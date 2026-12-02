@@ -1,0 +1,70 @@
+# Site-wide settings. Restart `jekyll serve` after editing this file.
+
+title: Noel Lab
+tagline: Trapped-ion quantum computing at Duke
+description: >-
+  The Noel Lab at Duke University explores trapped ions as qubits, sensors and
+  controllable quantum systems: quantum computation, electric-field noise sensing, and
+  integrated technology for scalable ion-trap quantum computers.
+url: "https://noel-lab-duke.github.io"   # change if the site moves to a custom domain
+baseurl: ""    # leave empty for an <org>.github.io repo or a custom domain
+
+# Where the site's source lives; used for the "Edit this page" links.
+repository: "noel-lab-duke/noel-lab-duke.github.io"
+
+lab:
+  pi: Crystal Noel
+  email: crystal.noel@duke.edu
+  phone: "+1 (919) 668-2366"
+  address:
+    - Chesterfield Building
+    - 701 West Main St., Suite 2100
+    - Durham, NC 27701, USA
+  affiliations:
+    - name: Electrical & Computer Engineering
+      url: https://ece.duke.edu
+    - name: Department of Physics
+      url: https://physics.duke.edu
+    - name: Duke Quantum Center
+      url: https://quantum.duke.edu
+
+nav:
+  - { title: Research, url: /research/ }
+  - { title: People, url: /people/ }
+  - { title: Publications, url: /publications/ }
+  - { title: Talks, url: /talks/ }
+  - { title: News, url: /news/ }
+  - { title: Gallery, url: /gallery/ }
+  - { title: Contact, url: /contact/ }
+
+markdown: kramdown
+permalink: pretty
+timezone: America/New_York
+
+exclude:
+  - README.md
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - scripts
+  - publications/cache
+  - publications/report.md
+  - publications/sources.yml
+  - publications/overrides.yml
+  - publications/google-scholar.bib
+  - node_modules
+  - .github
+
+# Small pages that forward the old Drupal URLs (/research/quantum-computation …).
+collections:
+  redirects:
+    output: true
+  # One Markdown file per lab member in _people/; each gets a page at /people/<file-name>/
+  people:
+    output: true
+    permalink: /people/:name/
+
+defaults:
+  - scope: { path: "", type: people }
+    values: { layout: person }

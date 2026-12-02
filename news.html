@@ -1,0 +1,31 @@
+---
+layout: default
+title: News
+permalink: /news/
+description: News from the Noel Lab at Duke University.
+---
+{%- assign news = site.data.news | sort: "date" | reverse -%}
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">News <span class="sep">/</span> {{ news.last.date | date: "%Y" }}—{{ news.first.date | date: "%Y" }}</p>
+    <h1>News</h1>
+    <p class="lede">Papers, defenses, awards, visitors and press coverage.</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <ul class="news-list">
+    {%- for n in news %}
+    <li class="news-item" id="{{ n.date | date: '%Y-%m-%d' }}-{{ n.title | slugify }}">
+      <time datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: "%b %-d, %Y" }}</time>
+      <div>
+        {% if n.source %}<div class="src">{{ n.source }}</div>{% endif %}
+        <h3>{% if n.url %}<a href="{{ n.url }}">{{ n.title }}{% if n.source %} ↗{% endif %}</a>{% else %}{{ n.title }}{% endif %}</h3>
+        {% if n.body %}<div class="body">{{ n.body | markdownify }}</div>{% endif %}
+      </div>
+      <div>{% if n.image %}<img src="{{ n.image | relative_url }}" alt="" loading="lazy">{% endif %}</div>
+    </li>
+    {%- endfor %}
+  </ul>
+</div>
+<div class="section"></div>

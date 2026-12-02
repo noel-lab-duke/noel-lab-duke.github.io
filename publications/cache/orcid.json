@@ -1,0 +1,3610 @@
+[
+ {
+  "citation": null,
+  "contributors": {
+   "contributor": [
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Kushal Seetharam"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Debopriyo Biswas"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Crystal Noel"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Andrew Risinger"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Daiwei Zhu"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Or Katz"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Sambuddha Chattopadhyay"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Marko Cetina"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Christopher Monroe"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Eugene Demler"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Dries Sels"
+     }
+    }
+   ]
+  },
+  "country": null,
+  "created-date": {
+   "value": 1700249094502
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.1126/sciadv.adh2594"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.1126/sciadv.adh2594"
+     },
+     "external-id-value": "10.1126/sciadv.adh2594"
+    }
+   ]
+  },
+  "journal-title": {
+   "value": "Science Advances"
+  },
+  "language-code": null,
+  "last-modified-date": {
+   "value": 1704850716081
+  },
+  "path": "/0000-0002-2977-2747/work/146890641",
+  "publication-date": {
+   "day": {
+    "value": "17"
+   },
+   "month": {
+    "value": "11"
+   },
+   "year": {
+    "value": "2023"
+   }
+  },
+  "put-code": 146890641,
+  "short-description": null,
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": {
+    "host": "orcid.org",
+    "path": "0000-0001-9884-1913",
+    "uri": "https://orcid.org/client/0000-0001-9884-1913"
+   },
+   "source-name": {
+    "value": "Crossref"
+   },
+   "source-orcid": null
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "Digital quantum simulation of NMR experiments"
+   },
+   "translated-title": null
+  },
+  "type": "journal-article",
+  "url": {
+   "value": "https://doi.org/10.1126/sciadv.adh2594"
+  },
+  "visibility": "public"
+ },
+ {
+  "citation": null,
+  "contributors": {
+   "contributor": [
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Dripto M. Debroy"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Laird Egan"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Crystal Noel"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Andrew Risinger"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Daiwei Zhu"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Debopriyo Biswas"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Marko Cetina"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Chris Monroe"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Kenneth R. Brown"
+     }
+    }
+   ]
+  },
+  "country": null,
+  "created-date": {
+   "value": 1638824929363
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.1103/physrevlett.127.240501"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.1103/PhysRevLett.127.240501"
+     },
+     "external-id-value": "10.1103/PhysRevLett.127.240501"
+    }
+   ]
+  },
+  "journal-title": {
+   "value": "Physical Review Letters"
+  },
+  "language-code": null,
+  "last-modified-date": {
+   "value": 1654167187937
+  },
+  "path": "/0000-0002-2977-2747/work/104325394",
+  "publication-date": {
+   "day": {
+    "value": "06"
+   },
+   "month": {
+    "value": "12"
+   },
+   "year": {
+    "value": "2021"
+   }
+  },
+  "put-code": 104325394,
+  "short-description": null,
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": {
+    "host": "orcid.org",
+    "path": "0000-0001-9884-1913",
+    "uri": "https://orcid.org/client/0000-0001-9884-1913"
+   },
+   "source-name": {
+    "value": "Crossref"
+   },
+   "source-orcid": null
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "Optimizing Stabilizer Parities for Improved Logical Qubit Memories"
+   },
+   "translated-title": null
+  },
+  "type": "journal-article",
+  "url": {
+   "value": "https://doi.org/10.1103/PhysRevLett.127.240501"
+  },
+  "visibility": "public"
+ },
+ {
+  "citation": {
+   "citation-type": "bibtex",
+   "citation-value": "<head>\n<META HTTP-EQUIV=\"Refresh\" CONTENT=\"0;URL=/servlet/useragent\">\n</head>\n"
+  },
+  "contributors": {
+   "contributor": [
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "D. Zhu"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Z. P. Cian"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "C. Noel"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "A. Risinger"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "D. Biswas"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "L. Egan"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Y. Zhu"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "A. M. Green"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "C. Huerta Alderete"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "N. H. Nguyen"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Q. Wang"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "A. Maksymov"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Y. Nam"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "M. Cetina"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "N. M. Linke"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "M. Hafezi"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "C. Monroe"
+     }
+    }
+   ]
+  },
+  "country": null,
+  "created-date": {
+   "value": 1667547028013
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.1038/s41467-022-34279-5"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.1038/s41467-022-34279-5"
+     },
+     "external-id-value": "10.1038/s41467-022-34279-5"
+    }
+   ]
+  },
+  "journal-title": {
+   "value": "Nature Communications"
+  },
+  "language-code": null,
+  "last-modified-date": {
+   "value": 1667547028013
+  },
+  "path": "/0000-0002-2977-2747/work/122096486",
+  "publication-date": {
+   "day": {
+    "value": "04"
+   },
+   "month": {
+    "value": "11"
+   },
+   "year": {
+    "value": "2022"
+   }
+  },
+  "put-code": 122096486,
+  "short-description": null,
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": {
+    "host": "orcid.org",
+    "path": "0000-0001-9884-1913",
+    "uri": "https://orcid.org/client/0000-0001-9884-1913"
+   },
+   "source-name": {
+    "value": "Crossref"
+   },
+   "source-orcid": null
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "Cross-platform comparison of arbitrary quantum states"
+   },
+   "translated-title": null
+  },
+  "type": "journal-article",
+  "url": {
+   "value": "https://doi.org/10.1038/s41467-022-34279-5"
+  },
+  "visibility": "public"
+ },
+ {
+  "citation": null,
+  "contributors": {
+   "contributor": [
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "M. Cetina"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "L.N. Egan"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "C. Noel"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "M.L. Goldman"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "D. Biswas"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "A.R. Risinger"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "D. Zhu"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "C. Monroe"
+     }
+    }
+   ]
+  },
+  "country": null,
+  "created-date": {
+   "value": 1646370012842
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.1103/prxquantum.3.010334"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.1103/PRXQuantum.3.010334"
+     },
+     "external-id-value": "10.1103/PRXQuantum.3.010334"
+    }
+   ]
+  },
+  "journal-title": {
+   "value": "PRX Quantum"
+  },
+  "language-code": null,
+  "last-modified-date": {
+   "value": 1654204740761
+  },
+  "path": "/0000-0002-2977-2747/work/109204849",
+  "publication-date": {
+   "day": {
+    "value": "02"
+   },
+   "month": {
+    "value": "03"
+   },
+   "year": {
+    "value": "2022"
+   }
+  },
+  "put-code": 109204849,
+  "short-description": null,
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": {
+    "host": "orcid.org",
+    "path": "0000-0001-9884-1913",
+    "uri": "https://orcid.org/client/0000-0001-9884-1913"
+   },
+   "source-name": {
+    "value": "Crossref"
+   },
+   "source-orcid": null
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "Control of Transverse Motion for Quantum Gates on Individually Addressed Atomic Qubits"
+   },
+   "translated-title": null
+  },
+  "type": "journal-article",
+  "url": {
+   "value": "https://doi.org/10.1103/PRXQuantum.3.010334"
+  },
+  "visibility": "public"
+ },
+ {
+  "citation": null,
+  "contributors": {
+   "contributor": [
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Crystal Noel"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Pradeep Niroula"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Daiwei Zhu"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Andrew Risinger"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Laird Egan"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Debopriyo Biswas"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Marko Cetina"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Alexey V. Gorshkov"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Michael J. Gullans"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "David A. Huse"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Christopher Monroe"
+     }
+    }
+   ]
+  },
+  "country": null,
+  "created-date": {
+   "value": 1654191992373
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.1038/s41567-022-01619-7"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.1038/s41567-022-01619-7"
+     },
+     "external-id-value": "10.1038/s41567-022-01619-7"
+    }
+   ]
+  },
+  "journal-title": {
+   "value": "Nature Physics"
+  },
+  "language-code": null,
+  "last-modified-date": {
+   "value": 1657760934274
+  },
+  "path": "/0000-0002-2977-2747/work/113930008",
+  "publication-date": {
+   "day": null,
+   "month": {
+    "value": "07"
+   },
+   "year": {
+    "value": "2022"
+   }
+  },
+  "put-code": 113930008,
+  "short-description": null,
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": {
+    "host": "orcid.org",
+    "path": "0000-0001-9884-1913",
+    "uri": "https://orcid.org/client/0000-0001-9884-1913"
+   },
+   "source-name": {
+    "value": "Crossref"
+   },
+   "source-orcid": null
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "Measurement-induced quantum phases realized in a trapped-ion quantum computer"
+   },
+   "translated-title": null
+  },
+  "type": "journal-article",
+  "url": {
+   "value": "https://doi.org/10.1038/s41567-022-01619-7"
+  },
+  "visibility": "public"
+ },
+ {
+  "citation": {
+   "citation-type": "bibtex",
+   "citation-value": "@article{Berlin_Udi_2022,\tdoi = {10.1103/physrevb.106.035409},\turl = {https://doi.org/10.1103%2Fphysrevb.106.035409},\tyear = 2022,\tmonth = {jul},\tpublisher = {American Physical Society ({APS})},\tvolume = {106},\tnumber = {3},\tauthor = {Maya Berlin-Udi and Clemens Matthiesen and P. N. Thomas Lloyd and Alberto M. Alonso and Crystal Noel and Benjamin Saarel and Christine A. Orme and Chang-Eun Kim and Art J. Nelson and Keith G. Ray and Vincenzo Lordi and Hartmut Häffner},\ttitle = {Changes in electric field noise due to thermal transformation of a surface ion trap},\tjournal = {Physical Review B}}"
+  },
+  "contributors": {
+   "contributor": []
+  },
+  "country": null,
+  "created-date": {
+   "value": 1658181545791
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.1103/physrevb.106.035409"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.1103/physrevb.106.035409"
+     },
+     "external-id-value": "10.1103/physrevb.106.035409"
+    },
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "2469-9950"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "part-of",
+     "external-id-type": "issn",
+     "external-id-url": {
+      "value": "https://portal.issn.org/resource/ISSN/2469-9950"
+     },
+     "external-id-value": "2469-9950"
+    },
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "2469-9969"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "part-of",
+     "external-id-type": "issn",
+     "external-id-url": {
+      "value": "https://portal.issn.org/resource/ISSN/2469-9969"
+     },
+     "external-id-value": "2469-9969"
+    }
+   ]
+  },
+  "journal-title": {
+   "value": "Physical Review B"
+  },
+  "language-code": "en",
+  "last-modified-date": {
+   "value": 1658181545791
+  },
+  "path": "/0000-0002-2977-2747/work/116009631",
+  "publication-date": {
+   "day": {
+    "value": "11"
+   },
+   "month": {
+    "value": "07"
+   },
+   "year": {
+    "value": "2022"
+   }
+  },
+  "put-code": 116009631,
+  "short-description": null,
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": null,
+   "source-name": {
+    "value": "Crystal Noel"
+   },
+   "source-orcid": {
+    "host": "orcid.org",
+    "path": "0000-0002-2977-2747",
+    "uri": "https://orcid.org/0000-0002-2977-2747"
+   }
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "Changes in electric field noise due to thermal transformation of a surface ion trap"
+   },
+   "translated-title": null
+  },
+  "type": "journal-article",
+  "url": {
+   "value": "http://dx.doi.org/10.1103/physrevb.106.035409"
+  },
+  "visibility": "public"
+ },
+ {
+  "citation": {
+   "citation-type": "bibtex",
+   "citation-value": "@article{Wang_2015,\tdoi = {10.1088/0953-4075/48/20/205002},\turl = {https://doi.org/10.1088%2F0953-4075%2F48%2F20%2F205002},\tyear = 2015,\tmonth = {sep},\tpublisher = {{IOP} Publishing},\tvolume = {48},\tnumber = {20},\tpages = {205002},\tauthor = {Po-Jen Wang and Tongcang Li and C Noel and A Chuang and Xiang Zhang and H Häffner},\ttitle = {Surface traps for freely rotating ion ring crystals},\tjournal = {Journal of Physics B: Atomic, Molecular and Optical Physics}}"
+  },
+  "contributors": {
+   "contributor": []
+  },
+  "country": null,
+  "created-date": {
+   "value": 1658181602923
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.1088/0953-4075/48/20/205002"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.1088/0953-4075/48/20/205002"
+     },
+     "external-id-value": "10.1088/0953-4075/48/20/205002"
+    },
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "0953-4075"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "part-of",
+     "external-id-type": "issn",
+     "external-id-url": {
+      "value": "https://portal.issn.org/resource/ISSN/0953-4075"
+     },
+     "external-id-value": "0953-4075"
+    },
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "1361-6455"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "part-of",
+     "external-id-type": "issn",
+     "external-id-url": {
+      "value": "https://portal.issn.org/resource/ISSN/1361-6455"
+     },
+     "external-id-value": "1361-6455"
+    }
+   ]
+  },
+  "journal-title": {
+   "value": "Journal of Physics B: Atomic, Molecular and Optical Physics"
+  },
+  "language-code": null,
+  "last-modified-date": {
+   "value": 1658181602923
+  },
+  "path": "/0000-0002-2977-2747/work/116009650",
+  "publication-date": {
+   "day": {
+    "value": "28"
+   },
+   "month": {
+    "value": "10"
+   },
+   "year": {
+    "value": "2015"
+   }
+  },
+  "put-code": 116009650,
+  "short-description": null,
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": null,
+   "source-name": {
+    "value": "Crystal Noel"
+   },
+   "source-orcid": {
+    "host": "orcid.org",
+    "path": "0000-0002-2977-2747",
+    "uri": "https://orcid.org/0000-0002-2977-2747"
+   }
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "Surface traps for freely rotating ion ring crystals"
+   },
+   "translated-title": null
+  },
+  "type": "journal-article",
+  "url": {
+   "value": "http://dx.doi.org/10.1088/0953-4075/48/20/205002"
+  },
+  "visibility": "public"
+ },
+ {
+  "citation": {
+   "citation-type": "bibtex",
+   "citation-value": "@article{Li_2017,\tdoi = {10.1103/physrevlett.118.053001},\turl = {https://doi.org/10.1103%2Fphysrevlett.118.053001},\tyear = 2017,\tmonth = {jan},\tpublisher = {American Physical Society ({APS})},\tvolume = {118},\tnumber = {5},\tauthor = {Hao-Kun Li and Erik Urban and Crystal Noel and Alexander Chuang and Yang Xia and Anthony Ransford and Boerge Hemmerling and Yuan Wang and Tongcang Li and Hartmut Häffner and Xiang Zhang},\ttitle = {Realization of Translational Symmetry in Trapped Cold Ion Rings},\tjournal = {Physical Review Letters}}"
+  },
+  "contributors": {
+   "contributor": []
+  },
+  "country": null,
+  "created-date": {
+   "value": 1658181612668
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.1103/physrevlett.118.053001"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.1103/physrevlett.118.053001"
+     },
+     "external-id-value": "10.1103/physrevlett.118.053001"
+    },
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "0031-9007"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "part-of",
+     "external-id-type": "issn",
+     "external-id-url": {
+      "value": "https://portal.issn.org/resource/ISSN/0031-9007"
+     },
+     "external-id-value": "0031-9007"
+    },
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "1079-7114"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "part-of",
+     "external-id-type": "issn",
+     "external-id-url": {
+      "value": "https://portal.issn.org/resource/ISSN/1079-7114"
+     },
+     "external-id-value": "1079-7114"
+    }
+   ]
+  },
+  "journal-title": {
+   "value": "Physical Review Letters"
+  },
+  "language-code": "en",
+  "last-modified-date": {
+   "value": 1658181612668
+  },
+  "path": "/0000-0002-2977-2747/work/116009651",
+  "publication-date": {
+   "day": {
+    "value": "31"
+   },
+   "month": {
+    "value": "01"
+   },
+   "year": {
+    "value": "2017"
+   }
+  },
+  "put-code": 116009651,
+  "short-description": null,
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": null,
+   "source-name": {
+    "value": "Crystal Noel"
+   },
+   "source-orcid": {
+    "host": "orcid.org",
+    "path": "0000-0002-2977-2747",
+    "uri": "https://orcid.org/0000-0002-2977-2747"
+   }
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "Realization of Translational Symmetry in Trapped Cold Ion Rings"
+   },
+   "translated-title": null
+  },
+  "type": "journal-article",
+  "url": {
+   "value": "http://dx.doi.org/10.1103/physrevlett.118.053001"
+  },
+  "visibility": "public"
+ },
+ {
+  "citation": {
+   "citation-type": "bibtex",
+   "citation-value": "@article{Vermeyden_2013,\tdoi = {10.1103/physreva.87.032105},\turl = {https://doi.org/10.1103%2Fphysreva.87.032105},\tyear = 2013,\tmonth = {mar},\tpublisher = {American Physical Society ({APS})},\tvolume = {87},\tnumber = {3},\tauthor = {L. Vermeyden and M. Bonsma and C. Noel and J. M. Donohue and E. Wolfe and K. J. Resch},\ttitle = {Experimental violation of three families of Bell{\\textquotesingle}s inequalities},\tjournal = {Physical Review A}}"
+  },
+  "contributors": {
+   "contributor": []
+  },
+  "country": null,
+  "created-date": {
+   "value": 1658181578954
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.1103/physreva.87.032105"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.1103/physreva.87.032105"
+     },
+     "external-id-value": "10.1103/physreva.87.032105"
+    },
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "1050-2947"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "part-of",
+     "external-id-type": "issn",
+     "external-id-url": {
+      "value": "https://portal.issn.org/resource/ISSN/1050-2947"
+     },
+     "external-id-value": "1050-2947"
+    },
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "1094-1622"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "part-of",
+     "external-id-type": "issn",
+     "external-id-url": {
+      "value": "https://portal.issn.org/resource/ISSN/1094-1622"
+     },
+     "external-id-value": "1094-1622"
+    }
+   ]
+  },
+  "journal-title": {
+   "value": "Physical Review A"
+  },
+  "language-code": "en",
+  "last-modified-date": {
+   "value": 1658181578954
+  },
+  "path": "/0000-0002-2977-2747/work/116009640",
+  "publication-date": {
+   "day": {
+    "value": "08"
+   },
+   "month": {
+    "value": "03"
+   },
+   "year": {
+    "value": "2013"
+   }
+  },
+  "put-code": 116009640,
+  "short-description": null,
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": null,
+   "source-name": {
+    "value": "Crystal Noel"
+   },
+   "source-orcid": {
+    "host": "orcid.org",
+    "path": "0000-0002-2977-2747",
+    "uri": "https://orcid.org/0000-0002-2977-2747"
+   }
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "Experimental violation of three families of Bell's inequalities"
+   },
+   "translated-title": null
+  },
+  "type": "journal-article",
+  "url": {
+   "value": "http://dx.doi.org/10.1103/physreva.87.032105"
+  },
+  "visibility": "public"
+ },
+ {
+  "citation": {
+   "citation-type": "bibtex",
+   "citation-value": "@article{Noel_2019,\tdoi = {10.1103/physreva.99.063427},\turl = {https://doi.org/10.1103%2Fphysreva.99.063427},\tyear = 2019,\tmonth = {jun},\tpublisher = {American Physical Society ({APS})},\tvolume = {99},\tnumber = {6},\tauthor = {Crystal Noel and Maya Berlin-Udi and Clemens Matthiesen and Jessica Yu and Yi Zhou and Vincenzo Lordi and Hartmut Häffner},\ttitle = {Electric-field noise from thermally activated fluctuators in a surface ion trap},\tjournal = {Physical Review A}}"
+  },
+  "contributors": {
+   "contributor": []
+  },
+  "country": null,
+  "created-date": {
+   "value": 1658181645930
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.1103/physreva.99.063427"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.1103/physreva.99.063427"
+     },
+     "external-id-value": "10.1103/physreva.99.063427"
+    },
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "2469-9926"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "part-of",
+     "external-id-type": "issn",
+     "external-id-url": {
+      "value": "https://portal.issn.org/resource/ISSN/2469-9926"
+     },
+     "external-id-value": "2469-9926"
+    },
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "2469-9934"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "part-of",
+     "external-id-type": "issn",
+     "external-id-url": {
+      "value": "https://portal.issn.org/resource/ISSN/2469-9934"
+     },
+     "external-id-value": "2469-9934"
+    }
+   ]
+  },
+  "journal-title": {
+   "value": "Physical Review A"
+  },
+  "language-code": "en",
+  "last-modified-date": {
+   "value": 1658181645930
+  },
+  "path": "/0000-0002-2977-2747/work/116009663",
+  "publication-date": {
+   "day": {
+    "value": "26"
+   },
+   "month": {
+    "value": "06"
+   },
+   "year": {
+    "value": "2019"
+   }
+  },
+  "put-code": 116009663,
+  "short-description": null,
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": null,
+   "source-name": {
+    "value": "Crystal Noel"
+   },
+   "source-orcid": {
+    "host": "orcid.org",
+    "path": "0000-0002-2977-2747",
+    "uri": "https://orcid.org/0000-0002-2977-2747"
+   }
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "Electric-field noise from thermally activated fluctuators in a surface ion trap"
+   },
+   "translated-title": null
+  },
+  "type": "journal-article",
+  "url": {
+   "value": "http://dx.doi.org/10.1103/physreva.99.063427"
+  },
+  "visibility": "public"
+ },
+ {
+  "citation": {
+   "citation-type": "bibtex",
+   "citation-value": "@article{Egan_2021,\tdoi = {10.1038/s41586-021-03928-y},\turl = {https://doi.org/10.1038%2Fs41586-021-03928-y},\tyear = 2021,\tmonth = {oct},\tpublisher = {Springer Science and Business Media {LLC}},\tvolume = {598},\tnumber = {7880},\tpages = {281--286},\tauthor = {Laird Egan and Dripto M. Debroy and Crystal Noel and Andrew Risinger and Daiwei Zhu and Debopriyo Biswas and Michael Newman and Muyuan Li and Kenneth R. Brown and Marko Cetina and Christopher Monroe},\ttitle = {Fault-tolerant control of an error-corrected qubit},\tjournal = {Nature}}"
+  },
+  "contributors": {
+   "contributor": [
+    {
+     "contributor-attributes": null,
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0000-0002-2977-2747",
+      "uri": "https://orcid.org/0000-0002-2977-2747"
+     },
+     "credit-name": {
+      "value": "Crystal Noel"
+     }
+    }
+   ]
+  },
+  "country": null,
+  "created-date": {
+   "value": 1664992107143
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.1038/s41586-021-03928-y"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.1038/s41586-021-03928-y"
+     },
+     "external-id-value": "10.1038/s41586-021-03928-y"
+    },
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "0028-0836"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "part-of",
+     "external-id-type": "issn",
+     "external-id-url": {
+      "value": "https://portal.issn.org/resource/ISSN/0028-0836"
+     },
+     "external-id-value": "0028-0836"
+    },
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "1476-4687"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "part-of",
+     "external-id-type": "issn",
+     "external-id-url": {
+      "value": "https://portal.issn.org/resource/ISSN/1476-4687"
+     },
+     "external-id-value": "1476-4687"
+    }
+   ]
+  },
+  "journal-title": {
+   "value": "Nature"
+  },
+  "language-code": "en",
+  "last-modified-date": {
+   "value": 1664992107143
+  },
+  "path": "/0000-0002-2977-2747/work/120241701",
+  "publication-date": {
+   "day": {
+    "value": "14"
+   },
+   "month": {
+    "value": "10"
+   },
+   "year": {
+    "value": "2021"
+   }
+  },
+  "put-code": 120241701,
+  "short-description": null,
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": null,
+   "source-name": {
+    "value": "Crystal Noel"
+   },
+   "source-orcid": {
+    "host": "orcid.org",
+    "path": "0000-0002-2977-2747",
+    "uri": "https://orcid.org/0000-0002-2977-2747"
+   }
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "Fault-tolerant control of an error-corrected qubit"
+   },
+   "translated-title": null
+  },
+  "type": "journal-article",
+  "url": {
+   "value": "http://dx.doi.org/10.1038/s41586-021-03928-y"
+  },
+  "visibility": "public"
+ },
+ {
+  "citation": null,
+  "contributors": {
+   "contributor": [
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "A. Paul"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "C. Noel"
+     }
+    }
+   ]
+  },
+  "country": null,
+  "created-date": {
+   "value": 1729814918364
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.1103/physrevapplied.22.044033"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.1103/PhysRevApplied.22.044033"
+     },
+     "external-id-value": "10.1103/PhysRevApplied.22.044033"
+    }
+   ]
+  },
+  "journal-title": {
+   "value": "Physical Review Applied"
+  },
+  "language-code": null,
+  "last-modified-date": {
+   "value": 1729814918364
+  },
+  "path": "/0000-0002-2977-2747/work/170268451",
+  "publication-date": {
+   "day": {
+    "value": "15"
+   },
+   "month": {
+    "value": "10"
+   },
+   "year": {
+    "value": "2024"
+   }
+  },
+  "put-code": 170268451,
+  "short-description": null,
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": {
+    "host": "orcid.org",
+    "path": "0000-0001-9884-1913",
+    "uri": "https://orcid.org/client/0000-0001-9884-1913"
+   },
+   "source-name": {
+    "value": "Crossref"
+   },
+   "source-orcid": null
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "Ion-chain sympathetic cooling and gate dynamics"
+   },
+   "translated-title": null
+  },
+  "type": "journal-article",
+  "url": {
+   "value": "https://doi.org/10.1103/PhysRevApplied.22.044033"
+  },
+  "visibility": "public"
+ },
+ {
+  "citation": null,
+  "contributors": {
+   "contributor": [
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Daiwei Zhu"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Gregory D. Kahanamoku-Meyer"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Laura Lewis"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Crystal Noel"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Or Katz"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Bahaa Harraz"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Qingfeng Wang"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Andrew Risinger"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Lei Feng"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Debopriyo Biswas"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Laird Egan"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Alexandru Gheorghiu"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Yunseong Nam"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Thomas Vidick"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Umesh Vazirani"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Norman Y. Yao"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Marko Cetina"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Christopher Monroe"
+     }
+    }
+   ]
+  },
+  "country": null,
+  "created-date": {
+   "value": 1691083491721
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.1038/s41567-023-02162-9"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.1038/s41567-023-02162-9"
+     },
+     "external-id-value": "10.1038/s41567-023-02162-9"
+    }
+   ]
+  },
+  "journal-title": {
+   "value": "Nature Physics"
+  },
+  "language-code": null,
+  "last-modified-date": {
+   "value": 1699547979973
+  },
+  "path": "/0000-0002-2977-2747/work/139842082",
+  "publication-date": {
+   "day": null,
+   "month": {
+    "value": "11"
+   },
+   "year": {
+    "value": "2023"
+   }
+  },
+  "put-code": 139842082,
+  "short-description": null,
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": {
+    "host": "orcid.org",
+    "path": "0000-0001-9884-1913",
+    "uri": "https://orcid.org/client/0000-0001-9884-1913"
+   },
+   "source-name": {
+    "value": "Crossref"
+   },
+   "source-orcid": null
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "Interactive cryptographic proofs of quantumness using mid-circuit measurements"
+   },
+   "translated-title": null
+  },
+  "type": "journal-article",
+  "url": {
+   "value": "https://doi.org/10.1038/s41567-023-02162-9"
+  },
+  "visibility": "public"
+ },
+ {
+  "citation": null,
+  "contributors": {
+   "contributor": [
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Laura Lewis"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Daiwei Zhu"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Alexandru Gheorghiu"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Crystal Noel"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Or Katz"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Bahaa Harraz"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Qingfeng Wang"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Andrew Risinger"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Lei Feng"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Debopriyo Biswas"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Laird Egan"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Thomas Vidick"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Marko Cetina"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Christopher Monroe"
+     }
+    }
+   ]
+  },
+  "country": null,
+  "created-date": {
+   "value": 1704813566189
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.1103/physreva.109.012610"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.1103/PhysRevA.109.012610"
+     },
+     "external-id-value": "10.1103/PhysRevA.109.012610"
+    }
+   ]
+  },
+  "journal-title": {
+   "value": "Physical Review A"
+  },
+  "language-code": null,
+  "last-modified-date": {
+   "value": 1704813566189
+  },
+  "path": "/0000-0002-2977-2747/work/150293213",
+  "publication-date": {
+   "day": {
+    "value": "09"
+   },
+   "month": {
+    "value": "01"
+   },
+   "year": {
+    "value": "2024"
+   }
+  },
+  "put-code": 150293213,
+  "short-description": null,
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": {
+    "host": "orcid.org",
+    "path": "0000-0001-9884-1913",
+    "uri": "https://orcid.org/client/0000-0001-9884-1913"
+   },
+   "source-name": {
+    "value": "Crossref"
+   },
+   "source-orcid": null
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "Experimental implementation of an efficient test of quantumness"
+   },
+   "translated-title": null
+  },
+  "type": "journal-article",
+  "url": {
+   "value": "https://doi.org/10.1103/PhysRevA.109.012610"
+  },
+  "visibility": "public"
+ },
+ {
+  "citation": null,
+  "contributors": {
+   "contributor": [
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Crystal Noel"
+     }
+    }
+   ]
+  },
+  "country": null,
+  "created-date": {
+   "value": 1784303401091
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.1038/d41586-026-01702-6"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.1038/d41586-026-01702-6"
+     },
+     "external-id-value": "10.1038/d41586-026-01702-6"
+    },
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "0028-0836"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "part-of",
+     "external-id-type": "issn",
+     "external-id-url": {
+      "value": "https://portal.issn.org/resource/ISSN/0028-0836"
+     },
+     "external-id-value": "0028-0836"
+    },
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "1476-4687"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "part-of",
+     "external-id-type": "issn",
+     "external-id-url": {
+      "value": "https://portal.issn.org/resource/ISSN/1476-4687"
+     },
+     "external-id-value": "1476-4687"
+    }
+   ]
+  },
+  "journal-title": {
+   "value": "Nature"
+  },
+  "language-code": "en",
+  "last-modified-date": {
+   "value": 1784303401091
+  },
+  "path": "/0000-0002-2977-2747/work/221018658",
+  "publication-date": {
+   "day": {
+    "value": "02"
+   },
+   "month": {
+    "value": "07"
+   },
+   "year": {
+    "value": "2026"
+   }
+  },
+  "put-code": 221018658,
+  "short-description": null,
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": null,
+   "source-name": {
+    "value": "Crystal Noel"
+   },
+   "source-orcid": {
+    "host": "orcid.org",
+    "path": "0000-0002-2977-2747",
+    "uri": "https://orcid.org/0000-0002-2977-2747"
+   }
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "Reconfigurable quantum computer juggles 98 qubits"
+   },
+   "translated-title": null
+  },
+  "type": "journal-article",
+  "url": {
+   "value": "http://dx.doi.org/10.1038/d41586-026-01702-6"
+  },
+  "visibility": "public"
+ },
+ {
+  "citation": null,
+  "contributors": {
+   "contributor": [
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Pradeep Niroula"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Christopher David White"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Qingfeng Wang"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Sonika Johri"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Daiwei Zhu"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Christopher Monroe"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Crystal Noel"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Michael J. Gullans"
+     }
+    }
+   ]
+  },
+  "country": null,
+  "created-date": {
+   "value": 1727086718429
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.1038/s41567-024-02637-3"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.1038/s41567-024-02637-3"
+     },
+     "external-id-value": "10.1038/s41567-024-02637-3"
+    }
+   ]
+  },
+  "journal-title": {
+   "value": "Nature Physics"
+  },
+  "language-code": null,
+  "last-modified-date": {
+   "value": 1731346616062
+  },
+  "path": "/0000-0002-2977-2747/work/168065845",
+  "publication-date": {
+   "day": null,
+   "month": {
+    "value": "11"
+   },
+   "year": {
+    "value": "2024"
+   }
+  },
+  "put-code": 168065845,
+  "short-description": null,
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": {
+    "host": "orcid.org",
+    "path": "0000-0001-9884-1913",
+    "uri": "https://orcid.org/client/0000-0001-9884-1913"
+   },
+   "source-name": {
+    "value": "Crossref"
+   },
+   "source-orcid": null
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "Phase transition in magic with random quantum circuits"
+   },
+   "translated-title": null
+  },
+  "type": "journal-article",
+  "url": {
+   "value": "https://doi.org/10.1038/s41567-024-02637-3"
+  },
+  "visibility": "public"
+ },
+ {
+  "citation": null,
+  "contributors": {
+   "contributor": [
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Yichao Yu"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Keqin Yan"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Debopriyo Biswas"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Vivian Ni Zhang"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Bahaa Harraz"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Crystal Noel"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Christopher Monroe"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Alexander Kozhanov"
+     }
+    }
+   ]
+  },
+  "country": null,
+  "created-date": {
+   "value": 1767191840109
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.1103/qfvd-93lw"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.1103/qfvd-93lw"
+     },
+     "external-id-value": "10.1103/qfvd-93lw"
+    }
+   ]
+  },
+  "journal-title": {
+   "value": "Physical Review Research"
+  },
+  "language-code": null,
+  "last-modified-date": {
+   "value": 1767191840109
+  },
+  "path": "/0000-0002-2977-2747/work/201118999",
+  "publication-date": {
+   "day": {
+    "value": "31"
+   },
+   "month": {
+    "value": "12"
+   },
+   "year": {
+    "value": "2025"
+   }
+  },
+  "put-code": 201118999,
+  "short-description": null,
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": {
+    "host": "orcid.org",
+    "path": "0000-0001-9884-1913",
+    "uri": "https://orcid.org/client/0000-0001-9884-1913"
+   },
+   "source-name": {
+    "value": "Crossref"
+   },
+   "source-orcid": null
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "In situ midcircuit qubit measurement and reset in a single-species trapped-ion quantum computing system"
+   },
+   "translated-title": null
+  },
+  "type": "journal-article",
+  "url": {
+   "value": "https://doi.org/10.1103/qfvd-93lw"
+  },
+  "visibility": "public"
+ },
+ {
+  "citation": null,
+  "contributors": {
+   "contributor": [
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0009-0001-9448-9446",
+      "uri": "https://orcid.org/0009-0001-9448-9446"
+     },
+     "credit-name": {
+      "value": "Zuo-Yao Chen"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0009-0006-0938-3177",
+      "uri": "https://orcid.org/0009-0006-0938-3177"
+     },
+     "credit-name": {
+      "value": "Isabella Goetting"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "George Toh"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0000-0002-7110-3678",
+      "uri": "https://orcid.org/0000-0002-7110-3678"
+     },
+     "credit-name": {
+      "value": "Yichao Yu"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0009-0008-6012-5012",
+      "uri": "https://orcid.org/0009-0008-6012-5012"
+     },
+     "credit-name": {
+      "value": "Mikhail Shalaev"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Sagnik Saha"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0009-0005-0912-5496",
+      "uri": "https://orcid.org/0009-0005-0912-5496"
+     },
+     "credit-name": {
+      "value": "Ashish Kalakuntla"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0009-0005-9373-7072",
+      "uri": "https://orcid.org/0009-0005-9373-7072"
+     },
+     "credit-name": {
+      "value": "Harriet Bufan Shi"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Christopher Monroe"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0000-0003-1324-1332",
+      "uri": "https://orcid.org/0000-0003-1324-1332"
+     },
+     "credit-name": {
+      "value": "Alexander Kozhanov"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0000-0002-2977-2747",
+      "uri": "https://orcid.org/0000-0002-2977-2747"
+     },
+     "credit-name": {
+      "value": "Crystal Noel"
+     }
+    }
+   ]
+  },
+  "country": null,
+  "created-date": {
+   "value": 1774022064600
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.1103/ct8k-jgsn"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.1103/ct8k-jgsn"
+     },
+     "external-id-value": "10.1103/ct8k-jgsn"
+    },
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "2469-9926"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "part-of",
+     "external-id-type": "issn",
+     "external-id-url": {
+      "value": "https://portal.issn.org/resource/ISSN/2469-9926"
+     },
+     "external-id-value": "2469-9926"
+    },
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "2469-9934"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "part-of",
+     "external-id-type": "issn",
+     "external-id-url": {
+      "value": "https://portal.issn.org/resource/ISSN/2469-9934"
+     },
+     "external-id-value": "2469-9934"
+    }
+   ]
+  },
+  "journal-title": {
+   "value": "Physical Review A"
+  },
+  "language-code": "en",
+  "last-modified-date": {
+   "value": 1774022064600
+  },
+  "path": "/0000-0002-2977-2747/work/209126346",
+  "publication-date": {
+   "day": {
+    "value": "05"
+   },
+   "month": {
+    "value": "01"
+   },
+   "year": {
+    "value": "2026"
+   }
+  },
+  "put-code": 209126346,
+  "short-description": null,
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": null,
+   "source-name": {
+    "value": "Crystal Noel"
+   },
+   "source-orcid": {
+    "host": "orcid.org",
+    "path": "0000-0002-2977-2747",
+    "uri": "https://orcid.org/0000-0002-2977-2747"
+   }
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "Noninvasive mid-circuit measurement and reset on atomic qubits"
+   },
+   "translated-title": null
+  },
+  "type": "journal-article",
+  "url": {
+   "value": "http://dx.doi.org/10.1103/ct8k-jgsn"
+  },
+  "visibility": "public"
+ },
+ {
+  "citation": null,
+  "contributors": {
+   "contributor": [
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Joseph M. Ryan"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Simon Gorbaty"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Thomas J. Kessler"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Mitchell G. Peaks"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Stephen W. Teitsworth"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Crystal Noel"
+     }
+    }
+   ]
+  },
+  "country": null,
+  "created-date": {
+   "value": 1778164112828
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.1103/p3pl-1m6n"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.1103/p3pl-1m6n"
+     },
+     "external-id-value": "10.1103/p3pl-1m6n"
+    }
+   ]
+  },
+  "journal-title": {
+   "value": "Physical Review Research"
+  },
+  "language-code": null,
+  "last-modified-date": {
+   "value": 1778164112828
+  },
+  "path": "/0000-0002-2977-2747/work/213979934",
+  "publication-date": {
+   "day": {
+    "value": "07"
+   },
+   "month": {
+    "value": "05"
+   },
+   "year": {
+    "value": "2026"
+   }
+  },
+  "put-code": 213979934,
+  "short-description": null,
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": {
+    "host": "orcid.org",
+    "path": "0000-0001-9884-1913",
+    "uri": "https://orcid.org/client/0000-0001-9884-1913"
+   },
+   "source-name": {
+    "value": "Crossref"
+   },
+   "source-orcid": null
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "Experimental measurement of quantum first-passage time distributions"
+   },
+   "translated-title": null
+  },
+  "type": "journal-article",
+  "url": {
+   "value": "https://doi.org/10.1103/p3pl-1m6n"
+  },
+  "visibility": "public"
+ },
+ {
+  "citation": null,
+  "contributors": {
+   "contributor": [
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0000-0002-8039-6396",
+      "uri": "https://orcid.org/0000-0002-8039-6396"
+     },
+     "credit-name": {
+      "value": "J. D. Sterk"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0000-0002-0983-2992",
+      "uri": "https://orcid.org/0000-0002-0983-2992"
+     },
+     "credit-name": {
+      "value": "M. G. Blain"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0009-0002-2646-5773",
+      "uri": "https://orcid.org/0009-0002-2646-5773"
+     },
+     "credit-name": {
+      "value": "M. Delaney"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0000-0003-3807-5078",
+      "uri": "https://orcid.org/0000-0003-3807-5078"
+     },
+     "credit-name": {
+      "value": "R. Haltli"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "E. Heller"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0009-0001-0616-5485",
+      "uri": "https://orcid.org/0009-0001-0616-5485"
+     },
+     "credit-name": {
+      "value": "A. L. Holterhoff"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "T. Jennings"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0000-0002-1654-6396",
+      "uri": "https://orcid.org/0000-0002-1654-6396"
+     },
+     "credit-name": {
+      "value": "N. Jimenez"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0000-0001-7634-1993",
+      "uri": "https://orcid.org/0000-0001-7634-1993"
+     },
+     "credit-name": {
+      "value": "O. Katz"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0000-0003-1324-1332",
+      "uri": "https://orcid.org/0000-0003-1324-1332"
+     },
+     "credit-name": {
+      "value": "A. Kozhanov"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0009-0004-7111-9129",
+      "uri": "https://orcid.org/0009-0004-7111-9129"
+     },
+     "credit-name": {
+      "value": "Z. Meinelt"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0009-0008-5616-4115",
+      "uri": "https://orcid.org/0009-0008-5616-4115"
+     },
+     "credit-name": {
+      "value": "T. D. Morrison"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0000-0002-0181-6955",
+      "uri": "https://orcid.org/0000-0002-0181-6955"
+     },
+     "credit-name": {
+      "value": "E. Ou"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0009-0005-0878-8124",
+      "uri": "https://orcid.org/0009-0005-0878-8124"
+     },
+     "credit-name": {
+      "value": "J. Van Der Wall"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0000-0002-2977-2747",
+      "uri": "https://orcid.org/0000-0002-2977-2747"
+     },
+     "credit-name": {
+      "value": "C. Noel"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": {
+      "host": "orcid.org",
+      "path": "0000-0002-6802-7539",
+      "uri": "https://orcid.org/0000-0002-6802-7539"
+     },
+     "credit-name": {
+      "value": "D. Stick"
+     }
+    }
+   ]
+  },
+  "country": null,
+  "created-date": {
+   "value": 1786024090615
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.1116/5.0332336"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.1116/5.0332336"
+     },
+     "external-id-value": "10.1116/5.0332336"
+    },
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "2639-0213"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "part-of",
+     "external-id-type": "issn",
+     "external-id-url": {
+      "value": "https://portal.issn.org/resource/ISSN/2639-0213"
+     },
+     "external-id-value": "2639-0213"
+    }
+   ]
+  },
+  "journal-title": {
+   "value": "AVS Quantum Science"
+  },
+  "language-code": "en",
+  "last-modified-date": {
+   "value": 1786024090615
+  },
+  "path": "/0000-0002-2977-2747/work/222927209",
+  "publication-date": {
+   "day": {
+    "value": "01"
+   },
+   "month": {
+    "value": "06"
+   },
+   "year": {
+    "value": "2026"
+   }
+  },
+  "put-code": 222927209,
+  "short-description": "Large surface-electrode ion traps with multiple trapping regions and junctions are a natural approach to scaling trapped ion quantum computers, supporting the connectivity and ion counts necessary for complex quantum algorithms. However, a major hurdle in this scaling is on-chip power dissipation from the applied RF voltage, which increases at a rate between linear and cubic relative to trap size, depending on whether the losses are dielectric or Ohmic. Here, we present two versions of a trap with features designed to reduce both types of RF power dissipation. The first variant contains a raised RF electrode that increases the electrode–ground distance to reduce capacitance. Different DC voltage sources are demonstrated on this trap to show that technical noise before the filter remains the dominant source of voltage noise and therefore motional heating. The second variant additionally includes a method for removing dielectric from beneath the RF electrode to further reduce dielectric losses. These traps were demonstrated at room temperature with 40Ca+ ions. The similar heating rates and heating rate axial frequency dependencies between 2.4 and 3.0 MHz illustrate that this dielectric modification is not detrimental to trap performance.</jats:p>",
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": null,
+   "source-name": {
+    "value": "Crystal Noel"
+   },
+   "source-orcid": {
+    "host": "orcid.org",
+    "path": "0000-0002-2977-2747",
+    "uri": "https://orcid.org/0000-0002-2977-2747"
+   }
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "Design and fabrication of ion traps for low RF power dissipation"
+   },
+   "translated-title": null
+  },
+  "type": "journal-article",
+  "url": {
+   "value": "http://dx.doi.org/10.1116/5.0332336"
+  },
+  "visibility": "public"
+ },
+ {
+  "citation": {
+   "citation-type": "bibtex",
+   "citation-value": "@misc{https://doi.org/10.48550/arxiv.2607.12047,  doi = {10.48550/ARXIV.2607.12047},  url = {https://arxiv.org/abs/2607.12047},  author = {Biswas, Debopriyo and Cheng, Gong and Karthikeyan, Krishnanand and Muñoz-Valencia, Diana and Su, Vincent P. and Gharibyan, Hrant and Zhu, Daiwei and Salton, Grant and Epifanovsky, Evgeny and Roetteler, Martin and Monroe, Christopher and Preskill, John and Linke, Norbert M. and Cao, ChunJun and Noel, Crystal},  keywords = {Quantum Physics (quant-ph), General Relativity and Quantum Cosmology (gr-qc), High Energy Physics - Theory (hep-th), FOS: Physical sciences},  title = {Observation of gravity-like signatures in holographic codes on a quantum computer},  publisher = {arXiv},  year = {2026},  copyright = {Creative Commons Attribution 4.0 International}}"
+  },
+  "contributors": {
+   "contributor": [
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Debopriyo Biswas"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Gong Cheng"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Krishnanand Karthikeyan"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Diana Muñoz-Valencia"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Vincent P. Su"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Hrant Gharibyan"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Daiwei Zhu"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Grant Salton"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Evgeny Epifanovsky"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Martin Roetteler"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Christopher Monroe"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "John Preskill"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Norbert M. Linke"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "ChunJun Cao"
+     }
+    },
+    {
+     "contributor-attributes": {
+      "contributor-role": "author",
+      "contributor-sequence": null
+     },
+     "contributor-email": null,
+     "contributor-orcid": null,
+     "credit-name": {
+      "value": "Crystal Noel"
+     }
+    }
+   ]
+  },
+  "country": null,
+  "created-date": {
+   "value": 1786024215291
+  },
+  "external-ids": {
+   "external-id": [
+    {
+     "external-id-normalized": {
+      "transient": true,
+      "value": "10.48550/arxiv.2607.12047"
+     },
+     "external-id-normalized-error": null,
+     "external-id-relationship": "self",
+     "external-id-type": "doi",
+     "external-id-url": {
+      "value": "https://doi.org/10.48550/ARXIV.2607.12047"
+     },
+     "external-id-value": "10.48550/ARXIV.2607.12047"
+    }
+   ]
+  },
+  "journal-title": null,
+  "language-code": null,
+  "last-modified-date": {
+   "value": 1786024215291
+  },
+  "path": "/0000-0002-2977-2747/work/222927349",
+  "publication-date": {
+   "day": null,
+   "month": null,
+   "year": {
+    "value": "2026"
+   }
+  },
+  "put-code": 222927349,
+  "short-description": "The unification of quantum mechanics and general relativity remains one of the major open problems of theoretical physics. The Anti-de Sitter/Conformal Field Theory (AdS/CFT) correspondence provides a valuable theoretical framework for this effort via a holographic duality between a theory of quantum gravity in asymptotically AdS spacetime and a conformal quantum field theory on the lower-dimensional boundary. Here, we implement a toy model of this duality called the HaPPY code, a quantum error-correcting code in the form of a tensor network with hyperbolic entanglement patterns, on a trapped-ion quantum computer. We present the first experimental confirmation of the Faulkner-Lewkowycz-Maldacena formula in this model - a key test of the holographic correspondence. We then enrich it with non-stabilizerness, or magic, and observe entropic precursors expected of emergent gravity. Finally, we present and measure a code construction whose entropic behavior is reminiscent of a highly quantum wormhole. Our experiments illustrate how quantum computers can serve as testbeds for modeling the emergence of spacetime.",
+  "source": {
+   "assertion-origin-client-id": null,
+   "assertion-origin-name": null,
+   "assertion-origin-orcid": null,
+   "source-client-id": null,
+   "source-name": {
+    "value": "Crystal Noel"
+   },
+   "source-orcid": {
+    "host": "orcid.org",
+    "path": "0000-0002-2977-2747",
+    "uri": "https://orcid.org/0000-0002-2977-2747"
+   }
+  },
+  "title": {
+   "subtitle": null,
+   "title": {
+    "value": "Observation of gravity-like signatures in holographic codes on a quantum computer"
+   },
+   "translated-title": null
+  },
+  "type": "preprint",
+  "url": {
+   "value": "https://arxiv.org/abs/2607.12047"
+  },
+  "visibility": "public"
+ }
+]

@@ -1,0 +1,93 @@
+---
+layout: default
+title: Talks
+permalink: /talks/
+body_class: talks
+description: Talks and posters by members of the Noel Lab, on a map.
+scripts:
+  - https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js
+  - https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js
+  - /assets/js/talks-map.js
+---
+{%- assign talks = site.data.talks | sort: "date" | reverse -%}
+{%- assign speakers = talks | map: "speaker" | uniq | sort -%}
+{%- assign types = talks | map: "type" | uniq | sort -%}
+{%- assign places = talks | map: "location" | uniq -%}
+
+<section class="talks-hero" id="talk-map">
+  <div class="wrap">
+    <p class="eyebrow">The lab on the road</p>
+    <h1>Talks &amp; posters</h1>
+    <p class="lede">{{ talks.size }} presentations in {{ places.size }} cities. Select a pin to see the talks given there.</p>
+
+    <div class="map-filter">
+      <label>Speaker
+        <select id="filter-speaker">
+          <option value="">Everyone</option>
+          {%- for s in speakers %}<option>{{ s }}</option>{% endfor %}
+        </select>
+      </label>
+      <label>Type
+        <select id="filter-type">
+          <option value="">All types</option>
+          {%- for t in types %}<option>{{ t }}</option>{% endfor %}
+        </select>
+      </label>
+    </div>
+
+    <div class="map-shell">
+      <div class="map-stage" id="map-stage" data-world="https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json">
+        <div class="map-controls" role="group" aria-label="Map zoom">
+          <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+          <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+          <button type="button" id="zoom-reset">Reset</button>
+          <output id="zoom-pct" aria-live="polite">100%</output>
+        </div>
+        <p class="map-hint">Scroll or pinch to zoom, drag to pan.</p>
+      </div>
+      <aside class="map-panel" id="map-panel" aria-label="Selected location">
+        <noscript><p class="map-noscript">The map needs JavaScript. The full list of talks is below.</p></noscript>
+      </aside>
+    </div>
+    <p class="map-credit">Base map: <a href="https://www.naturalearthdata.com/">Natural Earth</a> (public domain). Locations looked up with <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</p>
+  </div>
+</section>
+
+<script type="application/json" id="talks-data">{{ talks | jsonify }}</script>
+<script type="application/json" id="geo-data">{{ site.data.geocodes | jsonify }}</script>
+
+<section class="section">
+  <div class="wrap talk-archive">
+    <div class="section-head">
+      <p class="eyebrow">Complete archive</p>
+      <h2>Talks and posters</h2>
+    </div>
+    {%- assign by_year = talks | group_by_exp: "t", "t.date | date: '%Y'" -%}
+    {%- for y in by_year %}
+    <section class="year">
+      <h2>{{ y.name }}</h2>
+      <ul>
+        {%- for t in y.items %}
+        {%- assign idx = 0 -%}{%- for x in talks -%}{%- if x == t -%}{%- assign idx = forloop.index0 -%}{%- endif -%}{%- endfor %}
+        <li class="talk-row">
+          <time datetime="{{ t.date | date: '%Y-%m-%d' }}">{% if t.approx %}{{ t.date | date: "%b %Y" }}{% else %}{{ t.date | date: "%b %-d" }}{% endif %}</time>
+          <div>
+            <h3>{% if t.url %}<a href="{{ t.url }}">{{ t.title | default: t.event }}</a>{% else %}{{ t.title | default: t.event }}{% endif %}</h3>
+            <div class="who">{{ t.speaker }}</div>
+            {% if t.title %}<div class="ev">{{ t.event }}</div>{% endif %}
+            {% if t.summary %}<div class="ev">{{ t.summary }}</div>{% endif %}
+            <div class="where">{% if t.venue %}{{ t.venue }} · {% endif %}{{ t.location }}</div>
+            <div class="links">
+              {% if t.slides %}<a href="{{ t.slides }}">Slides ↗</a>{% endif %}
+              {% if t.video %}<a href="{{ t.video }}">Recording ↗</a>{% endif %}
+            </div>
+            <button class="show-on-map" type="button" data-show-talk="{{ idx }}">Show on map ↑</button>
+          </div>
+          <span class="kind"><span class="badge">{{ t.type | default: "Talk" }}</span></span>
+        </li>
+        {%- endfor %}
+      </ul>
+    </section>
+    {%- endfor %}
+  </div>
+</section>

@@ -1,0 +1,252 @@
+# Lab news, newest first is not required (the page sorts by date).
+#
+#   date:   YYYY-MM-DD (required)
+#   title:  headline (required)
+#   source: outlet name, for stories published elsewhere (shows above the title)
+#   url:    link for the headline (optional; external stories should have one)
+#   image:  picture in images/news/ (optional)
+#   body:   text; Markdown works (optional). Use `body: |` for several paragraphs.
+
+- date: 2026-11-20
+  title: "On the emergence of spacetime"
+  source: Live Science
+  url: https://www.livescience.com/physics-mathematics/what-if-space-and-time-dont-exist-physicists-are-chasing-hints-that-our-reality-emerges-from-something-deeper
+
+- date: 2026-10-26
+  title: "Joseph Ryan presents a poster at Les Houches"
+  image: /images/gallery/2026-10-les-houches-school.webp
+  url: https://cold-atoms-2026.leshouches.science/
+  body: >-
+    Joseph presented his poster, "Robust single-shot parity measurement of a bosonic
+    mode," at the Les Houches Cold Atoms 2026 school on measurement and dissipation in
+    cold atomic systems (October 26 – November 6, 2026). The work is with Bahaa Harraz,
+    Keqin Yan, Vivian Ni Zhang, Yichao Yu, Christopher Monroe, Alexander Kozhanov and
+    Crystal Noel.
+
+- date: 2026-09-25
+  title: "Mitch Peaks @ IEEE Quantum Week"
+  image: /images/news/2026-09-mitch-ieee-qw.webp
+  body: >-
+    Mitch was at IEEE Quantum Week in Toronto presenting his ultra-low noise DAC,
+    designed in the lab with Crystal Noel and Mia Kaarls. Check out their preprint:
+    [arXiv:2605.01132](https://arxiv.org/abs/2605.01132).
+
+- date: 2026-08-31
+  title: "NSF Renews Center for Robust Quantum Simulation"
+  source: Duke Pratt School of Engineering
+  url: https://pratt.duke.edu/news/nsf-quantum-simulation-institute/
+
+- date: 2026-07-20
+  title: "New paper: Observation of gravity-like signatures in holographic codes on a quantum computer"
+  image: /images/news/2026-07-holographic-paper.webp
+  url: https://arxiv.org/abs/2607.12047
+  body: >-
+    New paper on observations of gravitational signatures on a quantum computer.
+    Congrats to the entire team for their huge effort and result: Debopriyo Biswas,
+    Gong Cheng, Krishnanand Karthikeyan, Diana Muñoz-Valencia, Vincent P. Su, Hrant
+    Gharibyan, Daiwei Zhu, Grant Salton, Evgeny Epifanovsky, Martin Roetteler,
+    Christopher Monroe, John Preskill, Norbert M. Linke, ChunJun Cao, Crystal Noel.
+
+- date: 2026-07-20
+  title: "Debopriyo Biswas successfully defends his PhD thesis"
+  image: /images/news/2026-07-debo-defense.webp
+  body: >-
+    Debopriyo Biswas successfully defended his PhD work on observing signatures of
+    gravity on quantum computers.
+
+- date: 2026-06-16
+  title: "PI Noel wins NSF CAREER Award!"
+  source: Duke Pratt School of Engineering
+  url: https://pratt.duke.edu/news/crystal-noel-nsf-career/
+
+- date: 2026-05-18
+  title: "Congratulations Charlie and Alan, and welcome Ian!"
+  image: /images/news/2026-05-charlie-alan-ian.webp
+  body: >-
+    Congratulations to Charlie He and Alan Mu, who successfully defended their
+    master's projects this semester! We are also welcoming Ian Wildemann as a new PhD
+    student in the group.
+
+- date: 2026-04-20
+  title: "Paper on quantum first-passages is out"
+  image: /images/news/2026-04-qfpt-published.webp
+  url: https://doi.org/10.1103/p3pl-1m6n
+  body: >-
+    Our experimental measurement of quantum first-passage time distributions has been
+    published in Physical Review Research.
+
+- date: 2025-11-20
+  title: "Quantum Systems Accelerator is renewed!"
+  source: News from Berkeley Lab
+  url: https://newscenter.lbl.gov/2025/11/04/the-quantum-systems-accelerator-embarks-on-next-five-years-of-pioneering-quantum-technologies-for-science/
+  body: >-
+    The Department of Energy has renewed funding for the Quantum Systems Accelerator
+    (QSA), a DOE National Quantum Information Science Research Center led by Lawrence
+    Berkeley National Laboratory. The Noel lab will continue work on scaling trapped
+    ion quantum computers.
+
+- date: 2025-10-16
+  title: "Scaling Up: Building a 96-Qubit Quantum Computer by 2027"
+  source: Duke Pratt School of Engineering
+  url: https://pratt.duke.edu/news/96-qubit-quantum-computer-2027/
+
+- date: 2025-09-12
+  title: "New paper featured in Quantum Zeitgeist"
+  source: Quantum Zeitgeist
+  url: https://quantumzeitgeist.com/quantum-systems-measure-first-passage-time-distributions-revealing-connections-classical/
+  body: >-
+    Researchers measure quantum first-passage-time distributions, revealing connections
+    to classical physics and quantum systems.
+
+- date: 2025-09-12
+  title: "New paper on quantum first passages"
+  image: /images/news/2025-09-qfpt-arxiv.webp
+  url: https://arxiv.org/abs/2508.21790
+  body: >-
+    We performed the first measurement of quantum first-passage-time distributions,
+    using a motional mode of a single trapped ion, with a new composite-phase laser
+    pulse sequence for tunable stroboscopic projective measurements of its motional
+    state.
+
+- date: 2025-09-12
+  title: "Crystal at ECTI"
+  image: /images/news/2025-09-crystal-ecti.webp
+  body: Crystal presented new work at ECTI 2025 in Amsterdam.
+
+- date: 2025-08-05
+  title: "Congratulations Debo!"
+  image: /images/news/2025-08-debo-3mt.webp
+  body: >-
+    Debopriyo was a Duke Top 10 finalist in the 3-minute thesis competition. He was the
+    only representative from the physical sciences. Well done Debo!
+
+- date: 2025-05-02
+  title: "Exciting new measurement scheme proposed!"
+  url: https://arxiv.org/abs/2504.12538
+  body: |
+    In this preprint, we present a novel mid-circuit measurement and readout (MCMR)
+    scheme for atomic quantum computers, which uses existing tightly focused gate beams
+    to shift otherwise global operations into an "ancilla frame," leaving data qubits
+    unperturbed.
+
+    In collaboration with Chris Monroe and Alex Kozhanov at DQC, we demonstrate the
+    necessary ingredients for this MCMR scheme on a single trapped barium ion, and
+    supply realistic conditions to reach data qubit error rates below 10⁻³.
+
+- date: 2025-03-28
+  title: "Peter Shor visits the Noel Lab"
+  image: /images/news/2025-03-peter-shor.webp
+  body: >-
+    We had the pleasure of welcoming Peter Shor at DQC, and showing him the research in
+    the Noel lab.
+
+- date: 2024-12-04
+  title: "Simon presents at Duke Advanced Multifunctional Metamaterials Workshop 2024"
+  image: /images/news/2024-12-simon-metamaterials.webp
+
+- date: 2024-12-04
+  title: "Crystal presents at IEEE Quantum Week 2024 in Montreal"
+  image: /images/news/2024-09-crystal-ieee-qw.webp
+
+- date: 2024-09-03
+  title: "Duke-led Team Begins Plans for an Enormous 256-Qubit Quantum Computer"
+  source: Duke Pratt School of Engineering
+  url: https://pratt.duke.edu/news/duke-nqvl-grant/
+
+- date: 2024-08-24
+  title: "Thomas Kessler at CLEO 2024 in Charlotte, NC"
+  image: /images/news/2024-05-tom-cleo.webp
+  body: >-
+    Thomas Kessler presented his poster on integrating thin-film lithium niobate
+    photonics and surface-electrode ion traps at CLEO 2024 in Charlotte, NC.
+
+- date: 2024-08-19
+  title: "Simon Gorbaty at QSim 2024 in Rhode Island"
+  image: /images/news/2024-08-simon-qsim.webp
+  body: >-
+    Simon Gorbaty travelled to Rhode Island to attend the QSim 2024 summer school and
+    conference. He presented his research on fabricating novel surface-electrode
+    ion-trap architectures.
+
+- date: 2024-08-19
+  title: "Jerry Chen at NACTI 2024 in Los Angeles"
+  body: >-
+    Jerry Chen went to NACTI (North American Conference on Trapped Ions) in Los
+    Angeles. He shared his progress on building the Ba-based Green system.
+
+- date: 2024-04-04
+  title: "Mitch Peaks joins the lab"
+  body: >-
+    Mitch Peaks joins the lab as our newest postdoc. An experienced ion trapper, his
+    knowledge will surely be appreciated.
+
+- date: 2024-03-16
+  title: "Joseph Ryan at APS March Meeting 2024"
+  image: /images/news/2024-03-joseph-aps.webp
+  body: >-
+    Joseph Ryan gave a talk on the noisy dynamics of trapped ions at the March Meeting
+    in Minneapolis, using first-passage-time distributions to distinguish correlated
+    (multiplicative) from uncorrelated (additive) electric-field noise behind ion
+    heating.
+
+- date: 2023-11-16
+  title: "The Noel lab is growing!"
+  image: /images/news/2023-11-lab-growing.webp
+  body: >-
+    We celebrated the end of the semester early this year with a trip to Steel String
+    Brewery at Pluck Farm. This fall, we welcomed Jordan, Jerry, and Adam to the team.
+    Cheers to another great semester together!
+
+- date: 2023-09-12
+  title: "DQC is hiring!"
+  url: https://academicjobsonline.org/ajo/jobs/25148
+  body: >-
+    DQC is looking for postdocs in various areas of quantum information science.
+
+- date: 2023-09-12
+  title: "Physicists Observe ‘Unobservable’ Quantum Phase Transition"
+  source: Quanta Magazine
+  url: https://www.quantamagazine.org/physicists-observe-unobservable-quantum-phase-transition-20230911/
+  image: /images/news/2023-09-quanta.webp
+
+- date: 2023-08-31
+  title: "A new protocol to reliably demonstrate quantum computational advantage"
+  source: Phys.org
+  url: https://phys.org/news/2023-08-protocol-reliably-quantum-advantage.html
+
+- date: 2023-07-12
+  title: "Three Things to Know About Federal Investment in Quantum Computing"
+  source: Duke Today
+  url: https://today.duke.edu/2023/07/three-things-know-about-federal-investment-quantum-computing
+
+- date: 2023-05-11
+  title: "Congrats graduates!"
+  image: /images/news/2023-05-graduates.webp
+  body: >-
+    Congratulations to our graduates Aditya Paul (BS) and Simon Gorbaty (MS)! Aditya
+    will continue his studies as a PhD student in EECS at MIT. Simon will stay with us
+    at the Noel lab as an ECE PhD student. We celebrated with a BBQ at Falls Lake,
+    enjoying the beautiful spring weather in Durham. Best of luck to you both!
+
+- date: 2023-04-21
+  title: "First calcium ions!"
+  image: /images/news/2023-04-first-calcium.webp
+  body: >-
+    This month, we trapped our first calcium ions in the Noel lab. Congrats to the
+    whole team and keep up the great work!
+
+- date: 2022-12-29
+  title: "End of semester"
+  body: >-
+    In December, we celebrated the completion of the first semester of the Noel Lab at
+    DQC. Cheers to a great start and more success to come!
+
+- date: 2022-06-09
+  title: "Glimpses of Quantum Computing Phase Changes Show Researchers the Tipping Point"
+  source: Duke Engineering
+  url: https://pratt.duke.edu/about/news/glimpses-quantum-computing-phase-changes-show-researchers-tipping-point
+
+- date: 2020-08-20
+  title: "Crystal Noel: Hot on the Heels of a Long-Lasting Qubit"
+  source: Duke Engineering
+  url: https://pratt.duke.edu/about/news/crystal-noel-hot-heels-long-lasting-qubit

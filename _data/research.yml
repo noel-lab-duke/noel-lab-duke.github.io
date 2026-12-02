@@ -1,0 +1,70 @@
+# Research areas: the Research page, the home page, and publication topic tags.
+#
+# keywords: a paper whose title or abstract contains any of these words or phrases
+# (whole words, case-insensitive, plurals included) is tagged with the area. Fix a single paper by hand with `topics:` in
+# publications/overrides.yml.
+
+- id: quantum-computation
+  name: Quantum Computation
+  short: Quantum computing
+  image: /images/research/quantum-computation.webp
+  image_alt: "Fluorescence image of a chain of 27 trapped ions."
+  summary: >-
+    Running high-fidelity, fully programmable trapped-ion quantum computers at the
+    Duke Quantum Center, and using them to study quantum gravity, lattice gauge
+    theories, measurement-induced phases and more.
+  body: >-
+    At the Duke Quantum Center, we are building and operating several high performing
+    trapped ion quantum computers. With a high fidelity universal gate set, full
+    programmability, reconfigurability, and long coherence times, these machines are
+    capable of a wide variety of immediate applications, explorations, and
+    demonstrations. We continue to expand the number of qubits, improve the
+    fidelities, add new gate functions, and innovate the technology. With these
+    systems, the Noel lab is interested in digital computing applications related to
+    quantum gravity, quantum chromodynamics simulations, random circuit studies, and
+    more.
+  keywords: [quantum computer, quantum computing, qubit, quantum circuit, random circuit,
+             mid-circuit, midcircuit, error-corrected, error correction, error-correction,
+             holographic, quantumness, quantum simulation, benchmark, magic,
+             measurement-induced, logical qubit, quantum gate]
+
+- id: surface-sensing
+  name: Surface Sensing
+  short: Noise & sensing
+  image: /images/research/surface-sensing.webp
+  image_alt: "Schematic of a surface ion trap with electron micrographs of the trap surface."
+  summary: >-
+    Using trapped ions as exquisitely sensitive probes of electric-field noise near
+    surfaces, to understand anomalous heating and build new quantum sensors.
+  body: >-
+    Trapped ions are extremely sensitive to electric-fields. Surface ion traps, or chip
+    traps, have electric-field noise above expected Johnson noise that heats the ion in
+    the trap. This heating limits chain length, necessitates sympathetic cooling, and
+    makes dielectrics nearly impossible to integrate. Noise studies have shown a strong
+    scaling with distance to the surface and frequency, with accompanying complex
+    temperature dependencies. In the Noel lab, we aim to not only add to our limited
+    understanding of the physical noise mechanisms, but also develop techniques for
+    quantum electric-field sensing.
+  keywords: [electric-field noise, electric field noise, anomalous heating, motional heating,
+             first-passage, first passage, fluctuator, electric-field sensing, noise sensing]
+
+- id: integrated-tech
+  name: Integrated Tech
+  short: Integrated technology
+  image: /images/research/integrated-tech.webp
+  image_alt: "Schematic of a surface ion trap with integrated photonic waveguides delivering light to a row of ions."
+  summary: >-
+    Building the next generation of trap chips, with integrated photonics, new materials
+    and scalable electronics for hundreds to thousands of qubits.
+  body: >-
+    Trapped ion quantum computers have shown high fidelity full programmability for tens
+    of qubits at once. The most important innovation to achieve this was to use surface
+    traps, or chip traps, that are micro fabricated and allow complex control voltages.
+    The next frontier, hundreds or even thousands of qubits, will require more
+    innovation in the form of integration of new technologies into the trap chip. In the
+    Noel lab, we aim to explore the possibilities of integrating new components such as
+    active photonics, meta-materials, and other new materials to facilitate ion
+    addressing, detection, and state preparation. Current projects include lithium
+    niobate photonics in collaboration with Flux Photonics.
+  keywords: [photonic, photonics, lithium niobate, surface-electrode, fabrication, junction,
+             DAC, RF power, trap chip, ion ring]

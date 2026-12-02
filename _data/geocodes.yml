@@ -1,0 +1,15 @@
+# Map coordinates for talk locations, filled in by scripts/geocode_talks.py.
+# Keys must match `location:` in _data/talks.yml exactly. Fix a wrong pin by editing
+# its lat/lon here; the script never overwrites an existing entry.
+
+Amsterdam, Netherlands: {lat: 52.3731, lon: 4.8925}
+Charlotte, North Carolina: {lat: 35.2272, lon: -80.8431}
+Durham, North Carolina: {lat: 35.9967, lon: -78.9018}
+Les Houches, France: {lat: 45.8915, lon: 6.7991}
+Los Angeles, California: {lat: 34.0537, lon: -118.2428}
+Minneapolis, Minnesota: {lat: 44.9773, lon: -93.2655}
+Montreal, Canada: {lat: 45.5032, lon: -73.5698}
+Portland, Oregon: {lat: 45.5202, lon: -122.6742}
+Providence, Rhode Island: {lat: 41.824, lon: -71.4128}
+San Francisco, California: {lat: 37.7879, lon: -122.4075}
+Toronto, Canada: {lat: 43.6535, lon: -79.3839}

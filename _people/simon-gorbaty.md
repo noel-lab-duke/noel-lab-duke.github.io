@@ -1,0 +1,26 @@
+---
+# Your page on the lab website: /people/simon-gorbaty/
+# Edit anything below, then "Commit changes". Fields you don't need can be deleted or
+# left blank. Write your bio in Markdown under the closing --- line.
+#
+# Optional fields: pronouns, email, phone, office, website, scholar (Google Scholar URL),
+# orcid (just the id), github (username), linkedin (URL), interests (list),
+# education (list), years, now (for alumni), pub_names (extra spellings of your name in
+# author lists, e.g. ["T. J. Kessler"])
+#
+# other_publications: papers that aren't Noel Lab papers (e.g. from another group). They
+# show only on your page, not on the lab's Publications list. Give an arXiv id or DOI and
+# the title, authors and abstract are filled in automatically:
+#   other_publications:
+#     - arxiv: "2401.01234"
+#     - doi: "10.1103/xxxxx"
+name: Simon Gorbaty
+group: grad
+title: PhD Student, ECE
+order: 20
+photo: /images/people/simon-gorbaty.webp
+email: ''
+website: ''
+orcid: 0000-0003-1491-8376
+interests: []
+---

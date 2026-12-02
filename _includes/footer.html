@@ -1,0 +1,19 @@
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <img class="footer-logo" src="{{ '/images/site/noel-lab-logo-white.svg' | relative_url }}" alt="Duke University Noel Lab" width="334" height="42">
+    </div>
+    <address>
+      {% for line in site.lab.address %}{{ line }}<br>{% endfor %}
+      <a href="mailto:{{ site.lab.email }}">{{ site.lab.email }}</a>
+    </address>
+    <ul class="footer-links">
+      {% for a in site.lab.affiliations %}<li><a href="{{ a.url }}">{{ a.name }}</a></li>{% endfor %}
+    </ul>
+  </div>
+  <div class="wrap footer-base">
+    <span>&copy; {{ site.time | date: "%Y" }} Noel Lab, Duke University</span>
+    {% if site.repository != "" %}<a href="https://github.com/{{ site.repository }}">Site source on GitHub</a>{% endif %}
+  </div>
+  <p class="wrap ai-note">AI disclosure: This website was built and is maintained with the help of an AI agent, and its publication list is assembled automatically from public databases.</p>
+</footer>

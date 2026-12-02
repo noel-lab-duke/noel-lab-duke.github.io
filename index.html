@@ -1,0 +1,134 @@
+---
+layout: default
+body_class: home
+---
+{%- assign pubs = site.data.publications.items -%}
+{%- assign featured = pubs | where: "featured", true | first | default: pubs.first -%}
+{%- assign news = site.data.news | sort: "date" | reverse -%}
+{%- assign talks = site.data.talks -%}
+{%- assign places = talks | map: "location" | uniq -%}
+{%- assign current = site.people | where_exp: "p", "p.alumni != true" -%}
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Duke Quantum Center <span class="sep">·</span> Trapped ions</p>
+        <h1>Looking to the future of trapped-ion quantum computing</h1>
+        <p class="lede">We explore trapped ions as qubits, sensors, and controllable quantum systems, and tackle what it takes to scale them: understanding noise, integrating new technology into the trap chip, and finding new architectures for computation, simulation and communication.</p>
+        <a class="arrow-link" href="{{ '/research/' | relative_url }}">Explore our research</a>
+      </div>
+      <figure class="hero-figure">
+        <img src="{{ '/images/site/hero-lab.webp' | relative_url }}" alt="Members of the Noel Lab standing on the stairs in the Chesterfield Building atrium." width="1200" height="1600" fetchpriority="high">
+        <figcaption>The Noel Lab at the Chesterfield Building, Durham</figcaption>
+      </figure>
+    </div>
+    <figure class="ion-strip">
+      <img src="{{ '/images/research/quantum-computation.webp' | relative_url }}" alt="Fluorescence image of a chain of 27 trapped ions, each a bright spot in a row." width="2600" height="400">
+      <figcaption><span>27 trapped ions in a single chain, imaged by their fluorescence</span></figcaption>
+    </figure>
+    <div class="hero-meta">
+      <span>Electrical &amp; Computer Engineering</span>
+      <span>Physics</span>
+      <span>Duke University · Durham, NC</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Research</p>
+      <h2>Three directions, one platform</h2>
+    </div>
+    <ol class="areas">
+      {%- for a in site.data.research %}
+      <li>
+        <a class="area-row" href="{{ '/research/' | relative_url }}#{{ a.id }}">
+          <span class="area-thumb"><img src="{{ a.image | relative_url }}" alt="" loading="lazy"></span>
+          <h3>{{ a.name }}</h3>
+          <p>{{ a.summary }}</p>
+        </a>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+{%- if featured %}
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Featured result</p>
+      <h2>Recent highlight</h2>
+    </div>
+    <div class="featured">
+      <div>
+        <h3><a href="{{ featured.url }}">{{ featured.title }}</a></h3>
+        {%- if featured.abstract != "" %}<p class="lede">{{ featured.abstract | truncatewords: 60 }}</p>{% endif %}
+        <p class="muted">{{ featured.venue }}</p>
+        <a class="arrow-link" href="{{ featured.url }}">Read the paper</a>
+      </div>
+      {%- if featured.image %}
+      <div class="featured-img"><img src="{{ featured.image | relative_url }}" alt="{{ featured.image_alt | default: 'Figure from the paper' }}" loading="lazy"></div>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+<section class="section">
+  <div class="wrap two-col">
+    <div>
+      <div class="section-head" style="grid-template-columns:1fr">
+        <p class="eyebrow">Recent work</p>
+        <h2>Publications</h2>
+      </div>
+      <ul class="mini-list">
+        {%- for p in pubs limit: 5 %}
+        <li>
+          <div class="meta">{{ p.year }} · {% if p.type == "preprint" %}Preprint{% else %}{{ p.venue | split: " " | slice: 0, 4 | join: " " | remove: "," }}{% endif %}</div>
+          <h4><a href="{{ p.url }}">{{ p.title }}</a></h4>
+        </li>
+        {%- endfor %}
+      </ul>
+      <p style="margin-top:24px"><a class="arrow-link" href="{{ '/publications/' | relative_url }}">All {{ pubs.size }} publications</a></p>
+    </div>
+    <div>
+      <div class="section-head" style="grid-template-columns:1fr">
+        <p class="eyebrow">Lab life</p>
+        <h2>News</h2>
+      </div>
+      <ul class="mini-list">
+        {%- for n in news limit: 5 %}
+        <li>
+          <div class="meta">{{ n.date | date: "%b %-d, %Y" }}{% if n.source %} · {{ n.source }}{% endif %}</div>
+          <h4>{% if n.url %}<a href="{{ n.url }}">{{ n.title }}</a>{% else %}<a href="{{ '/news/' | relative_url }}#{{ n.date | date: '%Y-%m-%d' }}-{{ n.title | slugify }}">{{ n.title }}</a>{% endif %}</h4>
+        </li>
+        {%- endfor %}
+      </ul>
+      <p style="margin-top:24px"><a class="arrow-link" href="{{ '/news/' | relative_url }}">All news</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <p class="eyebrow">People</p>
+        <h2>Physicists and engineers, side by side</h2>
+        <p>Research scientists, PhD students and undergraduates from ECE and Physics, working together at the Duke Quantum Center.</p>
+        <p style="margin-top:24px; display:flex; gap:28px; flex-wrap:wrap">
+          <a class="arrow-link" href="{{ '/people/' | relative_url }}">Meet the lab</a>
+          <a class="arrow-link" href="{{ '/talks/' | relative_url }}">Where we've spoken</a>
+        </p>
+      </div>
+      <div class="cta-stats">
+        <div><b>{{ current.size }}</b><span>Members</span></div>
+        <div><b>{{ pubs.size }}</b><span>Papers</span></div>
+        <div><b>{{ places.size }}</b><span>Talk cities</span></div>
+      </div>
+    </div>
+  </div>
+</section>

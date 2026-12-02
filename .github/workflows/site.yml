@@ -1,0 +1,88 @@
+# Updates the publication list and talk map data, then builds and publishes the site.
+#
+# Runs on every push to main, every Monday morning, and on demand
+# (Actions tab > "Update and deploy site" > Run workflow).
+#
+# One-time setup in the repository settings:
+#   Settings > Pages > Build and deployment > Source: "GitHub Actions".
+#   Optional: Settings > Secrets and variables > Actions > New repository secret
+#     SERPAPI_KEY      lets the updater read the Google Scholar profile
+#     CROSSREF_MAILTO  an email address; Crossref answers faster for identified clients
+
+name: Update and deploy site
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 10 * * 1"   # Mondays, 10:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write   # to commit refreshed data files
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Update publications (ORCID, Scholars@Duke, Google Scholar, arXiv, Crossref, OpenAlex)
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          CROSSREF_MAILTO: ${{ secrets.CROSSREF_MAILTO }}
+        run: python scripts/update_publications.py
+
+      - name: Look up map positions for new talk locations
+        run: python scripts/geocode_talks.py
+
+      - name: Commit refreshed data
+        run: |
+          git add _data/publications.json _data/personal_publications.json _data/geocodes.yml publications/report.md publications/cache
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update publication list and talk map data"
+            git pull --rebase --autostash
+            git push
+          fi
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Build site
+        env:
+          JEKYLL_ENV: production
+        run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
+
+      - uses: actions/upload-pages-artifact@v4
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

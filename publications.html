@@ -1,0 +1,55 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+description: Papers and preprints from the Noel Lab at Duke University.
+---
+{%- assign pubs = site.data.publications.items -%}
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Publications <span class="sep">/</span> complete archive</p>
+    <h1>Publications</h1>
+    <p class="lede">Trapped-ion quantum computing, electric-field noise and sensing, and the technology to scale it up. Names of lab members are in bold.</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="pub-tools" role="search">
+    <label class="pub-search">
+      <span class="sr-only">Search publications</span>
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="pub-q" placeholder="Search titles, authors, journals…" autocomplete="off">
+    </label>
+    <div class="chips" data-filter="type" aria-label="Filter by type">
+      <button class="chip" type="button" data-value="" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-value="journal" aria-pressed="false">Journal</button>
+      <button class="chip" type="button" data-value="preprint" aria-pressed="false">Preprint</button>
+      <button class="chip" type="button" data-value="conference" aria-pressed="false">Conference</button>
+    </div>
+    <div class="chips" data-filter="topic" aria-label="Filter by research area">
+      {%- for a in site.data.research %}
+      <button class="chip" type="button" data-value="{{ a.id }}" aria-pressed="false">{{ a.name }}</button>
+      {%- endfor %}
+    </div>
+    <span class="pub-count" id="pub-count" aria-live="polite">{{ pubs.size }} papers</span>
+  </div>
+
+  <div id="pub-list">
+    {%- assign by_year = pubs | group_by: "year" -%}
+    {%- for y in by_year %}
+    <section class="pub-year" data-year="{{ y.name }}">
+      <h2>{{ y.name }}</h2>
+      <div>
+        {%- for p in y.items %}{% include pub-item.html pub=p %}{% endfor %}
+      </div>
+    </section>
+    {%- endfor %}
+  </div>
+  <p class="pub-empty" id="pub-empty">No publications match. <button class="btn" type="button" id="pub-reset">Clear filters</button></p>
+
+  <p class="pub-source-note">
+    This list is assembled automatically from {{ site.data.publications.sources | join: ", " }}{% if site.data.publications.sources.size > 0 %}, {% endif %}cross-checked against arXiv, Crossref and OpenAlex, with duplicates merged.
+    Last updated {{ site.data.publications.updated | date: "%B %-d, %Y" }}.
+  </p>
+</div>
+<div class="section"></div>

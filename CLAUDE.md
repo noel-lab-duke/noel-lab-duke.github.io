@@ -1,0 +1,55 @@
+# Notes for working on the Noel Lab site
+
+Jekyll 4 site for the Noel Lab (Duke), replacing the Drupal site at https://noellab.pratt.duke.edu.
+Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group site
+(https://hudsongroup.physics.ucla.edu) as a rough template. README.md covers editing.
+
+## Build and deploy
+- Deployed by `.github/workflows/site.yml` (GitHub Actions Pages, not the classic branch build),
+  so any Jekyll 4 feature is fine. The same workflow refreshes publication and geocode data first
+  and commits them as github-actions[bot].
+- Check a change: `bundle exec jekyll build` (or `serve`). On Joseph's Linux box the system Ruby
+  has no headers (no ruby-dev), so use a conda-forge Ruby 3.3 env (`conda create -c conda-forge
+  ruby=3.3 compilers make`), gems in `vendor/bundle`.
+- Python scripts need only PyYAML (`scripts/requirements.txt`).
+
+## Publications pipeline (scripts/update_publications.py)
+- Listed sources (decide what appears): ORCID 0000-0002-2977-2747, Scholars@Duke widgets API
+  (per3373153), Google Scholar (SerpAPI or a BibTeX export; no id configured yet).
+- Helper sources (link versions, fill metadata, never add papers): arXiv API, Crossref, OpenAlex
+  (A5063874922). OpenAlex-only items are "candidates" because its author matching pulled in
+  someone else's UCSB thesis and APS meeting abstracts.
+- Hand fixes go in `publications/overrides.yml`, never in `_data/publications.json`.
+- Outputs are rewritten only when the list changes, so weekly runs don't churn commits.
+- Topic tags come from whole-word keyword matches in `_data/research.yml`.
+
+## People, gallery, design
+- One file per person in `_people/` (collection, layout `person`, URL /people/<file>/); members
+  edit their own. The updater reads their front matter for bolding and writes `people: [slugs]`
+  on each paper so person pages list papers automatically.
+- Gallery: `_data/gallery.yml` with captions, plus any uncaptioned file in `images/gallery/`.
+- 2026-12-02 the user asked for a look less like Hudson's: Garamond serif → Instrument Sans,
+  cream → cool off-white, no blue italic hero word, no "01—03" numbering. The hero accent is the
+  lab's own 27-ion fluorescence strip. Footer has an AI disclosure modeled on Hudson's.
+- Mitch Peaks is a Research Scientist (confirmed by the user).
+- `other_publications:` in a person's file → `_data/personal_publications.json` (person page
+  only, never the lab list). Joseph's Monroe paper (arXiv:2610.09047) lives there by request.
+- Home "Recent highlight" = Debo's holographic-codes paper (arXiv:2607.12047), set via
+  `featured: true` in overrides.yml (user's choice, 2026-12-02).
+- Avoid "small team" wording (user asked). The AI disclosure deliberately has no "please
+  verify" sentence.
+
+## Talks map
+- `_data/talks.yml` → `assets/js/talks-map.js` (D3 7.9.0 + topojson-client 3.1.0 + world-atlas
+  2.0.2 from jsdelivr). Coordinates come from `_data/geocodes.yml`, filled by
+  `scripts/geocode_talks.py` (Nominatim, 1 req/s).
+- The seeded talks came from the old site's news posts and Joseph's CV. Entries with
+  `approx: true` have month-level dates; Crystal's own talk history still needs adding.
+
+## Open items
+- The 27-ion image (images/research/quantum-computation.webp, also the home hero strip) came
+  from the old Drupal site's Quantum Computation banner with no credit; who took it is unknown.
+  Confirm with Crystal it's the lab's own image.
+- Hosted at github.com/noel-lab-duke/noel-lab-duke.github.io (org created by Joseph 2026-12-02, free plan) → https://noel-lab-duke.github.io. Goal: point noellab.pratt.duke.edu at it (needs Pratt IT DNS change).
+- Contact page "Joining the lab" text is a draft written by Claude; Crystal should approve it.
+- Google Scholar profile id for Crystal not known yet (Scholar blocks scripted lookups).
