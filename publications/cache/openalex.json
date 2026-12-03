@@ -2746,10 +2746,10 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": true,
-   "value": 0.99848
+   "value": 0.99853117
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4281651499",
-  "cited_by_count": 395,
+  "cited_by_count": 397,
   "cited_by_percentile_year": {
    "max": 100,
    "min": 99
@@ -2897,7 +2897,7 @@
   "countries_distinct_count": 1,
   "counts_by_year": [
    {
-    "cited_by_count": 109,
+    "cited_by_count": 111,
     "year": 2026
    },
    {
@@ -2966,7 +2966,7 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 21.1465,
+  "fwci": 21.1709,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -3304,7 +3304,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-01T09:48:08.866793"
+  "updated_date": "2026-12-03T09:09:56.398399"
  },
  {
   "abstract_inverted_index": null,
@@ -5351,7 +5351,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.97331057
+   "value": 0.97280356
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4415994385",
   "cited_by_count": 10,
@@ -5631,7 +5631,7 @@
     "ror": "https://ror.org/021nxhr62"
    }
   ],
-  "fwci": 7.4291,
+  "fwci": 7.3354,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -9611,7 +9611,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.96421796
+   "value": 0.96460949
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4308203312",
   "cited_by_count": 83,
@@ -9798,7 +9798,7 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 4.4363,
+  "fwci": 4.4554,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -10229,6 +10229,7 @@
    "https://openalex.org/W2903516100",
    "https://openalex.org/W2924182316",
    "https://openalex.org/W2971898467",
+   "https://openalex.org/W3000629842",
    "https://openalex.org/W3005437076",
    "https://openalex.org/W3006823398",
    "https://openalex.org/W3037687232",
@@ -10237,7 +10238,6 @@
    "https://openalex.org/W3127063760",
    "https://openalex.org/W3134417373",
    "https://openalex.org/W3147660836",
-   "https://openalex.org/W3196427238",
    "https://openalex.org/W3203972939",
    "https://openalex.org/W3211614450",
    "https://openalex.org/W4230217355",
@@ -10314,7 +10314,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-01T09:48:08.866793"
+  "updated_date": "2026-12-03T09:09:56.398399"
  },
  {
   "abstract_inverted_index": {
@@ -11171,7 +11171,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
-   "value": 0.86061956
+   "value": 0.85853317
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4417178381",
   "cited_by_count": 5,
@@ -11314,7 +11314,7 @@
     "ror": "https://ror.org/011e9bt93"
    }
   ],
-  "fwci": 2.2287,
+  "fwci": 2.2006,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -14907,7 +14907,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.9560909
+   "value": 0.95620327
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3203986501",
   "cited_by_count": 57,
@@ -15104,7 +15104,7 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 4.0329,
+  "fwci": 4.031,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -15519,7 +15519,6 @@
    "https://openalex.org/W2995050112",
    "https://openalex.org/W3006255022",
    "https://openalex.org/W3047798739",
-   "https://openalex.org/W3103872322",
    "https://openalex.org/W3127661501",
    "https://openalex.org/W3136120834",
    "https://openalex.org/W3197025307",
@@ -15533,7 +15532,7 @@
    "https://openalex.org/W4317242242",
    "https://openalex.org/W4391132757"
   ],
-  "referenced_works_count": 43,
+  "referenced_works_count": 42,
   "related_works": [
    "https://openalex.org/W7213398650",
    "https://openalex.org/W4417473692",
@@ -15604,7 +15603,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-11-30T10:53:49.223530"
+  "updated_date": "2026-12-03T09:09:56.398399"
  },
  {
   "abstract_inverted_index": {
@@ -20286,8 +20285,6 @@
      },
      {
       "institution_ids": [
-       "https://openalex.org/I4210108409",
-       "https://openalex.org/I4210151733",
        "https://openalex.org/I66946132"
       ],
       "raw_affiliation_string": "National Quantum Laboratory (QLab), University of Maryland, College Park, MD 20742, USA"
@@ -20317,19 +20314,6 @@
       ],
       "ror": "https://ror.org/00py81415",
       "type": "education"
-     },
-     {
-      "country_code": "US",
-      "display_name": "Joint Center for Quantum Information and Computer Science",
-      "id": "https://openalex.org/I4210108409",
-      "lineage": [
-       "https://openalex.org/I1321296531",
-       "https://openalex.org/I1343035065",
-       "https://openalex.org/I4210108409",
-       "https://openalex.org/I66946132"
-      ],
-      "ror": "https://ror.org/02048n894",
-      "type": "facility"
      },
      {
       "country_code": "US",
@@ -20665,7 +20649,7 @@
    "datacite"
   ],
   "institutions": [],
-  "institutions_distinct_count": 8,
+  "institutions_distinct_count": 7,
   "is_authors_truncated": false,
   "is_paratext": false,
   "is_pulled": false,
@@ -20934,7 +20918,7 @@
    }
   ],
   "type": "preprint",
-  "updated_date": "2026-12-01T09:48:08.866793"
+  "updated_date": "2026-12-03T09:09:56.398399"
  },
  {
   "abstract_inverted_index": {
@@ -24703,7 +24687,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
-   "value": 0.64883208
+   "value": 0.64714736
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7163904799",
   "cited_by_count": 1,
@@ -24880,7 +24864,7 @@
     "ror": "https://ror.org/01bj3aw27"
    }
   ],
-  "fwci": 0.7429,
+  "fwci": 0.7335,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -30685,7 +30669,7 @@
   "child_works_count": 0,
   "citation_normalized_percentile": null,
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4225722250",
-  "cited_by_count": 28,
+  "cited_by_count": 29,
   "cited_by_percentile_year": {
    "max": 92,
    "min": 91
@@ -30867,7 +30851,7 @@
     "year": 2024
    },
    {
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "year": 2023
    },
    {
@@ -31245,7 +31229,7 @@
    }
   ],
   "type": "preprint",
-  "updated_date": "2026-12-01T09:48:08.866793"
+  "updated_date": "2026-12-03T09:09:56.398399"
  },
  {
   "abstract_inverted_index": {
