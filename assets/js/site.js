@@ -90,6 +90,24 @@
       if (e.key === "ArrowLeft") show(current - 1);
       if (e.key === "ArrowRight") show(current + 1);
     });
+    /* Justified rows: a photo's flex-grow and basis are proportional to its aspect ratio,
+       so photos in a row end up the same height. */
+    var rowHeight = function () { return window.innerWidth < 600 ? 150 : 230; };
+    var justify = function () {
+      var h = rowHeight();
+      gallery.querySelectorAll(".g-item").forEach(function (f) {
+        var img = f.querySelector("img");
+        var ar = parseFloat(f.getAttribute("data-ar")) ||
+          (img && img.naturalWidth ? img.naturalWidth / img.naturalHeight : 0);
+        if (ar) f.style.flex = ar + " 1 " + Math.round(ar * h) + "px";
+      });
+    };
+    justify();
+    gallery.querySelectorAll("img").forEach(function (img) {
+      if (!img.complete) img.addEventListener("load", justify);
+    });
+    window.addEventListener("resize", justify);
+
     var gf = document.querySelector("[data-gallery-filter]");
     if (gf) gf.addEventListener("click", function (e) {
       var c = e.target.closest(".chip");
@@ -97,9 +115,7 @@
       var v = c.getAttribute("data-value");
       gf.querySelectorAll(".chip").forEach(function (x) { x.setAttribute("aria-pressed", String(x === c)); });
       gallery.querySelectorAll(".g-item").forEach(function (f) { f.hidden = !!v && f.dataset.album !== v; });
-      gallery.querySelectorAll(".g-year").forEach(function (sec) {
-        sec.hidden = !sec.querySelector(".g-item:not([hidden])");
-      });
+      justify();
     });
   }
 

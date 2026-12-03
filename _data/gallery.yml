@@ -1,4 +1,4 @@
-# Photos on the Gallery page, grouped by year, newest first.
+# Photos on the Gallery page, newest first.
 #
 # To add photos: on github.com open images/gallery/, click "Add file" -> "Upload files",
 # drag in as many photos as you like (iPhone HEIC is fine) and click "Commit changes".
@@ -15,107 +15,140 @@
 #     album: Lab life        # Lab life | Conferences | In the lab (or a new one)
 #
 # You can also list a picture that lives elsewhere on the site (e.g. /images/news/...).
-# Entries without a date go under "Undated" at the end.
-
-- image: /images/gallery/2027-01-lab-dinner.jpg   (or any image already on the site)
-#     caption: "Lab dinner after the winter group meeting."
-#     date: 2027-01-15        (optional; undated photos go at the end)
-#     album: Lab life        # Lab life | Conferences | In the lab (or a new one)
-#
-# Photos can be any size; ~1600 px on the long side is plenty.
+# The page shows photos newest first; entries without a date go at the end.
 
 - image: /images/gallery/lab-camping-outing.webp
+  width: 1600
+  height: 1200
   caption: "Lab camping outing"
   album: Lab life
 
 - image: /images/gallery/congrats-on-the-ions.webp
+  width: 896
+  height: 1200
   caption: "Congrats on the ions!"
   album: Lab life
 
 - image: /images/gallery/2024-09-first-surface-trap-ions.webp
+  width: 1200
+  height: 1600
   caption: "First surface trap ions"
   date: 2024-09-11
   album: In the lab
 
 - image: /images/gallery/2026-10-les-houches-school.webp
+  width: 1500
+  height: 1125
   caption: "Joseph at the Les Houches school on measurement and dissipation in cold atomic systems."
   date: 2026-10-26
   album: Conferences
 
 - image: /images/news/2026-09-mitch-ieee-qw.webp
+  width: 1600
+  height: 1200
   caption: "Mitch presenting the lab's ultra-low-noise DAC at IEEE Quantum Week in Toronto."
   date: 2026-09-15
   album: Conferences
 
 - image: /images/news/2026-07-debo-defense.webp
+  width: 1238
+  height: 932
   caption: "Debopriyo Biswas after successfully defending his PhD."
   date: 2026-07-20
   album: Lab life
 
 - image: /images/news/2026-05-charlie-alan-ian.webp
+  width: 1600
+  height: 1200
   caption: "Celebrating Charlie and Alan's master's defenses, and welcoming Ian."
   date: 2026-05-18
   album: Lab life
 
 - image: /images/site/hero-lab.webp
+  width: 1200
+  height: 1600
   caption: "The Noel Lab in the Chesterfield Building."
   date: 2026-05-01
   album: Lab life
 
 - image: /images/news/2025-09-crystal-ecti.webp
+  width: 1600
+  height: 1205
   caption: "Crystal at ECTI 2025 in Amsterdam."
   date: 2025-09-12
   album: Conferences
 
 - image: /images/news/2025-08-debo-3mt.webp
+  width: 1200
+  height: 1600
   caption: "Debo, a Duke Top 10 finalist in the 3-minute thesis competition."
   date: 2025-08-05
   album: Lab life
 
 - image: /images/news/2025-03-peter-shor.webp
+  width: 1600
+  height: 1200
   caption: "Peter Shor visiting the lab at the Duke Quantum Center."
   date: 2025-03-28
   album: Lab life
 
 - image: /images/news/2024-12-simon-metamaterials.webp
+  width: 1170
+  height: 1430
   caption: "Simon at the Duke Advanced Multifunctional Metamaterials Workshop."
   date: 2024-12-04
   album: Conferences
 
 - image: /images/news/2024-08-simon-qsim.webp
+  width: 1600
+  height: 1200
   caption: "Simon at QSim 2024 in Rhode Island."
   date: 2024-08-19
   album: Conferences
 
 - image: /images/news/2024-05-tom-cleo.webp
+  width: 1170
+  height: 1572
   caption: "Tom with his poster on lithium niobate photonics at CLEO 2024 in Charlotte."
   date: 2024-05-08
   album: Conferences
 
 - image: /images/news/2024-03-joseph-aps.webp
+  width: 1600
+  height: 1200
   caption: "Joseph speaking at the APS March Meeting 2024 in Minneapolis."
   date: 2024-03-06
   album: Conferences
 
 - image: /images/news/2023-11-lab-growing.webp
+  width: 1600
+  height: 1200
   caption: "End-of-semester celebration at Steel String Brewery, Pluck Farm."
   date: 2023-11-16
   album: Lab life
 
 - image: /images/news/2023-05-graduates.webp
+  width: 1000
+  height: 750
   caption: "Spring BBQ at Falls Lake, celebrating Aditya (BS) and Simon (MS)."
   date: 2023-05-11
   album: Lab life
 
 - image: /images/news/2023-04-first-calcium.webp
+  width: 806
+  height: 744
   caption: "The first calcium ion trapped in the Noel Lab."
   date: 2023-04-21
   album: In the lab
 
 - image: /images/research/quantum-computation.webp
+  width: 1600
+  height: 246
   caption: "A chain of 27 trapped ions, imaged by their fluorescence."
   album: In the lab
 
 - image: /images/research/surface-sensing.webp
+  width: 1600
+  height: 640
   caption: "A surface ion trap, with electron micrographs of the trap surface."
   album: In the lab

@@ -96,36 +96,41 @@ body_class: home
   </div>
 </section>
 
-<section class="section news-section" data-carousel>
+<section class="section news-section" data-carousel aria-labelledby="news-title">
   <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">News</p>
-      <div class="head-row">
-        <h2>Lab news</h2>
+    <div class="section__head">
+      <h2 class="section__title" id="news-title">Lab news</h2>
+      <div class="section__actions">
         <div class="carousel-nav" data-carousel-nav hidden>
-          <button class="icon-btn" type="button" data-carousel-prev aria-controls="news-track" aria-label="Previous news">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+          <button class="icon-btn" type="button" data-carousel-prev aria-controls="news-track" aria-label="Previous">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
           </button>
-          <button class="icon-btn" type="button" data-carousel-next aria-controls="news-track" aria-label="Next news">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          <button class="icon-btn" type="button" data-carousel-next aria-controls="news-track" aria-label="Next">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
           </button>
         </div>
+        <a class="btn" href="{{ '/news/' | relative_url }}">All news <span class="arrow" aria-hidden="true">&rarr;</span></a>
       </div>
     </div>
-    <div class="news-track" id="news-track" data-carousel-track tabindex="0" aria-label="Lab news, scroll sideways for more">
+    <div class="card-track" id="news-track" data-carousel-track>
       {%- for n in news limit: 12 %}
       {%- capture href %}{% if n.url %}{{ n.url }}{% else %}{{ '/news/' | relative_url }}#{{ n.date | date: '%Y-%m-%d' }}-{{ n.title | slugify }}{% endif %}{% endcapture %}
-      <article class="news-card">
-        <a class="news-card-img" href="{{ href }}" tabindex="-1" aria-hidden="true">
-          {%- if n.image %}<img src="{{ n.image | relative_url }}" alt="" loading="lazy">
-          {%- else %}<span class="news-card-fallback">{{ n.source | default: "Lab news" }}</span>{% endif %}
-        </a>
-        <div class="meta">{{ n.date | date: "%b %-d, %Y" }}{% if n.source %} · {{ n.source }}{% endif %}</div>
-        <h3><a href="{{ href }}">{{ n.title }}{% if n.source %} ↗{% endif %}</a></h3>
-      </article>
+      <a class="card" href="{{ href }}">
+        <div class="card__media">
+          {%- if n.image %}<img src="{{ n.image | relative_url }}" alt="" width="720" height="540" loading="lazy" decoding="async">
+          {%- else %}<span class="card__fallback">{{ n.source | default: "Noel Lab" }}</span>{% endif %}
+        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            {%- if n.source %}<span class="badge badge--press">Press</span>{% else %}<span class="badge badge--news">News</span>{% endif %}
+            <span>{% if n.source %}{{ n.source }} &middot; {% endif %}{{ n.date | date: "%b %Y" }}</span>
+          </div>
+          <h3 class="card__title">{{ n.title }}</h3>
+          {%- if n.body %}<p class="card__text">{{ n.body | markdownify | strip_html | strip_newlines | truncate: 170 }}</p>{% endif %}
+        </div>
+      </a>
       {%- endfor %}
     </div>
-    <p class="mt"><a class="arrow-link" href="{{ '/news/' | relative_url }}">All news</a></p>
   </div>
 </section>
 
@@ -157,7 +162,7 @@ body_class: home
       {%- for f in site.data.funding %}
       <li>
         <a href="{{ f.url }}" title="{{ f.name }}">
-          {%- for l in f.logos %}<img class="logo-{{ l.size | default: 'md' }}" src="{{ l.src | relative_url }}" alt="{% if forloop.first %}{{ f.name }}{% endif %}">{% endfor -%}
+          <img src="{{ f.logo | relative_url }}" alt="{{ f.name }}">
         </a>
       </li>
       {%- endfor %}

@@ -9,7 +9,8 @@ _data/gallery.yml (so: anything someone just uploaded), this script
     WebP, which also drops all of its metadata, including any GPS location,
   * renames it YYYY-MM-DD-original-name.webp and deletes the upload,
   * lists it in _data/gallery.yml with that date (or fixes the path, if someone had
-    already listed the upload there with a caption).
+    already listed the upload there with a caption),
+  * records each listed photo's width and height, for the page's row layout.
 
     python scripts/process_gallery.py            # run by the "Update and deploy site" workflow
     python scripts/process_gallery.py --root DIR # run on another copy of the site (testing)
@@ -66,6 +67,29 @@ def slug(stem: str) -> str:
     return s[:40].strip("-") or "photo"
 
 
+def add_sizes(root: Path, text: str) -> tuple[str, int]:
+    """Add width:/height: to entries that lack them, so the page can lay out rows of
+    photos at their natural shapes before the photos have loaded."""
+    entries = yaml.safe_load(text) or []
+    count = 0
+    for e in entries:
+        if not isinstance(e, dict) or not e.get("image") or e.get("width"):
+            continue
+        f = root / str(e["image"]).lstrip("/")
+        if not f.exists():
+            continue
+        try:
+            with Image.open(f) as im:
+                w, h = ImageOps.exif_transpose(im).size
+        except Exception:  # noqa: BLE001
+            continue
+        pat = rf"^- image: {re.escape(str(e['image']))}[ \t]*\n"
+        new, n = re.subn(pat, lambda m: m.group(0) + f"  width: {w}\n  height: {h}\n", text, count=1, flags=re.M)
+        if n:
+            text, count = new, count + 1
+    return text, count
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--root", type=Path, default=Path(__file__).resolve().parent.parent)
@@ -87,6 +111,10 @@ def main() -> int:
         todo.append(f)
 
     if not todo:
+        text, sized = add_sizes(root, text)
+        if sized:
+            data_file.write_text(text, encoding="utf-8")
+            print(f"Recorded the size of {sized} photo(s).")
         print("No new gallery photos.")
         return 0
 
@@ -132,7 +160,10 @@ def main() -> int:
                 f"  # added automatically from {f.name} ({source}); add a caption: and album: if you like\n")
         added.append(f"{f.name} -> {out.name} ({source})")
 
+    text, sized = add_sizes(root, text)
     data_file.write_text(text if text.endswith("\n") else text + "\n", encoding="utf-8")
+    if sized:
+        print(f"Recorded the size of {sized} photo(s).")
     print(f"Processed {len(added)} gallery photo(s):")
     for a in added:
         print("  " + a)

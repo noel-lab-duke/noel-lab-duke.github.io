@@ -1,32 +1,21 @@
-# Funders shown as logos at the bottom of the home page (on a navy band, so logos are the
-# agencies' own white / dark-background versions). Each logo is an official file from the
-# agency's website, stored in images/funders/. A funder can have more than one image
-# (e.g. emblem + name). size: sm | md | lg | xl (display height; default md).
+# Funders shown as logos at the bottom of the home page, all at the same height on a navy
+# band (so the logos are the agencies' own white / dark-background versions). Each is an
+# official file from the agency's website, stored in images/funders/.
 #
 # The individual grants are listed on Crystal's page (_people/crystal-noel.md).
 
 - name: U.S. National Science Foundation
   url: https://www.nsf.gov
-  logos:
-    - src: /images/funders/nsf-emblem.png
-      size: lg
-    - src: /images/funders/nsf-wordmark.svg
-      size: sm
+  logo: /images/funders/nsf-emblem.png
 
 - name: U.S. Department of Energy
   url: https://www.energy.gov/science
-  logos:
-    - src: /images/funders/doe.svg
-      size: md
+  logo: /images/funders/doe.svg
 
 - name: DARPA
   url: https://www.darpa.mil
-  logos:
-    - src: /images/funders/darpa.svg
-      size: md
+  logo: /images/funders/darpa.svg
 
 - name: Microelectronics Commons
   url: https://microelectronicscommons.org
-  logos:
-    - src: /images/funders/microelectronics-commons.png
-      size: xl
+  logo: /images/funders/microelectronics-commons.png

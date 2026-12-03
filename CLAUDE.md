@@ -35,11 +35,13 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
 - One file per person in `_people/` (collection, layout `person`, URL /people/<file>/); members
   edit their own. The updater reads their front matter for bolding and writes `people: [slugs]`
   on each paper so person pages list papers automatically.
-- Gallery: `_data/gallery.yml`, shown grouped by year, newest first, in rows (Crystal asked for
-  chronological, 2026-12-03). Members upload straight to `images/gallery/` on github.com;
-  `scripts/process_gallery.py` (run by the deploy workflow; Pillow + pillow-heif) dates each photo
-  from its EXIF date (else upload date), resizes to 1600 px WebP, strips all metadata incl. GPS,
-  renames YYYY-MM-DD-name.webp and appends a yml entry. Undated entries show under "Undated".
+- Gallery: `_data/gallery.yml`, newest first (undated last), as justified rows: photos keep their
+  shape, each row one height, read left to right (no year headings; the user wanted plain
+  chronological order). Entries carry width/height so site.js can size rows before images load.
+  Members upload straight to `images/gallery/` on github.com; `scripts/process_gallery.py` (run by
+  the deploy workflow; Pillow + pillow-heif) dates each photo from its EXIF date (else upload
+  date), resizes to 1600 px WebP, strips all metadata incl. GPS, renames YYYY-MM-DD-name.webp,
+  appends a yml entry and records sizes.
 - 2026-12-02 the user asked for a look less like Hudson's: Garamond serif → Instrument Sans,
   cream → cool off-white, no blue italic hero word, no "01—03" numbering. The hero accent is the
   lab's own 27-ion fluorescence strip. Footer has an AI disclosure modeled on Hudson's.
@@ -51,14 +53,15 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
   only, never the lab list). Joseph's Monroe paper (arXiv:2610.09047) lives there by request.
 - Home "Recent highlight" = Debo's holographic-codes paper (arXiv:2607.12047), set via
   `featured: true` in overrides.yml (user's choice, 2026-12-02).
-- Home page (2026-12-03): pale Duke-blue ground (`body.page-home`). Order: hero, research,
-  featured paper, publications, then News as a compact snap-scrolling carousel (`[data-carousel]`
-  in site.js, modeled on joseph-m-ryan.github.io's "Recent work"; the user found big news cards too
-  much), people band, and a navy band of funder logos (`_data/funding.yml`, files in
-  images/funders/: official files from nsf.gov, energy.gov, darpa.mil, microelectronicscommons.org;
-  white/dark-background versions, sized via logo-sm/md/lg/xl classes since CSP blocks inline
-  styles). Exact grants live only on Crystal's page. Crystal's office phone was removed.
-  Research thumbnails are to be replaced with images the projects send.
+- Home page (2026-12-03): very light blue-grey ground (`body.page-home`, #f2f5f9; Crystal asked
+  for bluer, Joseph then found #e9f0f9 too blue). Order: hero, research, featured paper,
+  publications, News, people band, funder logos. News is a carousel built to match the "Recent
+  work" cards on joseph-m-ryan.github.io exactly (same markup and CSS values: .card, .card__media
+  4:3, .badge, .section__head with .icon-btn arrows + "All news" .btn, 3 per view; Joseph rejected
+  an approximation). Funder logos (`_data/funding.yml`, images/funders/) are official agency files,
+  one per funder, all 60px tall on a navy band (NSF = emblem only). Exact grants live only on
+  Crystal's page. Crystal's office phone was removed. Research thumbnails are to be replaced with
+  images the projects send.
 - Avoid "small team" wording (user asked). The AI disclosure deliberately has no "please
   verify" sentence.
 
