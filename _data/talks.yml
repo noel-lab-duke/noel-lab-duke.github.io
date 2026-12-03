@@ -119,14 +119,14 @@
 
 # ── Crystal Noel's invited talks, from her CV (October 2026). Month-level dates. ──
 
-- date: 2026-09-01
-  approx: true
+- date: 2026-09-30
   speaker: Crystal Noel
   type: Seminar
   title: "Scientific quantum computing and simulation with trapped ions"
   event: "Stanford University QFARM Seminar"
   venue: "Stanford University"
   location: "Palo Alto, California"
+  video: https://www.youtube.com/watch?v=r1QCiMDoW-A
 
 - date: 2026-05-01
   approx: true
@@ -164,13 +164,14 @@
   venue: "Duke University"
   location: "Durham, North Carolina"
 
-- date: 2024-12-01
-  approx: true
+- date: 2024-12-10
   speaker: Crystal Noel
   type: Colloquium
   title: "Building and operating scientific open-stack trapped-ion quantum computers"
   event: "Physics Department Colloquium"
+  venue: "Boston University"
   location: "Boston, Massachusetts"
+  url: https://www.bu.edu/physics/events/?eid=299363
 
 - date: 2023-07-01
   approx: true
@@ -231,6 +232,7 @@
   event: "Noisy Intermediate Scale Quantum Systems: Advances and Applications"
   venue: "Kavli Institute for Theoretical Physics"
   location: "Santa Barbara, California"
+  video: https://www.youtube.com/watch?v=h8ImISivVdM
 
 - date: 2022-08-01
   approx: true

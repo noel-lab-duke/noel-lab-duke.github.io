@@ -63,8 +63,8 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
   Crystal's page. Crystal's office phone was removed.
 - Research areas: `images:` lists in `_data/research.yml` rendered by `_includes/slides.html`
   (click-through with dash buttons, like Hudson's hero; small/cover on home rows, large/contain on
-  the Research page). Surface Sensing has Joseph's ITO-window trap SEM (contrast-stretched above
-  the info bar only) plus four June 2025 SEMs whose captions Claude wrote; Quantum Computation (2026-12-03): Fig. 1 of
+  the Research page). Surface Sensing has Joseph's ITO-window trap SEM (Crystal found it grainy: now
+  Gaussian-smoothed sigma 2.4 then a mild contrast stretch, above the info bar only, 1280 px) plus four June 2025 SEMs whose captions Claude wrote; Quantum Computation (2026-12-03): Fig. 1 of
   arXiv:2009.02398 (Sandia Phoenix trap, taken from the arXiv source's original 5877 px JPEG,
   saved at 3200 px, credited in the caption; arXiv non-exclusive license, not CC) then Joseph's
   gold chip/ion-chain photo kept byte-for-byte (credit unknown), then the two SEM panels of Fig. 4 of
@@ -72,7 +72,8 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
   and split; the "a)"/"b)" letters patched out with the figure's raw micrographs; credited to the
   published AVS Quantum Science 8, 023802 (2026)). That paper is tagged quantum-computation in overrides.yml at Joseph's
   request. Integrated Tech still waits for
-  new images. Don't name an include parameter `size`
+  new images. Crystal (2026-12-03) wants Quantum Computation to show a circuit or similar from
+  the Gold system and Integrated Tech a Tidy3D snapshot of Tom's TFLN design; both need files. Don't name an include parameter `size`
   (`include.size` is the parameter count).
 - News items announcing a paper carry `type: paper` (home card badge "Paper").
 - Avoid "small team" wording (user asked). The AI disclosure deliberately has no "please
@@ -103,5 +104,6 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
 - **Public since 2026-12-02** (user's call). To take it offline again: make the repo private
   (GitHub refuses to switch off Pages directly for an <org>.github.io repo) and disable the
   "Update and deploy site" workflow.
-- Contact page "Joining the lab" text is a draft written by Claude; Crystal should approve it.
+- Contact page "Joining the lab": revised per Crystal (2026-12-03): programs kept with links to the
+  ECE PhD and Physics graduate pages, no "email Crystal" lines, undergrads pointed to MUSER.
 - Google Scholar profile id for Crystal not known yet (Scholar blocks scripted lookups).
