@@ -28,6 +28,17 @@
     var imgs = fig.querySelectorAll(".slides__img");
     var dots = fig.querySelectorAll(".slides__dots button");
     var cap = fig.querySelector(".slides__caption");
+    /* Fetch the other slides once the picture is on screen, so a click shows them at once
+       (hidden lazy images otherwise only start downloading when first shown). */
+    var preload = function () { imgs.forEach(function (im) { im.loading = "eager"; }); };
+    if (imgs.length > 1) {
+      if ("IntersectionObserver" in window) {
+        var io = new IntersectionObserver(function (entries) {
+          if (entries.some(function (e) { return e.isIntersecting; })) { preload(); io.disconnect(); }
+        }, { rootMargin: "200px" });
+        io.observe(fig);
+      } else { preload(); }
+    }
     dots.forEach(function (dot, i) {
       dot.addEventListener("click", function () {
         imgs.forEach(function (im, k) { im.hidden = k !== i; });
