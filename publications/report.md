@@ -1,17 +1,17 @@
 # Publication update report
 
-List last changed: 2026-12-02T20:08Z. This file is rewritten by `scripts/update_publications.py`; fix problems in `publications/overrides.yml`, not here.
+List last changed: 2026-12-03T17:03Z. This file is rewritten by `scripts/update_publications.py`; fix problems in `publications/overrides.yml`, not here.
 
 ## Sources
 
 | Source | Status | Records |
 |---|---|---|
-| ORCID | ok | 21 |
-| Scholars@Duke | ok | 35 |
+| ORCID | cached (offline run) | 21 |
+| Scholars@Duke | cached (offline run) | 35 |
 | Google Scholar | skipped (set user_id in sources.yml and a SERPAPI_KEY secret) | 0 |
-| OpenAlex | ok | 44 |
-| arXiv | ok | 22 |
-| Crossref | ok | 25 |
+| OpenAlex | cached (offline run) | 44 |
+| arXiv | cached (offline run) | 22 |
+| Crossref | cached (offline run) | 25 |
 
 **28 papers listed** from 56 records in the listed sources (plus helper records).
 

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:08Z",
+ "updated": "2026-12-03T17:03Z",
  "count": 28,
  "sources": [
   "ORCID",
@@ -446,7 +446,7 @@
     },
     {
      "name": "M. M. Kaarls",
-     "lab": false
+     "lab": true
     },
     {
      "name": "C. Noel",
@@ -457,6 +457,7 @@
    "n_authors": 3,
    "people": [
     "crystal-noel",
+    "mia-kaarls",
     "mitch-peaks"
    ],
    "id": "arxiv-2605-01132",
