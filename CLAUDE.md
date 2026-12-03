@@ -64,8 +64,11 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
 - Research areas: `images:` lists in `_data/research.yml` rendered by `_includes/slides.html`
   (click-through with dash buttons, like Hudson's hero; small/cover on home rows, large/contain on
   the Research page). Surface Sensing has Joseph's ITO-window trap SEM (contrast-stretched above
-  the info bar only) plus four June 2025 SEMs whose captions Claude wrote; the other two areas
-  still wait for new images from the projects. Don't name an include parameter `size`
+  the info bar only) plus four June 2025 SEMs whose captions Claude wrote; Quantum Computation (2026-12-03): Fig. 1 of
+  arXiv:2009.02398 (Sandia Phoenix trap, taken from the arXiv source's original 5877 px JPEG,
+  saved at 3200 px, credited in the caption; arXiv non-exclusive license, not CC) then Joseph's
+  gold chip/ion-chain photo kept byte-for-byte (credit unknown). Integrated Tech still waits for
+  new images. Don't name an include parameter `size`
   (`include.size` is the parameter count).
 - News items announcing a paper carry `type: paper` (home card badge "Paper").
 - Avoid "small team" wording (user asked). The AI disclosure deliberately has no "please

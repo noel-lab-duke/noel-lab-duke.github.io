@@ -12,9 +12,12 @@
   name: Quantum Computation
   short: Quantum computing
   images:
-    - src: /images/research/quantum-computation.webp
-      alt: "Fluorescence image of a chain of 27 trapped ions."
-      caption: "A chain of 27 trapped ions, imaged by their fluorescence"
+    - src: /images/research/quantum-computation/01-phoenix-trap.webp
+      alt: "Photograph of a bowtie-shaped Sandia Phoenix surface ion trap chip, wirebonded onto a gold package."
+      caption: "Sandia's Phoenix surface ion trap, mounted on its package. Image: M. C. Revelle, Sandia National Laboratories (arXiv:2009.02398, Fig. 1)"
+    - src: /images/research/quantum-computation/02-trap-chip-ion-chain.webp
+      alt: "A long chain of trapped ions glowing blue above a surface trap chip on a gold package."
+      caption: "A chain of trapped ions glowing above a surface trap chip"
   summary: >-
     Running high-fidelity, fully programmable trapped-ion quantum computers at the
     Duke Quantum Center, and using them to study quantum gravity, lattice gauge
