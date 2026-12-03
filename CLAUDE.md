@@ -51,10 +51,14 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
   only, never the lab list). Joseph's Monroe paper (arXiv:2610.09047) lives there by request.
 - Home "Recent highlight" = Debo's holographic-codes paper (arXiv:2607.12047), set via
   `featured: true` in overrides.yml (user's choice, 2026-12-02).
-- Home page (Crystal's requests, 2026-12-03): pale Duke-blue ground (`body.page-home`), News as
-  three photo cards right after the hero, publications below, and a funding section from
-  `_data/funding.yml` (funders from her CV, text only). Her office phone was removed (no longer
-  works). Research thumbnails are to be replaced with images the projects send.
+- Home page (2026-12-03): pale Duke-blue ground (`body.page-home`). Order: hero, research,
+  featured paper, publications, then News as a compact snap-scrolling carousel (`[data-carousel]`
+  in site.js, modeled on joseph-m-ryan.github.io's "Recent work"; the user found big news cards too
+  much), people band, and a navy band of funder logos (`_data/funding.yml`, files in
+  images/funders/: official files from nsf.gov, energy.gov, darpa.mil, microelectronicscommons.org;
+  white/dark-background versions, sized via logo-sm/md/lg/xl classes since CSP blocks inline
+  styles). Exact grants live only on Crystal's page. Crystal's office phone was removed.
+  Research thumbnails are to be replaced with images the projects send.
 - Avoid "small team" wording (user asked). The AI disclosure deliberately has no "please
   verify" sentence.
 

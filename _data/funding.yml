@@ -1,24 +1,32 @@
-# Funding acknowledged at the bottom of the home page.
-# From Crystal's CV (October 2026), "Grants and Awards". Add, remove or reword freely:
-# each funder has a name and a list of programs.
+# Funders shown as logos at the bottom of the home page (on a navy band, so logos are the
+# agencies' own white / dark-background versions). Each logo is an official file from the
+# agency's website, stored in images/funders/. A funder can have more than one image
+# (e.g. emblem + name). size: sm | md | lg | xl (display height; default md).
+#
+# The individual grants are listed on Crystal's page (_people/crystal-noel.md).
 
-- funder: National Science Foundation
-  programs:
-    - "CAREER: Quantum Control of Trapped Ion Qubits with Electro-Optic Integrated Photonic Circuits"
-    - "MRI: Development of a 96-Qubit Scientific Quantum Computer with Trapped Ions"
-    - "Quantum Leap Challenge Institute, Center for Robust Quantum Simulation (OMA-2120757)"
-    - "National Quantum Virtual Laboratory: Quantum-Advantage Class Trapped Ion system (QACTI, OSI-2410675)"
-    - "PIF: Software-Tailored Architecture for Quantum Co-Design (STAQ, PHY-2325080)"
+- name: U.S. National Science Foundation
+  url: https://www.nsf.gov
+  logos:
+    - src: /images/funders/nsf-emblem.png
+      size: lg
+    - src: /images/funders/nsf-wordmark.svg
+      size: sm
 
-- funder: U.S. Department of Energy
-  programs:
-    - "Quantum Systems Accelerator, a National Quantum Information Science Research Center"
-    - "The Geometry and Flow of Quantum Information: From Quantum Gravity to Quantum Technology"
+- name: U.S. Department of Energy
+  url: https://www.energy.gov/science
+  logos:
+    - src: /images/funders/doe.svg
+      size: md
 
-- funder: DARPA
-  programs:
-    - "Measurement-based Quantum Information and Transduction (MeasQuIT)"
+- name: DARPA
+  url: https://www.darpa.mil
+  logos:
+    - src: /images/funders/darpa.svg
+      size: md
 
-- funder: Microelectronics Commons
-  programs:
-    - "Northeast Regional Defense Technology Hub (NORDTECH): Heterogeneous Quantum Networking"
+- name: Microelectronics Commons
+  url: https://microelectronicscommons.org
+  logos:
+    - src: /images/funders/microelectronics-commons.png
+      size: xl
