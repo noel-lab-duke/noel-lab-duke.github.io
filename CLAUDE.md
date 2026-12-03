@@ -69,7 +69,8 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
   saved at 3200 px, credited in the caption; arXiv non-exclusive license, not CC) then Joseph's
   gold chip/ion-chain photo kept byte-for-byte (credit unknown), then the two SEM panels of Fig. 4 of
   arXiv:2403.00208 (the AVS multi-junction trap paper, CC BY 4.0; rendered at the native 400 dpi
-  and split into (a)/(b)). That paper is tagged quantum-computation in overrides.yml at Joseph's
+  and split; the "a)"/"b)" letters patched out with the figure's raw micrographs; credited to the
+  published AVS Quantum Science 8, 023802 (2026)). That paper is tagged quantum-computation in overrides.yml at Joseph's
   request. Integrated Tech still waits for
   new images. Don't name an include parameter `size`
   (`include.size` is the parameter count).

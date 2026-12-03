@@ -20,10 +20,10 @@
       caption: "A chain of trapped ions glowing above a surface trap chip"
     - src: /images/research/quantum-computation/03-junction-trap-solid-sem.webp
       alt: "Scanning electron micrograph of a multi-junction surface ion trap, with an inset of the raised RF electrode at a junction."
-      caption: "A multi-junction surface trap with a raised RF electrode; inset: a junction (SEM). Credit: J. D. Sterk et al., arXiv:2403.00208"
+      caption: "A multi-junction surface trap with a raised RF electrode; inset: a junction (SEM). Credit: J. D. Sterk et al., AVS Quantum Science 8, 023802 (2026)"
     - src: /images/research/quantum-computation/04-junction-trap-perforated-sem.webp
       alt: "Scanning electron micrograph of a perforated multi-junction trap, with insets of the suspended RF electrode and the oxide support pillars."
-      caption: "The perforated version, with the RF electrode held up on oxide pillars (insets) (SEM). Credit: J. D. Sterk et al., arXiv:2403.00208"
+      caption: "The perforated version, with the RF electrode held up on oxide pillars (insets) (SEM). Credit: J. D. Sterk et al., AVS Quantum Science 8, 023802 (2026)"
   summary: >-
     Running high-fidelity, fully programmable trapped-ion quantum computers at the
     Duke Quantum Center, and using them to study quantum gravity, lattice gauge
