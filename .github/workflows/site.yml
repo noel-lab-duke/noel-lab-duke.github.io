@@ -49,15 +49,19 @@ jobs:
       - name: Look up map positions for new talk locations
         run: python scripts/geocode_talks.py
 
+      - name: Process new gallery photos (date, resize, remove GPS and other metadata)
+        run: python scripts/process_gallery.py
+
       - name: Commit refreshed data
         run: |
           git add _data/publications.json _data/personal_publications.json _data/geocodes.yml publications/report.md publications/cache
+          git add -A images/gallery _data/gallery.yml
           if git diff --cached --quiet; then
             echo "No data changes."
           else
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "Update publication list and talk map data"
+            git commit -m "Update publications, talk map and gallery data"
             git pull --rebase --autostash
             git push
           fi

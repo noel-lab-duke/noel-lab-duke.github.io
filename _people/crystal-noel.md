@@ -27,7 +27,6 @@ order: 10
 subtitle: Electrical & Computer Engineering · Physics · Duke Quantum Center · Fitzpatrick Institute for Photonics
 photo: /images/people/crystal-noel.webp
 email: crystal.noel@duke.edu
-phone: +1 (919) 668-2366
 orcid: 0000-0002-2977-2747
 scholars: https://scholars.duke.edu/person/crystal.noel
 cv: /files/cv-crystal-noel.pdf

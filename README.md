@@ -12,7 +12,8 @@ a minute or two later. Check progress on the **Actions** tab.
 | Your own page (bio, photo, interests, links) | your file in `_people/`, photo in `images/people/` |
 | People joining or leaving | add a file to `_people/` (copy one); for alumni set `alumni: true` |
 | News | `_data/news.yml`, photos in `images/news/` |
-| Gallery | upload photos to `images/gallery/`; captions in `_data/gallery.yml` |
+| Funding acknowledgements (home page) | `_data/funding.yml` |
+| Gallery | upload photos to `images/gallery/` (dated, resized and stripped of GPS automatically); captions in `_data/gallery.yml` |
 | Talks and posters (the map) | `_data/talks.yml` |
 | Research areas (text, images, publication tags) | `_data/research.yml` |
 | Publications | Nothing, usually. See below |

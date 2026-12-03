@@ -35,6 +35,30 @@ body_class: home
   </div>
 </section>
 
+<section class="section news-band">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">News</p>
+      <h2>What's new in the lab</h2>
+    </div>
+    <div class="news-cards">
+      {%- for n in news limit: 3 %}
+      {%- capture href %}{% if n.url %}{{ n.url }}{% else %}{{ '/news/' | relative_url }}#{{ n.date | date: '%Y-%m-%d' }}-{{ n.title | slugify }}{% endif %}{% endcapture %}
+      <article class="news-card">
+        <a class="news-card-img" href="{{ href }}" tabindex="-1" aria-hidden="true">
+          {%- if n.image %}<img src="{{ n.image | relative_url }}" alt="" loading="lazy">
+          {%- else %}<span class="news-card-fallback">{{ n.source | default: "Lab news" }}</span>{% endif %}
+        </a>
+        <div class="meta">{{ n.date | date: "%b %-d, %Y" }}{% if n.source %} · {{ n.source }}{% endif %}</div>
+        <h3><a href="{{ href }}">{{ n.title }}{% if n.source %} ↗{% endif %}</a></h3>
+        {%- if n.body %}<p>{{ n.body | markdownify | strip_html | truncatewords: 26 }}</p>{% endif %}
+      </article>
+      {%- endfor %}
+    </div>
+    <p class="mt"><a class="arrow-link" href="{{ '/news/' | relative_url }}">All news</a></p>
+  </div>
+</section>
+
 <section class="section">
   <div class="wrap">
     <div class="section-head">
@@ -78,37 +102,20 @@ body_class: home
 {%- endif %}
 
 <section class="section">
-  <div class="wrap two-col">
-    <div>
-      <div class="section-head single">
-        <p class="eyebrow">Recent work</p>
-        <h2>Publications</h2>
-      </div>
-      <ul class="mini-list">
-        {%- for p in pubs limit: 5 %}
-        <li>
-          <div class="meta">{{ p.year }} · {% if p.type == "preprint" %}Preprint{% else %}{{ p.venue | split: " " | slice: 0, 4 | join: " " | remove: "," | escape }}{% endif %}</div>
-          <h4><a href="{{ p.url | escape }}">{{ p.title | escape }}</a></h4>
-        </li>
-        {%- endfor %}
-      </ul>
-      <p class="mt"><a class="arrow-link" href="{{ '/publications/' | relative_url }}">All {{ pubs.size }} publications</a></p>
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Recent work</p>
+      <h2>Publications</h2>
     </div>
-    <div>
-      <div class="section-head single">
-        <p class="eyebrow">Lab life</p>
-        <h2>News</h2>
-      </div>
-      <ul class="mini-list">
-        {%- for n in news limit: 5 %}
-        <li>
-          <div class="meta">{{ n.date | date: "%b %-d, %Y" }}{% if n.source %} · {{ n.source }}{% endif %}</div>
-          <h4>{% if n.url %}<a href="{{ n.url }}">{{ n.title }}</a>{% else %}<a href="{{ '/news/' | relative_url }}#{{ n.date | date: '%Y-%m-%d' }}-{{ n.title | slugify }}">{{ n.title }}</a>{% endif %}</h4>
-        </li>
-        {%- endfor %}
-      </ul>
-      <p class="mt"><a class="arrow-link" href="{{ '/news/' | relative_url }}">All news</a></p>
-    </div>
+    <ul class="mini-list cols-2">
+      {%- for p in pubs limit: 6 %}
+      <li>
+        <div class="meta">{{ p.year }} · {% if p.type == "preprint" %}Preprint{% else %}{{ p.venue | split: " " | slice: 0, 4 | join: " " | remove: "," | escape }}{% endif %}</div>
+        <h4><a href="{{ p.url | escape }}">{{ p.title | escape }}</a></h4>
+      </li>
+      {%- endfor %}
+    </ul>
+    <p class="mt"><a class="arrow-link" href="{{ '/publications/' | relative_url }}">All {{ pubs.size }} publications</a></p>
   </div>
 </section>
 
@@ -129,6 +136,23 @@ body_class: home
         <div><b>{{ pubs.size }}</b><span>Papers</span></div>
         <div><b>{{ places.size }}</b><span>Talk cities</span></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="section funding">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Funding</p>
+      <h2>Our research is supported by</h2>
+    </div>
+    <div class="funders">
+      {%- for f in site.data.funding %}
+      <div class="funder">
+        <h3>{{ f.funder }}</h3>
+        <ul>{% for g in f.programs %}<li>{{ g }}</li>{% endfor %}</ul>
+      </div>
+      {%- endfor %}
     </div>
   </div>
 </section>

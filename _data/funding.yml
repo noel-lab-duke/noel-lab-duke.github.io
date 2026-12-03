@@ -1,0 +1,24 @@
+# Funding acknowledged at the bottom of the home page.
+# From Crystal's CV (October 2026), "Grants and Awards". Add, remove or reword freely:
+# each funder has a name and a list of programs.
+
+- funder: National Science Foundation
+  programs:
+    - "CAREER: Quantum Control of Trapped Ion Qubits with Electro-Optic Integrated Photonic Circuits"
+    - "MRI: Development of a 96-Qubit Scientific Quantum Computer with Trapped Ions"
+    - "Quantum Leap Challenge Institute, Center for Robust Quantum Simulation (OMA-2120757)"
+    - "National Quantum Virtual Laboratory: Quantum-Advantage Class Trapped Ion system (QACTI, OSI-2410675)"
+    - "PIF: Software-Tailored Architecture for Quantum Co-Design (STAQ, PHY-2325080)"
+
+- funder: U.S. Department of Energy
+  programs:
+    - "Quantum Systems Accelerator, a National Quantum Information Science Research Center"
+    - "The Geometry and Flow of Quantum Information: From Quantum Gravity to Quantum Technology"
+
+- funder: DARPA
+  programs:
+    - "Measurement-based Quantum Information and Transduction (MeasQuIT)"
+
+- funder: Microelectronics Commons
+  programs:
+    - "Northeast Regional Defense Technology Hub (NORDTECH): Heterogeneous Quantum Networking"

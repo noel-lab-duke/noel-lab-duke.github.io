@@ -1,9 +1,23 @@
-# Photos on the Gallery page, newest first is not required (the page sorts by date).
+# Photos on the Gallery page, grouped by year, newest first.
 #
-# Easiest way to add a photo: upload it to images/gallery/ on GitHub. It appears on the
-# Gallery page automatically. To give it a caption, date or album, also add an entry here:
+# To add photos: on github.com open images/gallery/, click "Add file" -> "Upload files",
+# drag in as many photos as you like (iPhone HEIC is fine) and click "Commit changes".
+# Within a few minutes the site's build:
+#   * dates each photo from the date it was taken (stored in the photo by your phone or
+#     camera; if there is none, the upload date is used),
+#   * shrinks it for the web and removes its metadata, including GPS location,
+#   * renames it YYYY-MM-DD-name.webp and adds it to the end of this file.
+# Then, if you like, add a caption: and an album: to its entry here:
 #
-#   - image: /images/gallery/2027-01-lab-dinner.jpg   (or any image already on the site)
+#   - image: /images/gallery/2027-01-15-lab-dinner.webp
+#     date: 2027-01-15
+#     caption: "Lab dinner after the winter group meeting."
+#     album: Lab life        # Lab life | Conferences | In the lab (or a new one)
+#
+# You can also list a picture that lives elsewhere on the site (e.g. /images/news/...).
+# Entries without a date go under "Undated" at the end.
+
+- image: /images/gallery/2027-01-lab-dinner.jpg   (or any image already on the site)
 #     caption: "Lab dinner after the winter group meeting."
 #     date: 2027-01-15        (optional; undated photos go at the end)
 #     album: Lab life        # Lab life | Conferences | In the lab (or a new one)
@@ -100,10 +114,8 @@
 
 - image: /images/research/quantum-computation.webp
   caption: "A chain of 27 trapped ions, imaged by their fluorescence."
-  date: 2022-01-01
   album: In the lab
 
 - image: /images/research/surface-sensing.webp
   caption: "A surface ion trap, with electron micrographs of the trap surface."
-  date: 2022-01-01
   album: In the lab

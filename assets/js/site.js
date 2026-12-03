@@ -66,6 +66,9 @@
       var v = c.getAttribute("data-value");
       gf.querySelectorAll(".chip").forEach(function (x) { x.setAttribute("aria-pressed", String(x === c)); });
       gallery.querySelectorAll(".g-item").forEach(function (f) { f.hidden = !!v && f.dataset.album !== v; });
+      gallery.querySelectorAll(".g-year").forEach(function (sec) {
+        sec.hidden = !sec.querySelector(".g-item:not([hidden])");
+      });
     });
   }
 

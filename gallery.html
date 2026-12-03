@@ -27,22 +27,39 @@ description: Photos from the Noel Lab, in the lab, at conferences and around Dur
     {%- for a in albums %}<button class="chip" type="button" data-value="{{ a }}" aria-pressed="false">{{ a }}</button>{% endfor %}
   </div>
 
-  <div class="gallery" id="gallery">
-    {%- for ph in photos %}
-    <figure class="g-item" data-album="{{ ph.album }}">
-      <button type="button" class="g-open" aria-label="Open photo: {{ ph.caption | escape }}">
-        <img src="{{ ph.image | relative_url }}" alt="{{ ph.caption | escape }}" loading="lazy">
-      </button>
-      <figcaption>{{ ph.caption }}{% if ph.date %} <span>{{ ph.date | date: "%b %Y" }}</span>{% endif %}</figcaption>
-    </figure>
+  <div id="gallery">
+    {%- assign by_year = photos | group_by_exp: "ph", "ph.date | date: '%Y'" -%}
+    {%- for y in by_year %}
+    <section class="g-year">
+      {%- assign year_name = y.name | default: "" | strip %}
+      <h2>{% if year_name == "" %}Undated{% else %}{{ year_name }}{% endif %}</h2>
+      <div class="gallery">
+        {%- for ph in y.items %}
+        <figure class="g-item" data-album="{{ ph.album }}">
+          <button type="button" class="g-open" aria-label="Open photo{% if ph.caption %}: {{ ph.caption | escape }}{% endif %}">
+            <img src="{{ ph.image | relative_url }}" alt="{{ ph.caption | default: 'Lab photo' | escape }}" loading="lazy">
+          </button>
+          {%- if ph.caption or ph.date %}
+          <figcaption>{{ ph.caption }}{% if ph.date %} <span>{{ ph.date | date: "%b %Y" }}</span>{% endif %}</figcaption>
+          {%- endif %}
+        </figure>
+        {%- endfor %}
+      </div>
+    </section>
     {%- endfor %}
-    {%- for f in extra %}
-      {%- unless listed contains f.path %}
-    <figure class="g-item" data-album="">
-      <button type="button" class="g-open" aria-label="Open photo"><img src="{{ f.path | relative_url }}" alt="" loading="lazy"></button>
-    </figure>
-      {%- endunless %}
-    {%- endfor %}
+    {%- capture unlisted %}{% for f in extra %}{% unless listed contains f.path %}x{% endunless %}{% endfor %}{% endcapture %}
+    {%- if unlisted != "" %}
+    <section class="g-year">
+      <h2>Just added</h2>
+      <div class="gallery">
+        {%- for f in extra %}{% unless listed contains f.path %}
+        <figure class="g-item" data-album="">
+          <button type="button" class="g-open" aria-label="Open photo"><img src="{{ f.path | relative_url }}" alt="Lab photo" loading="lazy"></button>
+        </figure>
+        {%- endunless %}{% endfor %}
+      </div>
+    </section>
+    {%- endif %}
   </div>
 </div>
 
