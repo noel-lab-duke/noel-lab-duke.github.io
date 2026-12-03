@@ -1,17 +1,17 @@
 # Publication update report
 
-List last changed: 2026-12-03T17:03Z. This file is rewritten by `scripts/update_publications.py`; fix problems in `publications/overrides.yml`, not here.
+List last changed: 2026-12-03T17:30Z. This file is rewritten by `scripts/update_publications.py`; fix problems in `publications/overrides.yml`, not here.
 
 ## Sources
 
 | Source | Status | Records |
 |---|---|---|
-| ORCID | ok | 21 |
-| Scholars@Duke | ok | 35 |
+| ORCID | cached (offline run) | 21 |
+| Scholars@Duke | cached (offline run) | 35 |
 | Google Scholar | skipped (set user_id in sources.yml and a SERPAPI_KEY secret) | 0 |
-| OpenAlex | FAILED (GET https://api.openalex.org/works?filter=author.id%3AA5063874922&per-page=200&cursor=%2A failed: HTTP Error 429: Too Many Requests); using last good copy | 44 |
-| arXiv | ok | 22 |
-| Crossref | ok | 25 |
+| OpenAlex | cached (offline run) | 44 |
+| arXiv | cached (offline run) | 22 |
+| Crossref | cached (offline run) | 25 |
 
 **28 papers listed** from 56 records in the listed sources (plus helper records).
 
@@ -192,7 +192,3 @@ Add one with an `include:` entry in overrides.yml if it belongs on the site.
 ## Records skipped by the filters in sources.yml
 
 - none
-
-## Warnings
-
-- !! openalex: GET https://api.openalex.org/works?filter=author.id%3AA5063874922&per-page=200&cursor=%2A failed: HTTP Error 429: Too Many Requests

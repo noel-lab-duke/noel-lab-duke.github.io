@@ -67,7 +67,10 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
   the info bar only) plus four June 2025 SEMs whose captions Claude wrote; Quantum Computation (2026-12-03): Fig. 1 of
   arXiv:2009.02398 (Sandia Phoenix trap, taken from the arXiv source's original 5877 px JPEG,
   saved at 3200 px, credited in the caption; arXiv non-exclusive license, not CC) then Joseph's
-  gold chip/ion-chain photo kept byte-for-byte (credit unknown). Integrated Tech still waits for
+  gold chip/ion-chain photo kept byte-for-byte (credit unknown), then the two SEM panels of Fig. 4 of
+  arXiv:2403.00208 (the AVS multi-junction trap paper, CC BY 4.0; rendered at the native 400 dpi
+  and split into (a)/(b)). That paper is tagged quantum-computation in overrides.yml at Joseph's
+  request. Integrated Tech still waits for
   new images. Don't name an include parameter `size`
   (`include.size` is the parameter count).
 - News items announcing a paper carry `type: paper` (home card badge "Paper").
