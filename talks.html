@@ -16,7 +16,7 @@ scripts:
 {%- assign talks = site.data.talks | sort: "date" | reverse -%}
 {%- assign speakers = talks | map: "speaker" | uniq | sort -%}
 {%- assign types = talks | map: "type" | uniq | sort -%}
-{%- assign places = talks | map: "location" | uniq -%}
+{%- assign places = talks | where_exp: "t", "t.location != 'Online'" | map: "location" | uniq -%}
 
 <section class="talks-hero" id="talk-map">
   <div class="wrap">

@@ -24,8 +24,9 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
 - Listed sources (decide what appears): ORCID 0000-0002-2977-2747, Scholars@Duke widgets API
   (per3373153), Google Scholar (SerpAPI or a BibTeX export; no id configured yet).
 - Helper sources (link versions, fill metadata, never add papers): arXiv API, Crossref, OpenAlex
-  (A5063874922). OpenAlex-only items are "candidates" because its author matching pulled in
-  someone else's UCSB thesis and APS meeting abstracts.
+  (A5063874922). OpenAlex-only items are "candidates" because OpenAlex also lists APS meeting
+  abstracts and talk recordings (the UCSB DOI 10.26081/k6nt82 is Crystal's own KITP talk, hidden
+  in overrides.yml and linked from the Talks page).
 - Hand fixes go in `publications/overrides.yml`, never in `_data/publications.json`.
 - Outputs are rewritten only when the list changes, so weekly runs don't churn commits.
 - Topic tags come from whole-word keyword matches in `_data/research.yml`.
@@ -62,8 +63,9 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
 - `_data/talks.yml` → `assets/js/talks-map.js` (D3 7.9.0 + topojson-client 3.1.0 + world-atlas
   2.0.2 from jsdelivr). Coordinates come from `_data/geocodes.yml`, filled by
   `scripts/geocode_talks.py` (Nominatim, 1 req/s).
-- The seeded talks came from the old site's news posts and Joseph's CV. Entries with
-  `approx: true` have month-level dates; Crystal's own talk history still needs adding.
+- The seeded talks came from the old site's news posts and Joseph's CV; Crystal's invited talks
+  (23) came from her CV (files/cv-crystal-noel.pdf, Oct 2026), with month-level dates
+  (`approx: true`). `location: "Online"` talks are listed but not mapped.
 
 ## Open items
 - The 27-ion image (images/research/quantum-computation.webp, also the home hero strip) came

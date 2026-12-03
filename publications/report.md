@@ -6,12 +6,12 @@ List last changed: 2026-12-02T20:08Z. This file is rewritten by `scripts/update_
 
 | Source | Status | Records |
 |---|---|---|
-| ORCID | ok | 21 |
-| Scholars@Duke | ok | 35 |
+| ORCID | cached (offline run) | 21 |
+| Scholars@Duke | cached (offline run) | 35 |
 | Google Scholar | skipped (set user_id in sources.yml and a SERPAPI_KEY secret) | 0 |
-| OpenAlex | ok | 44 |
-| arXiv | ok | 22 |
-| Crossref | ok | 25 |
+| OpenAlex | cached (offline run) | 44 |
+| arXiv | cached (offline run) | 22 |
+| Crossref | cached (offline run) | 25 |
 
 **28 papers listed** from 56 records in the listed sources (plus helper records).
 
@@ -183,12 +183,11 @@ Each line is one entry on the site; the indented lines are the records merged in
 
 Add one with an `include:` entry in overrides.yml if it belongs on the site.
 
-- “Programmable trapped ion quantum systems engineering” — UC Santa Barbara (2025) 10.26081/k6nt82
 - “Implementing Real-Time Logical Qubit Error Detection & Correction on a Trapped Ion Quantum Computer” — other (2022) 10.26226/m.6275705766d5dcf63a311383
 
 ## Hidden by overrides.yml
 
-- none
+- “Programmable trapped ion quantum systems engineering”
 
 ## Records skipped by the filters in sources.yml
 

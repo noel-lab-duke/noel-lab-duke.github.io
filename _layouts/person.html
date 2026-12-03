@@ -41,6 +41,7 @@ layout: default
       {%- if p.now and p.now != "" %}<dt>Now</dt><dd>{{ p.now }}</dd>{% endif %}
     </dl>
     <div class="links person-links">
+      {%- if p.cv and p.cv != "" %}<a href="{{ p.cv | relative_url }}">CV (PDF) ↗</a>{% endif %}
       {%- if p.website and p.website != "" %}<a href="{{ p.website }}">Website ↗</a>{% endif %}
       {%- if p.scholar and p.scholar != "" %}<a href="{{ p.scholar }}">Google Scholar ↗</a>{% endif %}
       {%- if p.orcid and p.orcid != "" %}<a href="https://orcid.org/{{ p.orcid }}">ORCID ↗</a>{% endif %}
@@ -63,8 +64,15 @@ layout: default
 
     {%- if p.education and p.education.size > 0 %}
     <h2 class="person-h">Education</h2>
-    <ul class="plain-list">{% for e in p.education %}<li>{{ e }}</li>{% endfor %}</ul>
+    <ul class="plain-list">{% for e in p.education %}<li>{{ e | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{% endfor %}</ul>
     {%- endif %}
+
+    {%- for sec in p.sections %}
+    {%- if sec.items and sec.items.size > 0 %}
+    <h2 class="person-h">{{ sec.title }}</h2>
+    <ul class="plain-list">{% for i in sec.items %}<li>{{ i | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{% endfor %}</ul>
+    {%- endif %}
+    {%- endfor %}
 
     {%- if my_pubs.size > 0 %}
     <h2 class="person-h">Papers <span class="count">{{ my_pubs.size }}</span></h2>

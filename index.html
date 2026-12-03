@@ -6,7 +6,7 @@ body_class: home
 {%- assign featured = pubs | where: "featured", true | first | default: pubs.first -%}
 {%- assign news = site.data.news | sort: "date" | reverse -%}
 {%- assign talks = site.data.talks -%}
-{%- assign places = talks | map: "location" | uniq -%}
+{%- assign places = talks | where_exp: "t", "t.location != 'Online'" | map: "location" | uniq -%}
 {%- assign current = site.people | where_exp: "p", "p.alumni != true" -%}
 
 <section class="hero">

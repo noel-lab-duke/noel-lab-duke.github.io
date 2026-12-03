@@ -3,13 +3,30 @@
 # its lat/lon here; the script never overwrites an existing entry.
 
 Amsterdam, Netherlands: {lat: 52.3731, lon: 4.8925}
+Berkeley, California: {lat: 37.8708, lon: -122.2729}
+Blacksburg, Virginia: {lat: 37.2297, lon: -80.4137}
+Boone, North Carolina: {lat: 36.2188, lon: -81.684}
+Boston, Massachusetts: {lat: 42.3588, lon: -71.0578}
+Boulder, Colorado: {lat: 40.015, lon: -105.2705}
 Charlotte, North Carolina: {lat: 35.2272, lon: -80.8431}
+Chicago, Illinois: {lat: 41.8756, lon: -87.6244}
 Durham, North Carolina: {lat: 35.9967, lon: -78.9018}
+Egmond aan Zee, Netherlands: {lat: 52.6183, lon: 4.6256}
 Les Houches, France: {lat: 45.8915, lon: 6.7991}
 Los Angeles, California: {lat: 34.0537, lon: -118.2428}
+Lugano, Switzerland: {lat: 46.0038, lon: 8.9512}
+Mainz, Germany: {lat: 49.9995, lon: 8.2736}
 Minneapolis, Minnesota: {lat: 44.9773, lon: -93.2655}
 Montreal, Canada: {lat: 45.5032, lon: -73.5698}
+New York, New York: {lat: 40.7127, lon: -74.006}
+Orlando, Florida: {lat: 28.5421, lon: -81.379}
+Palo Alto, California: {lat: 37.4443, lon: -122.1598}
+Paris, France: {lat: 48.8535, lon: 2.3484}
+Pasadena, California: {lat: 34.1477, lon: -118.1442}
 Portland, Oregon: {lat: 45.5202, lon: -122.6742}
 Providence, Rhode Island: {lat: 41.824, lon: -71.4128}
 San Francisco, California: {lat: 37.7879, lon: -122.4075}
+Santa Barbara, California: {lat: 34.4221, lon: -119.7027}
+South Hadley, Massachusetts: {lat: 42.2591, lon: -72.5751}
 Toronto, Canada: {lat: 43.6535, lon: -79.3839}
+Waltham, Massachusetts: {lat: 42.3762, lon: -71.2356}

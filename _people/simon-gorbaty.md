@@ -6,7 +6,13 @@
 # Optional fields: pronouns, email, phone, office, website, scholar (Google Scholar URL),
 # orcid (just the id), github (username), linkedin (URL), interests (list),
 # education (list), years, now (for alumni), pub_names (extra spellings of your name in
-# author lists, e.g. ["T. J. Kessler"])
+# author lists, e.g. ["T. J. Kessler"]), cv (path to a PDF you upload to files/)
+#
+# sections: extra lists for your page, each with a title and items, e.g.
+#   sections:
+#     - title: Awards
+#       items:
+#         - "Goshaw Fellowship, Duke Physics (2026)"
 #
 # other_publications: papers that aren't Noel Lab papers (e.g. from another group). They
 # show only on your page, not on the lab's Publications list. Give an arXiv id or DOI and

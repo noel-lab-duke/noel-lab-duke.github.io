@@ -9,7 +9,8 @@
 #   summary:  one line about it (optional)
 #   event:    conference / seminar series (required)
 #   venue:    building or institution (optional)
-#   location: "City, State" or "City, Country" (required). The map position is
+#   location: "City, State" or "City, Country" (required; "Online" for virtual talks,
+#             which are listed but not mapped). The map position is
 #             looked up automatically the first time a place appears and saved in
 #             _data/geocodes.yml. To place a pin by hand, add lat: and lon: instead.
 #   url, slides, video: links (optional)
@@ -36,10 +37,10 @@
 - date: 2025-09-01
   approx: true
   speaker: Crystal Noel
-  type: Presentation
-  summary: "Crystal presented new work from the lab."
+  type: Invited talk
+  title: "Non-invasive mid-circuit measurement and reset on atomic qubits"
   event: "European Conference on Trapped Ions (ECTI 2025)"
-  location: "Amsterdam, Netherlands"
+  location: "Egmond aan Zee, Netherlands"
 
 - date: 2025-06-02
   approx: true
@@ -54,7 +55,7 @@
   speaker: Crystal Noel
   type: Invited talk
   title: "How to build a quantum computer one atom at a time"
-  event: "Optical Fiber Communication Conference (OFC 2025)"
+  event: "OFC 2025, Special Session for the Year of Quantum Science"
   location: "San Francisco, California"
   url: https://doi.org/10.1364/ofc.2025.m1a.3
 
@@ -69,8 +70,9 @@
 - date: 2024-09-15
   approx: true
   speaker: Crystal Noel
-  type: Presentation
-  event: "IEEE Quantum Week 2024"
+  type: Invited talk
+  title: "Quantum control of trapped ion qubits with trap-integrated photonic circuits"
+  event: "IEEE Quantum Week 2024, workshop"
   location: "Montreal, Canada"
 
 - date: 2024-08-15
@@ -105,3 +107,178 @@
   title: "Noise-driven escape times in trapped ion systems"
   event: "APS March Meeting 2024"
   location: "Minneapolis, Minnesota"
+
+# ── Crystal Noel's invited talks, from her CV (October 2026). Month-level dates. ──
+
+- date: 2026-09-01
+  approx: true
+  speaker: Crystal Noel
+  type: Seminar
+  title: "Scientific quantum computing and simulation with trapped ions"
+  event: "Stanford University QFARM Seminar"
+  venue: "Stanford University"
+  location: "Palo Alto, California"
+
+- date: 2026-05-01
+  approx: true
+  speaker: Crystal Noel
+  type: Invited talk
+  title: "Modular ion chain architecture for quantum computing and simulation"
+  event: "Conference on Lasers and Electro-Optics (CLEO 2026)"
+  location: "Charlotte, North Carolina"
+
+- date: 2026-02-01
+  approx: true
+  speaker: Crystal Noel
+  type: Colloquium
+  title: "Building a quantum computer one atom at a time"
+  event: "Department of Physics and Astronomy Colloquium"
+  venue: "Appalachian State University"
+  location: "Boone, North Carolina"
+
+- date: 2025-10-01
+  approx: true
+  speaker: Crystal Noel
+  type: Invited talk
+  title: "Programmable trapped ion quantum systems engineering"
+  event: "Frontiers of Programmable Quantum Dynamics: Advances and Applications"
+  venue: "Kavli Institute for Theoretical Physics"
+  location: "Santa Barbara, California"
+  video: https://doi.org/10.26081/k6nt82
+
+- date: 2025-03-01
+  approx: true
+  speaker: Crystal Noel
+  type: Invited talk
+  title: "The present and future of scientific trapped ion quantum computers"
+  event: "Fitzpatrick Institute for Photonics Symposium: Frontiers in Photonics Science and Technology"
+  venue: "Duke University"
+  location: "Durham, North Carolina"
+
+- date: 2024-12-01
+  approx: true
+  speaker: Crystal Noel
+  type: Colloquium
+  title: "Building and operating scientific open-stack trapped-ion quantum computers"
+  event: "Physics Department Colloquium"
+  location: "Boston, Massachusetts"
+
+- date: 2023-07-01
+  approx: true
+  speaker: Crystal Noel
+  type: Invited talk
+  title: "Trapped ion quantum computation"
+  event: "Boulder Condensed Matter Summer School"
+  location: "Boulder, Colorado"
+
+- date: 2023-06-01
+  approx: true
+  speaker: Crystal Noel
+  type: Invited talk
+  title: "A quantum phase transition in magic"
+  event: "VTQ Swiss Summer Workshop"
+  location: "Lugano, Switzerland"
+
+- date: 2023-06-01
+  approx: true
+  speaker: Crystal Noel
+  type: Invited talk
+  title: "A quantum phase transition in magic"
+  event: "Open Quantum Many Body Systems Workshop"
+  venue: "Institut Pascal"
+  location: "Paris, France"
+
+- date: 2023-04-01
+  approx: true
+  speaker: Crystal Noel
+  type: Seminar
+  title: "Trapped ion quantum computing: challenges and opportunities"
+  event: "Virginia Tech Center for Quantum Information Science and Engineering"
+  venue: "Virginia Tech"
+  location: "Blacksburg, Virginia"
+
+- date: 2023-01-01
+  approx: true
+  speaker: Crystal Noel
+  type: Colloquium
+  title: "Efficient tests of quantumness"
+  event: "Department of Physics Colloquium"
+  venue: "California Institute of Technology"
+  location: "Pasadena, California"
+
+- date: 2022-10-01
+  approx: true
+  speaker: Crystal Noel
+  type: Invited talk
+  title: "Efficient tests of quantumness implemented on a trapped-ion quantum computer"
+  event: "Southwest Quantum Information and Technology Workshop (SQuInT)"
+  location: "Berkeley, California"
+
+- date: 2022-09-01
+  approx: true
+  speaker: Crystal Noel
+  type: Invited talk
+  title: "Quantum computing with trapped ions"
+  event: "Noisy Intermediate Scale Quantum Systems: Advances and Applications"
+  venue: "Kavli Institute for Theoretical Physics"
+  location: "Santa Barbara, California"
+
+- date: 2022-08-01
+  approx: true
+  speaker: Crystal Noel
+  type: Invited talk
+  title: "Towards quantum advantage with trapped ion quantum computers"
+  event: "NSF Workshop: Quantum Advantage and Next Steps"
+  venue: "Chicago Quantum Exchange"
+  location: "Chicago, Illinois"
+
+- date: 2022-06-01
+  approx: true
+  speaker: Crystal Noel
+  type: Invited talk
+  title: "Digital simulation of NMR using a trapped ion quantum computer"
+  event: "Gordon Research Conference on Correlated Electrons"
+  venue: "Mount Holyoke College"
+  location: "South Hadley, Massachusetts"
+
+- date: 2022-06-01
+  approx: true
+  speaker: Crystal Noel
+  type: Invited talk
+  title: "Observing a quantum phase transition with a trapped ion quantum computer"
+  event: "SPICE Workshop: Non-equilibrium Emergence in Quantum Design"
+  venue: "University of Mainz"
+  location: "Mainz, Germany"
+
+- date: 2022-06-01
+  approx: true
+  speaker: Crystal Noel
+  type: Invited talk
+  title: "Observation of measurement-induced quantum phases"
+  event: "APS DAMOP 2022"
+  location: "Orlando, Florida"
+
+- date: 2022-04-01
+  approx: true
+  speaker: Crystal Noel
+  type: Colloquium
+  title: "Trapped ion quantum computing"
+  event: "Department of Physics Colloquium"
+  venue: "Brandeis University"
+  location: "Waltham, Massachusetts"
+
+- date: 2021-12-01
+  approx: true
+  speaker: Crystal Noel
+  type: Invited talk
+  title: "Observing a quantum phase transition with a trapped ion quantum computer"
+  event: "Simons Foundation It from Qubit Collaboration Annual Meeting"
+  location: "New York, New York"
+
+- date: 2021-09-01
+  approx: true
+  speaker: Crystal Noel
+  type: Invited talk
+  title: "Practical verification of real quantum computers"
+  event: "AWS Quantum Computing Tech Talk"
+  location: "Online"

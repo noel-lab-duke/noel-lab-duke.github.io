@@ -10,7 +10,9 @@
 # Monday) and check publications/report.md.
 
 # Never show these.
-hide: []
+hide:
+  # Crystal's KITP talk recording (Oct 2025); it's on the Talks page instead
+  - doi: "10.26081/k6nt82"
 #  - title: "Some conference abstract"
 #  - doi: "10.xxxx/xxxxx"
 

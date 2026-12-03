@@ -44,8 +44,10 @@ def lookup(place: str):
 def main() -> int:
     talks = yaml.safe_load(TALKS.read_text()) or []
     geo = (yaml.safe_load(GEO.read_text()) if GEO.exists() else None) or {}
+    online = {"online", "virtual", "remote"}
     missing = sorted({t["location"] for t in talks
-                      if t.get("location") and t["location"] not in geo and not ("lat" in t and "lon" in t)})
+                      if t.get("location") and t["location"].strip().lower() not in online
+                      and t["location"] not in geo and not ("lat" in t and "lon" in t)})
     if not missing:
         print("All talk locations already have coordinates.")
         return 0
