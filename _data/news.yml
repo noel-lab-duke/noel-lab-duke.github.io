@@ -3,6 +3,7 @@
 #   date:   YYYY-MM-DD (required)
 #   title:  headline (required)
 #   source: outlet name, for stories published elsewhere (shows above the title)
+#   type:   paper, for posts announcing a new paper or preprint (home page badge says "Paper")
 #   url:    link for the headline (optional; external stories should have one)
 #   image:  picture in images/news/ (optional)
 #   body:   text; Markdown works (optional). Use `body: |` for several paragraphs.
@@ -38,6 +39,7 @@
 
 - date: 2026-07-20
   title: "New paper: Observation of gravity-like signatures in holographic codes on a quantum computer"
+  type: paper
   image: /images/news/2026-07-holographic-paper.webp
   url: https://arxiv.org/abs/2607.12047
   body: >-
@@ -69,6 +71,7 @@
 
 - date: 2026-04-20
   title: "Paper on quantum first-passages is out"
+  type: paper
   image: /images/news/2026-04-qfpt-published.webp
   url: https://doi.org/10.1103/p3pl-1m6n
   body: >-
@@ -100,6 +103,7 @@
 
 - date: 2025-09-12
   title: "New paper on quantum first passages"
+  type: paper
   image: /images/news/2025-09-qfpt-arxiv.webp
   url: https://arxiv.org/abs/2508.21790
   body: >-
@@ -122,6 +126,7 @@
 
 - date: 2025-05-02
   title: "Exciting new measurement scheme proposed!"
+  type: paper
   url: https://arxiv.org/abs/2504.12538
   body: |
     In this preprint, we present a novel mid-circuit measurement and readout (MCMR)

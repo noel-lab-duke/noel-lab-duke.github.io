@@ -1,5 +1,9 @@
 # Research areas: the Research page, the home page, and publication topic tags.
 #
+# images: one or more pictures; the first is the main one. With more than one, readers can
+#   click through them (small dashes under the picture). Each has src, alt (what it shows,
+#   for screen readers) and caption (shown under the picture). Put files in images/research/.
+#
 # keywords: a paper whose title or abstract contains any of these words or phrases
 # (whole words, case-insensitive, plurals included) is tagged with the area. Fix a single paper by hand with `topics:` in
 # publications/overrides.yml.
@@ -7,8 +11,10 @@
 - id: quantum-computation
   name: Quantum Computation
   short: Quantum computing
-  image: /images/research/quantum-computation.webp
-  image_alt: "Fluorescence image of a chain of 27 trapped ions."
+  images:
+    - src: /images/research/quantum-computation.webp
+      alt: "Fluorescence image of a chain of 27 trapped ions."
+      caption: "A chain of 27 trapped ions, imaged by their fluorescence"
   summary: >-
     Running high-fidelity, fully programmable trapped-ion quantum computers at the
     Duke Quantum Center, and using them to study quantum gravity, lattice gauge
@@ -31,8 +37,22 @@
 - id: surface-sensing
   name: Surface Sensing
   short: Noise & sensing
-  image: /images/research/surface-sensing.webp
-  image_alt: "Schematic of a surface ion trap with electron micrographs of the trap surface."
+  images:
+    - src: /images/research/surface-sensing/01-ito-window-trap.webp
+      alt: "Scanning electron micrograph of a surface ion trap with a row of indium tin oxide windows along its center, 80x."
+      caption: "A new trap fabrication stack-up for testing ion response to different surfaces in different trapping zones"
+    - src: /images/research/surface-sensing/02-rails-and-electrodes.webp
+      alt: "Scanning electron micrograph of long rail electrodes with segmented electrodes above and below, 200x."
+      caption: "Rail and segmented electrodes of a surface trap (SEM, 200×)"
+    - src: /images/research/surface-sensing/03-electrode-overview.webp
+      alt: "Scanning electron micrograph of the electrode layout of a surface trap, 65x."
+      caption: "Electrode layout of a surface trap (SEM, 65×)"
+    - src: /images/research/surface-sensing/04-electrode-gaps.webp
+      alt: "Scanning electron micrograph of electrodes and the gaps between them, viewed at an angle, 200x."
+      caption: "Electrodes and the gaps between them (SEM, 200×)"
+    - src: /images/research/surface-sensing/05-electrode-gaps-t2.webp
+      alt: "The same region imaged with a second electron detector, 200x."
+      caption: "The same region with a second detector (SEM, 200×)"
   summary: >-
     Using trapped ions as exquisitely sensitive probes of electric-field noise near
     surfaces, to understand anomalous heating and build new quantum sensors.
@@ -51,8 +71,10 @@
 - id: integrated-tech
   name: Integrated Tech
   short: Integrated technology
-  image: /images/research/integrated-tech.webp
-  image_alt: "Schematic of a surface ion trap with integrated photonic waveguides delivering light to a row of ions."
+  images:
+    - src: /images/research/integrated-tech.webp
+      alt: "Schematic of a surface ion trap with integrated photonic waveguides delivering light to a row of ions."
+      caption: "Integrated photonic waveguides delivering light to a row of trapped ions"
   summary: >-
     Building the next generation of trap chips, with integrated photonics, new materials
     and scalable electronics for hundreds to thousands of qubits.

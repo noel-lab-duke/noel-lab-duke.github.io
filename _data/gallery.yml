@@ -22,18 +22,20 @@
   height: 1200
   caption: "Lab camping outing"
   album: Lab life
+  date: 2026-10-15
 
 - image: /images/gallery/congrats-on-the-ions.webp
   width: 896
   height: 1200
   caption: "Congrats on the ions!"
   album: Lab life
+  date: 2026-09-12
 
-- image: /images/gallery/2024-09-first-surface-trap-ions.webp
+- image: /images/gallery/2026-09-first-surface-trap-ions.webp
   width: 1200
   height: 1600
   caption: "First surface trap ions"
-  date: 2024-09-11
+  date: 2026-09-11
   album: In the lab
 
 - image: /images/gallery/2026-10-les-houches-school.webp

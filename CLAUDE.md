@@ -60,8 +60,14 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
   4:3, .badge, .section__head with .icon-btn arrows + "All news" .btn, 3 per view; Joseph rejected
   an approximation). Funder logos (`_data/funding.yml`, images/funders/) are official agency files,
   one per funder, all 60px tall on a navy band (NSF = emblem only). Exact grants live only on
-  Crystal's page. Crystal's office phone was removed. Research thumbnails are to be replaced with
-  images the projects send.
+  Crystal's page. Crystal's office phone was removed.
+- Research areas: `images:` lists in `_data/research.yml` rendered by `_includes/slides.html`
+  (click-through with dash buttons, like Hudson's hero; small/cover on home rows, large/contain on
+  the Research page). Surface Sensing has Joseph's ITO-window trap SEM (contrast-stretched above
+  the info bar only) plus four June 2025 SEMs whose captions Claude wrote; the other two areas
+  still wait for new images from the projects. Don't name an include parameter `size`
+  (`include.size` is the parameter count).
+- News items announcing a paper carry `type: paper` (home card badge "Paper").
 - Avoid "small team" wording (user asked). The AI disclosure deliberately has no "please
   verify" sentence.
 

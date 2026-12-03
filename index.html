@@ -44,12 +44,10 @@ body_class: home
     </div>
     <ol class="areas">
       {%- for a in site.data.research %}
-      <li>
-        <a class="area-row" href="{{ '/research/' | relative_url }}#{{ a.id }}">
-          <span class="area-thumb"><img src="{{ a.image | relative_url }}" alt="" loading="lazy"></span>
-          <h3>{{ a.name }}</h3>
-          <p>{{ a.summary }}</p>
-        </a>
+      <li class="area-row">
+        <div class="area-thumb">{% include slides.html images=a.images variant="small" %}</div>
+        <h3><a href="{{ '/research/' | relative_url }}#{{ a.id }}">{{ a.name }}</a></h3>
+        <p>{{ a.summary }} <a class="area-more" href="{{ '/research/' | relative_url }}#{{ a.id }}">More <span aria-hidden="true">→</span></a></p>
       </li>
       {%- endfor %}
     </ol>
@@ -122,7 +120,7 @@ body_class: home
         </div>
         <div class="card__body">
           <div class="card__meta">
-            {%- if n.source %}<span class="badge badge--press">Press</span>{% else %}<span class="badge badge--news">News</span>{% endif %}
+            {%- if n.type == "paper" %}<span class="badge badge--paper">Paper</span>{% elsif n.source %}<span class="badge badge--press">Press</span>{% else %}<span class="badge badge--news">News</span>{% endif %}
             <span>{% if n.source %}{{ n.source }} &middot; {% endif %}{{ n.date | date: "%b %Y" }}</span>
           </div>
           <h3 class="card__title">{{ n.title }}</h3>

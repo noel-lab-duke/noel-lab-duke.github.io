@@ -1,0 +1,23 @@
+{%- comment -%}
+  A picture with optional click-through: include.images is a list of {src, alt, caption}.
+  The first image shows; with more than one, dash buttons under the caption switch between
+  them (assets/js/site.js, [data-slides]). include.variant: "small" for the home page rows.
+{%- endcomment -%}
+{%- assign imgs = include.images -%}
+<figure class="slides slides--{{ include.variant | default: "large" }}" data-slides>
+  <div class="slides__frame">
+    {%- for im in imgs %}
+    <img class="slides__img" src="{{ im.src | relative_url }}" alt="{{ im.alt | escape }}" data-caption="{{ im.caption | escape }}" loading="lazy"{% unless forloop.first %} hidden{% endunless %}>
+    {%- endfor %}
+  </div>
+  <figcaption class="slides__bar">
+    <span class="slides__caption" aria-live="polite">{{ imgs.first.caption }}</span>
+    {%- if imgs.size > 1 %}
+    <span class="slides__dots" role="group" aria-label="Choose an image">
+      {%- for im in imgs %}
+      <button type="button" aria-label="Show image {{ forloop.index }} of {{ imgs.size }}: {{ im.caption | escape }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}"></button>
+      {%- endfor %}
+    </span>
+    {%- endif %}
+  </figcaption>
+</figure>

@@ -23,6 +23,20 @@
     box.classList.toggle("open", !open);
   });
 
+  /* Research pictures: dash buttons switch the image and caption */
+  document.querySelectorAll("[data-slides]").forEach(function (fig) {
+    var imgs = fig.querySelectorAll(".slides__img");
+    var dots = fig.querySelectorAll(".slides__dots button");
+    var cap = fig.querySelector(".slides__caption");
+    dots.forEach(function (dot, i) {
+      dot.addEventListener("click", function () {
+        imgs.forEach(function (im, k) { im.hidden = k !== i; });
+        dots.forEach(function (d, k) { d.setAttribute("aria-pressed", String(k === i)); });
+        if (cap) cap.textContent = imgs[i].getAttribute("data-caption") || "";
+      });
+    });
+  });
+
   /* Carousels: horizontal snap-scrolling tracks with prev/next buttons */
   var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   document.querySelectorAll("[data-carousel]").forEach(function (carousel) {

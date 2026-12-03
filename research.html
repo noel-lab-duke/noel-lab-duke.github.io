@@ -22,10 +22,7 @@ description: Quantum computation, surface sensing, and integrated technology wit
         <h2>{{ a.name }}</h2>
         <div class="body"><p>{{ a.body }}</p></div>
       </div>
-      <figure>
-        <img src="{{ a.image | relative_url }}" alt="{{ a.image_alt }}" loading="lazy">
-        <figcaption>{{ a.image_alt }}</figcaption>
-      </figure>
+      {% include slides.html images=a.images %}
     </div>
     {%- assign area_pubs = pubs | where_exp: "p", "p.topics contains a.id" %}
     {%- if area_pubs.size > 0 %}

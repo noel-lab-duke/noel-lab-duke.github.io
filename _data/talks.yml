@@ -42,6 +42,15 @@
   event: "European Conference on Trapped Ions (ECTI 2025)"
   location: "Egmond aan Zee, Netherlands"
 
+- date: 2026-03-17
+  speaker: Joseph Ryan
+  type: Talk
+  title: "Experimental measurement of quantum-first-passage-time distributions"
+  event: "APS Global Physics Summit 2026"
+  venue: "Session: Noise-Driven Dynamics in Far-From-Equilibrium Systems II"
+  location: "Denver, Colorado"
+  url: https://meetings-archive.aps.org/smt/2026/mar-f62/4/
+
 - date: 2025-06-02
   approx: true
   speaker: Joseph Ryan
