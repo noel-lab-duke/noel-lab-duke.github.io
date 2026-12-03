@@ -23,6 +23,7 @@
 name: Jordan Shields
 group: grad
 title: PhD Student
+photo: /images/people/jordan-shields.webp
 alumni: true
 order: 80
 orcid: 0009-0009-8098-5105

@@ -23,6 +23,7 @@
 name: Debopriyo Biswas
 group: grad
 title: PhD
+photo: /images/people/debopriyo-biswas.webp
 alumni: true
 order: 70
 years: PhD 2026
