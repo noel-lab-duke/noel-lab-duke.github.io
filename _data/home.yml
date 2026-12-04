@@ -1,9 +1,20 @@
 # Group photos at the top of the home page, shown one at a time with dash buttons to switch.
-# The first one also previews the site when a link to it is shared.
+# The first one also previews the site when a link to it is shared. `srcset` lists smaller
+# copies (Lanczos resizes of the original) so they look sharp at 100% zoom.
 group_photos:
   - src: /images/site/group-2026-12-a.webp
+    srcset:
+      - { src: /images/site/group-2026-12-a-800.webp, w: 800 }
+      - { src: /images/site/group-2026-12-a-1200.webp, w: 1200 }
+      - { src: /images/site/group-2026-12-a-1600.webp, w: 1600 }
+      - { src: /images/site/group-2026-12-a.webp, w: 2000 }
     alt: Members of the Noel Lab standing on the stairs in the Chesterfield Building atrium, Crystal Noel at front left.
     caption: The Noel Lab at the Chesterfield Building, Durham
   - src: /images/site/group-2026-12-b.webp
+    srcset:
+      - { src: /images/site/group-2026-12-b-800.webp, w: 800 }
+      - { src: /images/site/group-2026-12-b-1200.webp, w: 1200 }
+      - { src: /images/site/group-2026-12-b-1600.webp, w: 1600 }
+      - { src: /images/site/group-2026-12-b.webp, w: 2000 }
     alt: Members of the Noel Lab lined up along the glass staircase in the Chesterfield Building atrium, Crystal Noel in front.
     caption: The Noel Lab at the Chesterfield Building, Durham

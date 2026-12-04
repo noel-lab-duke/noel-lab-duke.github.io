@@ -97,6 +97,8 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
   ResearchOrganization JSON-LD on the home page (a data block, so the CSP allows it).
 - The old Drupal home page is only a "we've moved" notice (HTTP 200, canonical to itself), not a
   301. Left for the user/Pratt IT: a real 301 (or the DNS move), links from Duke pages.
+- Old-URL links found 2026-12-04: Scholars@Duke "Lab Page" (per3373153; the ECE, Pratt, Physics,
+  Fitzpatrick and QACTI profiles probably copy it), ORCID "Group Website", joseph-m-ryan.github.io.
 - Google Search Console (URL-prefix property noel-lab-duke.github.io) is verified by both
   `google235335da40b36b30.html` (root, keep byte-for-byte) and a meta tag on the home page. Don't
   remove either, or the property loses verification.
