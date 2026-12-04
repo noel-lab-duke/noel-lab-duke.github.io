@@ -1,0 +1,19 @@
+---
+# Lists every page for search engines (robots.txt points here). A page with
+# `sitemap: false` in its front matter (the 404 page, old-URL redirects) is left out.
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for p in site.pages %}
+  {%- assign last = p.url | slice: -1 %}
+  {%- if p.sitemap != false and last == "/" %}
+  <url><loc>{{ p.url | replace: "index.html", "" | absolute_url | xml_escape }}</loc></url>
+  {%- endif %}
+{%- endfor %}
+{%- for p in site.people %}
+  {%- if p.sitemap != false %}
+  <url><loc>{{ p.url | absolute_url | xml_escape }}</loc></url>
+  {%- endif %}
+{%- endfor %}
+</urlset>

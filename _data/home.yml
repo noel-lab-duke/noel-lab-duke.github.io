@@ -1,0 +1,9 @@
+# Group photos at the top of the home page, shown one at a time with dash buttons to switch.
+# The first one also previews the site when a link to it is shared.
+group_photos:
+  - src: /images/site/group-2026-12-a.webp
+    alt: Members of the Noel Lab standing on the stairs in the Chesterfield Building atrium, Crystal Noel at front left.
+    caption: The Noel Lab at the Chesterfield Building, Durham
+  - src: /images/site/group-2026-12-b.webp
+    alt: Members of the Noel Lab lined up along the glass staircase in the Chesterfield Building atrium, Crystal Noel in front.
+    caption: The Noel Lab at the Chesterfield Building, Durham

@@ -1,13 +1,14 @@
 {%- comment -%}
   A picture with optional click-through: include.images is a list of {src, alt, caption}.
   The first image shows; with more than one, dash buttons under the caption switch between
-  them (assets/js/site.js, [data-slides]). include.variant: "small" for the home page rows.
+  them (assets/js/site.js, [data-slides]). include.variant: "small" for the home page rows, "hero" for the home group photos;
+  include.eager loads the first image at once (above the fold).
 {%- endcomment -%}
 {%- assign imgs = include.images -%}
 <figure class="slides slides--{{ include.variant | default: "large" }}" data-slides>
   <div class="slides__frame">
     {%- for im in imgs %}
-    <img class="slides__img" src="{{ im.src | relative_url }}" alt="{{ im.alt | escape }}" data-caption="{{ im.caption | escape }}" loading="lazy"{% unless forloop.first %} hidden{% endunless %}>
+    <img class="slides__img" src="{{ im.src | relative_url }}" alt="{{ im.alt | escape }}" data-caption="{{ im.caption | escape }}" {% if include.eager and forloop.first %} fetchpriority="high"{% else %} loading="lazy"{% endif %}{% unless forloop.first %} hidden{% endunless %}>
     {%- endfor %}
   </div>
   <figcaption class="slides__bar">

@@ -18,10 +18,7 @@ body_class: home
         <p class="lede">We explore trapped ions as qubits, sensors, and controllable quantum systems, and tackle what it takes to scale them: understanding noise, integrating new technology, and finding new architectures for computation, simulation and communication.</p>
         <a class="arrow-link" href="{{ '/research/' | relative_url }}">Explore our research</a>
       </div>
-      <figure class="hero-figure">
-        <img src="{{ '/images/site/hero-lab.webp' | relative_url }}" alt="Members of the Noel Lab standing on the stairs in the Chesterfield Building atrium." width="1200" height="1600" fetchpriority="high">
-        <figcaption>The Noel Lab at the Chesterfield Building, Durham</figcaption>
-      </figure>
+      <div class="hero-figure">{% include slides.html images=site.data.home.group_photos variant="hero" eager=true %}</div>
     </div>
     <figure class="ion-strip">
       <img src="{{ '/images/research/quantum-computation.webp' | relative_url }}" alt="Fluorescence image of a chain of 27 trapped ions, each a bright spot in a row." width="2600" height="400">

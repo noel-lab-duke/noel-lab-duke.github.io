@@ -75,6 +75,9 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
   new images. Crystal (2026-12-03) wants Quantum Computation to show a circuit or similar from
   the Gold system and Integrated Tech a Tidy3D snapshot of Tom's TFLN design; both need files. Don't name an include parameter `size`
   (`include.size` is the parameter count).
+- Home hero (2026-12-04): two group photos (Dec 2026, atrium stairs) as a slides.html click-through
+  (`variant="hero"`, 4:3), listed in `_data/home.yml`; the first is also the og:image. The older
+  portrait group photo (hero-lab.webp) stays in the gallery.
 - News items announcing a paper carry `type: paper` (home card badge "Paper").
 - Avoid "small team" wording (user asked). The AI disclosure deliberately has no "please
   verify" sentence.
@@ -87,6 +90,16 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
   `safe_url()` in the updater keeps only http(s) links.
 - Still the user's to do (needs org owner; token lacks admin:org): everyone turns on 2FA then the
   org requires it; reduce owners to Joseph + Crystal and give others Write via a "lab" team.
+
+## Search engines (2026-12-04)
+- Site was not showing on Google two days after launch. Added `sitemap.xml` and `robots.txt`
+  (Liquid, no plugin; `sitemap: false` keeps a page out), canonical + og:url on every page, and
+  ResearchOrganization JSON-LD on the home page (a data block, so the CSP allows it).
+- The old Drupal home page is only a "we've moved" notice (HTTP 200, canonical to itself), not a
+  301. Left for the user/Pratt IT: a real 301 (or the DNS move), links from Duke pages.
+- Google Search Console (URL-prefix property noel-lab-duke.github.io) is verified by both
+  `google235335da40b36b30.html` (root, keep byte-for-byte) and a meta tag on the home page. Don't
+  remove either, or the property loses verification.
 
 ## Talks map
 - `_data/talks.yml` → `assets/js/talks-map.js` (D3 7.9.0 + topojson-client 3.1.0 + world-atlas
