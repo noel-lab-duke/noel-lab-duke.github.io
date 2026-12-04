@@ -1178,6 +1178,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-8422"
     ],
@@ -1197,7 +1198,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": true,
-   "value": 0.99901839
+   "value": 0.99899084
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3203972939",
   "cited_by_count": 581,
@@ -1361,7 +1362,7 @@
    {
     "display_name": "Intelligence Advanced Research Projects Activity",
     "id": "https://openalex.org/F4320333051",
-    "ror": "https://ror.org/01v3fsc55"
+    "ror": "https://ror.org/04hm2xn53"
    },
    {
     "display_name": "Multidisciplinary University Research Initiative",
@@ -1384,7 +1385,7 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 30.7984,
+  "fwci": 30.8776,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -1502,6 +1503,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "0028-0836",
       "1476-4687"
@@ -1550,6 +1552,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -1581,6 +1584,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -1614,6 +1618,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -1649,6 +1654,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "0003-0503"
      ],
@@ -1698,6 +1704,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0028-0836",
      "1476-4687"
@@ -1874,7 +1881,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-01T09:48:08.866793"
+  "updated_date": "2026-12-04T08:57:22.847569"
  },
  {
   "abstract_inverted_index": null,
@@ -2727,6 +2734,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-8422"
     ],
@@ -2749,7 +2757,7 @@
    "value": 0.99853117
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4281651499",
-  "cited_by_count": 397,
+  "cited_by_count": 398,
   "cited_by_percentile_year": {
    "max": 100,
    "min": 99
@@ -2897,7 +2905,7 @@
   "countries_distinct_count": 1,
   "counts_by_year": [
    {
-    "cited_by_count": 111,
+    "cited_by_count": 112,
     "year": 2026
    },
    {
@@ -2938,7 +2946,7 @@
    {
     "display_name": "Intelligence Advanced Research Projects Activity",
     "id": "https://openalex.org/F4320333051",
-    "ror": "https://ror.org/01v3fsc55"
+    "ror": "https://ror.org/04hm2xn53"
    },
    {
     "display_name": "Multidisciplinary University Research Initiative",
@@ -2966,7 +2974,7 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 21.1709,
+  "fwci": 21.1694,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -3067,6 +3075,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "1745-2473",
       "1745-2481"
@@ -3111,6 +3120,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -3158,6 +3168,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "1745-2473",
      "1745-2481"
@@ -3304,7 +3315,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-03T09:09:56.398399"
+  "updated_date": "2026-12-04T08:57:22.847569"
  },
  {
   "abstract_inverted_index": null,
@@ -3921,6 +3932,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": null,
     "issn_l": null,
     "listed_in": [],
@@ -4203,6 +4215,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "1745-2473",
       "1745-2481"
@@ -4247,6 +4260,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -4278,6 +4292,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -4309,6 +4324,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -4342,6 +4358,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -4373,6 +4390,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -4404,6 +4422,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -4435,6 +4454,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -4466,6 +4486,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -4511,6 +4532,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "1745-2473",
      "1745-2481"
@@ -5322,6 +5344,7 @@
     "is_core": true,
     "is_in_doaj": true,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2643-1564"
     ],
@@ -5720,6 +5743,7 @@
      "is_core": true,
      "is_in_doaj": true,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2643-1564"
      ],
@@ -5763,6 +5787,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -5794,6 +5819,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -5837,6 +5863,7 @@
     "is_core": true,
     "is_in_doaj": true,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2643-1564"
     ],
@@ -7040,6 +7067,7 @@
     "is_core": true,
     "is_in_doaj": true,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2691-3399"
     ],
@@ -7068,7 +7096,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.97552171
+   "value": 0.97592304
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4214816530",
   "cited_by_count": 94,
@@ -7249,7 +7277,7 @@
    {
     "display_name": "Intelligence Advanced Research Projects Activity",
     "id": "https://openalex.org/F4320333051",
-    "ror": "https://ror.org/01v3fsc55"
+    "ror": "https://ror.org/04hm2xn53"
    },
    {
     "display_name": "Multidisciplinary University Research Initiative",
@@ -7277,7 +7305,7 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 5.5245,
+  "fwci": 5.5482,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -7371,6 +7399,7 @@
      "is_core": true,
      "is_in_doaj": true,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2691-3399"
      ],
@@ -7413,6 +7442,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -7444,6 +7474,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -7487,6 +7518,7 @@
     "is_core": true,
     "is_in_doaj": true,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2691-3399"
     ],
@@ -7634,7 +7666,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-11-30T10:53:49.223530"
+  "updated_date": "2026-12-04T08:57:22.847569"
  },
  {
   "abstract_inverted_index": {
@@ -9577,6 +9609,7 @@
     "is_core": true,
     "is_in_doaj": true,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2041-1723"
     ],
@@ -9611,7 +9644,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.96460949
+   "value": 0.96461136
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4308203312",
   "cited_by_count": 83,
@@ -9775,7 +9808,7 @@
    {
     "display_name": "Intelligence Advanced Research Projects Activity",
     "id": "https://openalex.org/F4320333051",
-    "ror": "https://ror.org/01v3fsc55"
+    "ror": "https://ror.org/04hm2xn53"
    },
    {
     "display_name": "Multidisciplinary University Research Initiative",
@@ -9892,6 +9925,7 @@
      "is_core": true,
      "is_in_doaj": true,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2041-1723"
      ],
@@ -9938,6 +9972,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -9969,6 +10004,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -10000,6 +10036,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -10031,6 +10068,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -10064,6 +10102,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -10093,6 +10132,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -10124,6 +10164,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -10169,6 +10210,7 @@
     "is_core": true,
     "is_in_doaj": true,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2041-1723"
     ],
@@ -10314,7 +10356,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-03T09:09:56.398399"
+  "updated_date": "2026-12-04T08:57:22.847569"
  },
  {
   "abstract_inverted_index": {
@@ -11152,6 +11194,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-8422"
     ],
@@ -11412,6 +11455,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "0556-2791",
       "1050-2947",
@@ -11462,6 +11506,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -11507,6 +11552,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0556-2791",
      "1050-2947",
@@ -12774,6 +12820,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-8422"
     ],
@@ -13154,6 +13201,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -13197,6 +13245,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-8422"
     ],
@@ -14875,6 +14924,7 @@
     "is_core": true,
     "is_in_doaj": true,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2375-2548"
     ],
@@ -14907,7 +14957,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.95620327
+   "value": 0.95617469
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3203986501",
   "cited_by_count": 57,
@@ -15081,7 +15131,7 @@
    {
     "display_name": "Intelligence Advanced Research Projects Activity",
     "id": "https://openalex.org/F4320333051",
-    "ror": "https://ror.org/01v3fsc55"
+    "ror": "https://ror.org/04hm2xn53"
    },
    {
     "display_name": "Multidisciplinary University Research Initiative",
@@ -15104,7 +15154,7 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 4.031,
+  "fwci": 4.0253,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -15201,6 +15251,7 @@
      "is_core": true,
      "is_in_doaj": true,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2375-2548"
      ],
@@ -15247,6 +15298,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -15278,6 +15330,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -15309,6 +15362,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -15340,6 +15394,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -15373,6 +15428,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -15402,6 +15458,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -15445,6 +15502,7 @@
     "is_core": true,
     "is_in_doaj": true,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2375-2548"
     ],
@@ -15603,7 +15661,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-03T09:09:56.398399"
+  "updated_date": "2026-12-04T08:57:22.847569"
  },
  {
   "abstract_inverted_index": {
@@ -16394,6 +16452,7 @@
     "is_core": true,
     "is_in_doaj": true,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2643-1564"
     ],
@@ -16423,7 +16482,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.91902851
+   "value": 0.91798601
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4417267605",
   "cited_by_count": 15,
@@ -16656,7 +16715,7 @@
     "ror": "https://ror.org/02caytj08"
    }
   ],
-  "fwci": 2.8983,
+  "fwci": 2.8695,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -16740,6 +16799,7 @@
      "is_core": true,
      "is_in_doaj": true,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2643-1564"
      ],
@@ -16783,6 +16843,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -16814,6 +16875,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -16857,6 +16919,7 @@
     "is_core": true,
     "is_in_doaj": true,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2643-1564"
     ],
@@ -18493,6 +18556,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": null,
     "issn_l": null,
     "listed_in": [],
@@ -18510,7 +18574,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.93493263
+   "value": 0.93490616
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4385556047",
   "cited_by_count": 40,
@@ -18748,7 +18812,7 @@
    {
     "display_name": "Intelligence Advanced Research Projects Activity",
     "id": "https://openalex.org/F4320333051",
-    "ror": "https://ror.org/01v3fsc55"
+    "ror": "https://ror.org/04hm2xn53"
    },
    {
     "display_name": "Multidisciplinary University Research Initiative",
@@ -18781,7 +18845,7 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 3.1457,
+  "fwci": 3.1398,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -18863,6 +18927,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "1745-2473",
       "1745-2481"
@@ -18907,6 +18972,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -18938,6 +19004,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -18983,6 +19050,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "1745-2473",
      "1745-2481"
@@ -19162,7 +19230,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-01T09:48:08.866793"
+  "updated_date": "2026-12-04T08:57:22.847569"
  },
  {
   "abstract_inverted_index": {
@@ -20466,6 +20534,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-8422"
     ],
@@ -20717,6 +20786,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -20760,6 +20830,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-8422"
     ],
@@ -21764,6 +21835,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-8422"
     ],
@@ -22070,6 +22142,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "0031-9007",
       "1079-7114",
@@ -22116,6 +22189,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -22147,6 +22221,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -22180,6 +22255,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -22211,6 +22287,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -22254,6 +22331,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0031-9007",
      "1079-7114",
@@ -23166,6 +23244,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": null,
     "issn_l": null,
     "listed_in": [],
@@ -23341,6 +23420,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -23372,6 +23452,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -23413,6 +23494,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": null,
     "issn_l": null,
     "listed_in": [],
@@ -24965,6 +25047,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "2639-0213"
      ],
@@ -25012,6 +25095,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "2639-0213"
     ],
@@ -25732,6 +25816,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-8422"
     ],
@@ -26027,6 +26112,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -26070,6 +26156,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-8422"
     ],
@@ -26924,6 +27011,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-8422"
     ],
@@ -27273,6 +27361,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "0556-2791",
       "1050-2947",
@@ -27323,6 +27412,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -27356,6 +27446,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -27387,6 +27478,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -27430,6 +27522,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0556-2791",
      "1050-2947",
@@ -28211,8 +28304,8 @@
      }
     ],
     "author": {
-     "display_name": "Jennings, T.",
-     "id": null,
+     "display_name": "T. Jennings",
+     "id": "https://openalex.org/A5138195890",
      "observed_orcids": [],
      "orcid": null,
      "type": null
@@ -28647,6 +28740,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-8422"
     ],
@@ -28921,6 +29015,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -28964,6 +29059,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-8422"
     ],
@@ -29089,7 +29185,7 @@
    }
   ],
   "type": "preprint",
-  "updated_date": "2026-11-30T10:53:49.223530"
+  "updated_date": "2026-12-04T08:57:22.847569"
  },
  {
   "abstract_inverted_index": {
@@ -30651,6 +30747,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-8422"
     ],
@@ -30881,7 +30978,7 @@
    {
     "display_name": "Intelligence Advanced Research Projects Activity",
     "id": "https://openalex.org/F4320333051",
-    "ror": "https://ror.org/01v3fsc55"
+    "ror": "https://ror.org/04hm2xn53"
    },
    {
     "display_name": "Multidisciplinary University Research Initiative",
@@ -30999,6 +31096,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -31030,6 +31128,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -31073,6 +31172,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": null,
     "issn_l": null,
     "listed_in": [],
@@ -31229,7 +31329,7 @@
    }
   ],
   "type": "preprint",
-  "updated_date": "2026-12-03T09:09:56.398399"
+  "updated_date": "2026-12-04T08:57:22.847569"
  },
  {
   "abstract_inverted_index": {
@@ -32322,6 +32422,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-8422"
     ],
@@ -32341,13 +32442,13 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
-   "value": 0.60867315
+   "value": 0.60862702
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3161581056",
   "cited_by_count": 20,
   "cited_by_percentile_year": {
-   "max": 89,
-   "min": 88
+   "max": 88,
+   "min": 87
   },
   "concepts": [
    {
@@ -32535,7 +32636,7 @@
    {
     "display_name": "Intelligence Advanced Research Projects Activity",
     "id": "https://openalex.org/F4320333051",
-    "ror": "https://ror.org/01v3fsc55"
+    "ror": "https://ror.org/04hm2xn53"
    },
    {
     "display_name": "Multidisciplinary University Research Initiative",
@@ -32553,7 +32654,7 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 0.6845,
+  "fwci": 0.6843,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -32654,6 +32755,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "0031-9007",
       "1079-7114",
@@ -32700,6 +32802,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -32731,6 +32834,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -32776,6 +32880,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0031-9007",
      "1079-7114",
@@ -32923,7 +33028,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-02T15:51:56.393564"
+  "updated_date": "2026-12-04T08:57:22.847569"
  },
  {
   "abstract_inverted_index": {
@@ -33401,6 +33506,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0953-4075",
      "1361-6455"
@@ -33765,6 +33871,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "0953-4075",
       "1361-6455"
@@ -33807,6 +33914,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -33840,6 +33948,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -33885,6 +33994,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0953-4075",
      "1361-6455"
@@ -34631,6 +34741,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-7019",
      "2331-7043"
@@ -34860,6 +34971,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-7019",
       "2331-7043"
@@ -34902,6 +35014,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -34947,6 +35060,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-7019",
      "2331-7043"
@@ -36348,6 +36462,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-8422"
     ],
@@ -36367,7 +36482,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
-   "value": 0.5233797
+   "value": 0.52180689
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4390783182",
   "cited_by_count": 6,
@@ -36530,7 +36645,7 @@
    {
     "display_name": "Intelligence Advanced Research Projects Activity",
     "id": "https://openalex.org/F4320333051",
-    "ror": "https://ror.org/01v3fsc55"
+    "ror": "https://ror.org/04hm2xn53"
    },
    {
     "display_name": "Multidisciplinary University Research Initiative",
@@ -36553,7 +36668,7 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 0.5162,
+  "fwci": 0.514,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -36621,6 +36736,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "0556-2791",
       "1050-2947",
@@ -36671,6 +36787,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -36704,6 +36821,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -36735,6 +36853,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -36766,6 +36885,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -36795,6 +36915,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -36838,6 +36959,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0556-2791",
      "1050-2947",
@@ -36987,7 +37109,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-11-25T09:40:18.809321"
+  "updated_date": "2026-12-04T08:57:22.847569"
  },
  {
   "abstract_inverted_index": {
@@ -37981,6 +38103,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-8422"
     ],
@@ -38320,6 +38443,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "2469-9950",
       "2469-9969",
@@ -38363,6 +38487,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -38396,6 +38521,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -38439,6 +38565,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "2469-9950",
      "2469-9969",
@@ -39490,6 +39617,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "0556-2791",
       "1050-2947",
@@ -39552,6 +39680,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0556-2791",
      "1050-2947",
@@ -40624,6 +40753,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -40674,6 +40804,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": null,
     "issn_l": null,
     "listed_in": [],
@@ -41721,6 +41852,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -41777,6 +41909,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": null,
     "issn_l": null,
     "listed_in": [],
@@ -42354,6 +42487,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "0003-0503"
      ],
@@ -42403,6 +42537,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0003-0503"
     ],
@@ -42667,6 +42802,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0556-2791",
      "1050-2947",
@@ -42891,6 +43027,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "0556-2791",
       "1050-2947",
@@ -42953,6 +43090,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0556-2791",
      "1050-2947",
@@ -43423,6 +43561,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "0003-0503"
      ],
@@ -43472,6 +43611,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0003-0503"
     ],
@@ -43883,6 +44023,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "0003-0503"
      ],
@@ -43932,6 +44073,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0003-0503"
     ],
@@ -44297,6 +44439,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "0003-0503"
      ],
@@ -44346,6 +44489,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0003-0503"
     ],
@@ -44773,6 +44917,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "0003-0503"
      ],
@@ -44822,6 +44967,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0003-0503"
     ],
@@ -45275,6 +45421,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "0003-0503"
      ],
@@ -45324,6 +45471,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0003-0503"
     ],
@@ -45719,6 +45867,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -45758,6 +45907,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": null,
     "issn_l": null,
     "listed_in": [],
@@ -46151,6 +46301,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "0003-0503"
      ],
@@ -46200,6 +46351,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0003-0503"
     ],
@@ -46702,6 +46854,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "0003-0503"
      ],
@@ -46751,6 +46904,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0003-0503"
     ],
@@ -47291,6 +47445,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "0003-0503"
      ],
@@ -47340,6 +47495,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0003-0503"
     ],
@@ -48510,6 +48666,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -48556,6 +48713,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": null,
     "issn_l": null,
     "listed_in": [],
@@ -49003,6 +49161,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -49049,6 +49208,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": null,
     "issn_l": null,
     "listed_in": [],
@@ -49204,6 +49364,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": null,
     "issn_l": null,
     "listed_in": [],
@@ -49384,6 +49545,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -49425,6 +49587,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": null,
     "issn_l": null,
     "listed_in": [],
@@ -49947,6 +50110,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-8422"
     ],
@@ -50233,6 +50397,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": true,
+     "is_suspected_hijacked": false,
      "issn": [
       "2331-8422"
      ],
@@ -50276,6 +50441,7 @@
     "is_core": false,
     "is_in_doaj": false,
     "is_oa": true,
+    "is_suspected_hijacked": false,
     "issn": [
      "2331-8422"
     ],
@@ -50677,6 +50843,7 @@
      "is_core": true,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": [
       "0028-0836",
       "1476-4687"
@@ -50725,6 +50892,7 @@
      "is_core": false,
      "is_in_doaj": false,
      "is_oa": false,
+     "is_suspected_hijacked": false,
      "issn": null,
      "issn_l": null,
      "listed_in": [],
@@ -50770,6 +50938,7 @@
     "is_core": true,
     "is_in_doaj": false,
     "is_oa": false,
+    "is_suspected_hijacked": false,
     "issn": [
      "0028-0836",
      "1476-4687"
