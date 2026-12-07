@@ -1198,10 +1198,10 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": true,
-   "value": 0.99899084
+   "value": 0.99898883
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3203972939",
-  "cited_by_count": 581,
+  "cited_by_count": 582,
   "cited_by_percentile_year": {
    "max": 100,
    "min": 99
@@ -1322,7 +1322,7 @@
   "countries_distinct_count": 1,
   "counts_by_year": [
    {
-    "cited_by_count": 102,
+    "cited_by_count": 103,
     "year": 2026
    },
    {
@@ -1385,7 +1385,7 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 30.8776,
+  "fwci": 30.8238,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -1881,7 +1881,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-04T08:57:22.847569"
+  "updated_date": "2026-12-06T13:09:03.798945"
  },
  {
   "abstract_inverted_index": null,
@@ -2754,10 +2754,10 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": true,
-   "value": 0.99853117
+   "value": 0.99853077
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4281651499",
-  "cited_by_count": 398,
+  "cited_by_count": 399,
   "cited_by_percentile_year": {
    "max": 100,
    "min": 99
@@ -2905,7 +2905,7 @@
   "countries_distinct_count": 1,
   "counts_by_year": [
    {
-    "cited_by_count": 112,
+    "cited_by_count": 113,
     "year": 2026
    },
    {
@@ -2974,7 +2974,7 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 21.1694,
+  "fwci": 21.1626,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -3315,7 +3315,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-04T08:57:22.847569"
+  "updated_date": "2026-12-05T11:01:43.913822"
  },
  {
   "abstract_inverted_index": null,
@@ -3950,7 +3950,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": true,
-   "value": 0.99745852
+   "value": 0.99740703
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4402748908",
   "cited_by_count": 160,
@@ -4112,7 +4112,7 @@
     "ror": "https://ror.org/011e9bt93"
    }
   ],
-  "fwci": 16.2107,
+  "fwci": 16.0498,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -5374,7 +5374,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.97280356
+   "value": 0.97241294
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4415994385",
   "cited_by_count": 10,
@@ -5654,7 +5654,7 @@
     "ror": "https://ror.org/021nxhr62"
    }
   ],
-  "fwci": 7.3354,
+  "fwci": 7.23,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -11214,7 +11214,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
-   "value": 0.85853317
+   "value": 0.85706944
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4417178381",
   "cited_by_count": 5,
@@ -11357,7 +11357,7 @@
     "ror": "https://ror.org/011e9bt93"
    }
   ],
-  "fwci": 2.2006,
+  "fwci": 2.169,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -12155,9 +12155,11 @@
     ],
     "author": {
      "display_name": "Gong Cheng",
-     "id": "https://openalex.org/A5140846134",
-     "observed_orcids": [],
-     "orcid": null,
+     "id": "https://openalex.org/A5101714388",
+     "observed_orcids": [
+      "https://orcid.org/0009-0008-9158-7404"
+     ],
+     "orcid": "https://orcid.org/0009-0008-9158-7404",
      "type": null
     },
     "author_position": "middle",
@@ -13416,7 +13418,7 @@
    }
   ],
   "type": "preprint",
-  "updated_date": "2026-12-01T09:48:08.866793"
+  "updated_date": "2026-12-06T13:09:03.798945"
  },
  {
   "abstract_inverted_index": {
@@ -16482,10 +16484,10 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.91798601
+   "value": 0.92459072
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4417267605",
-  "cited_by_count": 15,
+  "cited_by_count": 16,
   "cited_by_percentile_year": {
    "max": 98,
    "min": 97
@@ -16687,7 +16689,7 @@
   "countries_distinct_count": 1,
   "counts_by_year": [
    {
-    "cited_by_count": 11,
+    "cited_by_count": 12,
     "year": 2026
    },
    {
@@ -16715,7 +16717,7 @@
     "ror": "https://ror.org/02caytj08"
    }
   ],
-  "fwci": 2.8695,
+  "fwci": 3.0293,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -17069,7 +17071,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-01T09:48:08.866793"
+  "updated_date": "2026-12-07T08:38:52.554165"
  },
  {
   "abstract_inverted_index": null,
@@ -18541,7 +18543,7 @@
    "landing_page_url": "https://escholarship.org/uc/item/0wc2q2z1",
    "license": "cc-by",
    "license_id": "https://openalex.org/licenses/cc-by",
-   "pdf_url": "https://escholarship.org/content/qt0wc2q2z1/qt0wc2q2z1.pdf",
+   "pdf_url": "https://escholarship.org/content/qt0wc2q2z1/qt0wc2q2z1.pdf?t=s7go4i",
    "raw_source_name": "Nature Physics, vol 19, iss 11",
    "raw_type": "article",
    "source": {
@@ -18574,7 +18576,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.93490616
+   "value": 0.93453165
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4385556047",
   "cited_by_count": 40,
@@ -18845,7 +18847,7 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 3.1398,
+  "fwci": 3.1282,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -18957,7 +18959,7 @@
     "landing_page_url": "https://escholarship.org/uc/item/0wc2q2z1",
     "license": "cc-by",
     "license_id": "https://openalex.org/licenses/cc-by",
-    "pdf_url": "https://escholarship.org/content/qt0wc2q2z1/qt0wc2q2z1.pdf",
+    "pdf_url": "https://escholarship.org/content/qt0wc2q2z1/qt0wc2q2z1.pdf?t=s7go4i",
     "raw_source_name": "Nature Physics, vol 19, iss 11",
     "raw_type": "article",
     "source": {
@@ -19019,7 +19021,7 @@
    "any_repository_has_fulltext": true,
    "is_oa": true,
    "oa_status": "green",
-   "oa_url": "https://escholarship.org/content/qt0wc2q2z1/qt0wc2q2z1.pdf"
+   "oa_url": "https://escholarship.org/content/qt0wc2q2z1/qt0wc2q2z1.pdf?t=s7go4i"
   },
   "parent_works": [],
   "primary_location": {
@@ -19230,7 +19232,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-04T08:57:22.847569"
+  "updated_date": "2026-12-05T11:01:43.913822"
  },
  {
   "abstract_inverted_index": {
@@ -24769,7 +24771,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
-   "value": 0.64714736
+   "value": 0.64412285
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7163904799",
   "cited_by_count": 1,
@@ -24946,7 +24948,7 @@
     "ror": "https://ror.org/01bj3aw27"
    }
   ],
-  "fwci": 0.7335,
+  "fwci": 0.723,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -31329,7 +31331,7 @@
    }
   ],
   "type": "preprint",
-  "updated_date": "2026-12-04T08:57:22.847569"
+  "updated_date": "2026-12-05T11:01:43.913822"
  },
  {
   "abstract_inverted_index": {
@@ -36482,7 +36484,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
-   "value": 0.52180689
+   "value": 0.5201364
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4390783182",
   "cited_by_count": 6,
@@ -36668,7 +36670,7 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 0.514,
+  "fwci": 0.5116,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -37109,7 +37111,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-04T08:57:22.847569"
+  "updated_date": "2026-12-06T13:09:03.798945"
  },
  {
   "abstract_inverted_index": {
@@ -38123,7 +38125,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
-   "value": 0.46669562
+   "value": 0.46583479
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3135059343",
   "cited_by_count": 7,
@@ -38344,7 +38346,7 @@
     "ror": "https://ror.org/02jbv0t02"
    }
   ],
-  "fwci": 0.458,
+  "fwci": 0.4578,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -38731,7 +38733,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-11-25T09:40:18.809321"
+  "updated_date": "2026-12-06T13:09:03.798945"
  },
  {
   "abstract_inverted_index": {
@@ -40527,7 +40529,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
-   "value": 0.86430928
+   "value": 0.86445808
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3168195048",
   "cited_by_count": 4,
@@ -40671,7 +40673,7 @@
   "display_name": "Next-generation trapped-ion quantum computing system",
   "doi": "https://doi.org/10.1364/quantum.2023.qm3a.2",
   "funders": [],
-  "fwci": 1.7536,
+  "fwci": 1.7466,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -40774,8 +40776,7 @@
    {
     "display_name": "Optica Quantum 2.0 Conference and Exhibition 2023",
     "id": "https://openalex.org/W7240017576",
-    "link_type": "volume",
-    "relationship": "volume"
+    "link_type": "subwork"
    }
   ],
   "primary_location": {
@@ -40909,7 +40910,7 @@
    }
   ],
   "type": "conference-paper",
-  "updated_date": "2026-12-01T09:48:08.866793"
+  "updated_date": "2026-12-07T08:38:52.554165"
  },
  {
   "abstract_inverted_index": {
@@ -43539,7 +43540,7 @@
     "is_accepted": false,
     "is_oa": false,
     "is_published": false,
-    "landing_page_url": "http://absimage.aps.org/image/MAR16/MWS_MAR16-2015-002365.pdf",
+    "landing_page_url": "https://meetings-archive.aps.org/mar/2016/x50/15/",
     "license": null,
     "license_id": null,
     "pdf_url": null,
@@ -43589,7 +43590,7 @@
    "is_accepted": false,
    "is_oa": false,
    "is_published": false,
-   "landing_page_url": "http://absimage.aps.org/image/MAR16/MWS_MAR16-2015-002365.pdf",
+   "landing_page_url": "https://meetings-archive.aps.org/mar/2016/x50/15/",
    "license": null,
    "license_id": null,
    "pdf_url": null,
@@ -43716,7 +43717,7 @@
    }
   ],
   "type": "conference-abstract",
-  "updated_date": "2026-11-21T10:27:49.728292"
+  "updated_date": "2026-12-07T08:38:52.554165"
  },
  {
   "abstract_inverted_index": null,
@@ -44001,7 +44002,7 @@
     "is_accepted": false,
     "is_oa": false,
     "is_published": false,
-    "landing_page_url": "http://absimage.aps.org/image/MAR17/MWS_MAR17-2016-006430.pdf",
+    "landing_page_url": "https://meetings-archive.aps.org/mar/2017/t1/25/",
     "license": null,
     "license_id": null,
     "pdf_url": null,
@@ -44051,7 +44052,7 @@
    "is_accepted": false,
    "is_oa": false,
    "is_published": false,
-   "landing_page_url": "http://absimage.aps.org/image/MAR17/MWS_MAR17-2016-006430.pdf",
+   "landing_page_url": "https://meetings-archive.aps.org/mar/2017/t1/25/",
    "license": null,
    "license_id": null,
    "pdf_url": null,
@@ -44177,7 +44178,7 @@
    }
   ],
   "type": "conference-abstract",
-  "updated_date": "2026-11-21T10:27:49.728292"
+  "updated_date": "2026-12-07T08:38:52.554165"
  },
  {
   "abstract_inverted_index": null,
@@ -44417,7 +44418,7 @@
     "is_accepted": false,
     "is_oa": false,
     "is_published": false,
-    "landing_page_url": "http://absimage.aps.org/image/DAMOP17/MWS_DAMOP17-2017-000539.pdf",
+    "landing_page_url": "https://meetings-archive.aps.org/damop/2017/q1/63/",
     "license": null,
     "license_id": null,
     "pdf_url": null,
@@ -44467,7 +44468,7 @@
    "is_accepted": false,
    "is_oa": false,
    "is_published": false,
-   "landing_page_url": "http://absimage.aps.org/image/DAMOP17/MWS_DAMOP17-2017-000539.pdf",
+   "landing_page_url": "https://meetings-archive.aps.org/damop/2017/q1/63/",
    "license": null,
    "license_id": null,
    "pdf_url": null,
@@ -44594,7 +44595,7 @@
    }
   ],
   "type": "conference-abstract",
-  "updated_date": "2026-11-21T10:27:49.728292"
+  "updated_date": "2026-12-07T08:38:52.554165"
  },
  {
   "abstract_inverted_index": null,
@@ -48687,8 +48688,7 @@
    {
     "display_name": "CLEO 2024",
     "id": "https://openalex.org/W7240021140",
-    "link_type": "volume",
-    "relationship": "volume"
+    "link_type": "subwork"
    }
   ],
   "primary_location": {
@@ -48820,7 +48820,7 @@
    }
   ],
   "type": "conference-paper",
-  "updated_date": "2026-11-26T09:34:50.682384"
+  "updated_date": "2026-12-07T08:38:52.554165"
  },
  {
   "abstract_inverted_index": {
@@ -49182,8 +49182,7 @@
    {
     "display_name": "Optical Fiber Communication Conference (OFC) 2025",
     "id": "https://openalex.org/W7239185248",
-    "link_type": "volume",
-    "relationship": "volume"
+    "link_type": "subwork"
    }
   ],
   "primary_location": {
@@ -49309,7 +49308,7 @@
    }
   ],
   "type": "conference-paper",
-  "updated_date": "2026-11-24T14:10:38.155754"
+  "updated_date": "2026-12-07T08:38:52.554165"
  },
  {
   "abstract_inverted_index": null,
