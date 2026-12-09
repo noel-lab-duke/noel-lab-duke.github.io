@@ -1,11 +1,88 @@
 {
- "updated": "2026-12-03T17:30Z",
- "count": 28,
+ "updated": "2026-12-09T16:26Z",
+ "count": 29,
  "sources": [
   "ORCID",
   "Scholars@Duke"
  ],
  "items": [
+  {
+   "title": "Robust single-shot parity measurement of a bosonic mode",
+   "authors": [
+    "J. M. Ryan",
+    "B. Harraz",
+    "K. Yan",
+    "V. N. Zhang",
+    "Y. Yu",
+    "C. Monroe",
+    "A. Kozhanov",
+    "C. Noel"
+   ],
+   "date": "2026-12-04",
+   "year": 2026,
+   "venue": "arXiv:2612.08274",
+   "venue_short": "",
+   "type": "preprint",
+   "doi": "",
+   "arxiv": "2612.08274",
+   "url": "https://arxiv.org/abs/2612.08274",
+   "pdf": "https://arxiv.org/pdf/2612.08274",
+   "abstract": "Parity measurements of bosonic modes enable direct sampling of Wigner functions, quantum-enhanced displacement sensing, and measurement-based preparation of nonclassical states. We design a robust single-shot method that maps the parity of an oscillator onto a qubit using phase-modulated resonant sideband pulses, and find its quantum speed limit. Unlike existing trapped-ion parity-readout schemes, which rely on dispersive shifts or an auxiliary motional mode, our protocol drives the resonant first sideband and uses its exact matrix elements, making it possible to create faster, less complex mappings that do not rely on the Lamb-Dicke approximation. We experimentally demonstrate the method on one motional mode of a single trapped ion, where motional heating at the independently measured rate reproduces the measured parity contrast without fitted parameters. These mappings can be used as the basis for an iSWAP^\\dagger between spins and the parity bit of an oscillator, as well as enabling SNAP gates and multimode joint-parity measurements",
+   "sources": [
+    "arxiv",
+    "manual",
+    "openalex"
+   ],
+   "topics": [
+    "quantum-computation",
+    "surface-sensing"
+   ],
+   "authors_shown": [
+    {
+     "name": "J. M. Ryan",
+     "lab": true
+    },
+    {
+     "name": "B. Harraz",
+     "lab": false
+    },
+    {
+     "name": "K. Yan",
+     "lab": false
+    },
+    {
+     "name": "V. N. Zhang",
+     "lab": false
+    },
+    {
+     "name": "Y. Yu",
+     "lab": false
+    },
+    {
+     "name": "C. Monroe",
+     "lab": false
+    },
+    {
+     "name": "A. Kozhanov",
+     "lab": false
+    },
+    {
+     "name": "C. Noel",
+     "lab": true
+    }
+   ],
+   "authors_truncated": false,
+   "n_authors": 8,
+   "people": [
+    "crystal-noel",
+    "joseph-ryan"
+   ],
+   "id": "arxiv-2612-08274",
+   "merged_from": 3,
+   "source_labels": [
+    "overrides.yml"
+   ]
+  },
   {
    "title": "Quantum-classical crossover in noisy monitored oscillators",
    "authors": [

@@ -1,6 +1,6 @@
 # Publication update report
 
-List last changed: 2026-12-03T17:30Z. This file is rewritten by `scripts/update_publications.py`; fix problems in `publications/overrides.yml`, not here.
+List last changed: 2026-12-09T16:26Z. This file is rewritten by `scripts/update_publications.py`; fix problems in `publications/overrides.yml`, not here.
 
 ## Sources
 
@@ -9,16 +9,20 @@ List last changed: 2026-12-03T17:30Z. This file is rewritten by `scripts/update_
 | ORCID | ok | 21 |
 | Scholars@Duke | ok | 35 |
 | Google Scholar | skipped (set user_id in sources.yml and a SERPAPI_KEY secret) | 0 |
-| OpenAlex | ok | 44 |
-| arXiv | ok | 22 |
+| OpenAlex | ok | 45 |
+| arXiv | ok | 23 |
 | Crossref | ok | 25 |
 
-**28 papers listed** from 56 records in the listed sources (plus helper records).
+**29 papers listed** from 57 records in the listed sources (plus helper records).
 
 ## Listed papers and what was merged into each
 
 Each line is one entry on the site; the indented lines are the records merged into it.
 
+- **Robust single-shot parity measurement of a bosonic mode** — arXiv:2612.08274 (2026)
+  - overrides.yml: “Robust single-shot parity measurement of a bosonic mode” arXiv:2612.08274 [preprint]
+  - OpenAlex: “Robust single-shot parity measurement of a bosonic mode” arXiv:2612.08274 [preprint]
+  - arXiv: “Robust single-shot parity measurement of a bosonic mode” arXiv:2612.08274 [preprint]
 - **Quantum-classical crossover in noisy monitored oscillators** — arXiv:2608.08267 (2026)
   - Scholars@Duke: “Quantum-classical crossover in noisy monitored oscillators” arXiv:2608.08267 [preprint]
   - Scholars@Duke: “Quantum-classical crossover in noisy monitored oscillators” arXiv:2608.08267 [other]

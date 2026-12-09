@@ -1198,7 +1198,11 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": true,
+<<<<<<< Updated upstream
    "value": 0.99898883
+=======
+   "value": 0.99898778
+>>>>>>> Stashed changes
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3203972939",
   "cited_by_count": 582,
@@ -1330,7 +1334,7 @@
     "year": 2025
    },
    {
-    "cited_by_count": 109,
+    "cited_by_count": 108,
     "year": 2024
    },
    {
@@ -1385,7 +1389,11 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
+<<<<<<< Updated upstream
   "fwci": 30.8238,
+=======
+  "fwci": 30.7375,
+>>>>>>> Stashed changes
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -1881,7 +1889,11 @@
    }
   ],
   "type": "article",
+<<<<<<< Updated upstream
   "updated_date": "2026-12-06T13:09:03.798945"
+=======
+  "updated_date": "2026-12-08T11:01:30.141942"
+>>>>>>> Stashed changes
  },
  {
   "abstract_inverted_index": null,
@@ -2754,10 +2766,17 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": true,
+<<<<<<< Updated upstream
    "value": 0.99853077
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4281651499",
   "cited_by_count": 399,
+=======
+   "value": 0.9985266
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4281651499",
+  "cited_by_count": 400,
+>>>>>>> Stashed changes
   "cited_by_percentile_year": {
    "max": 100,
    "min": 99
@@ -2905,7 +2924,11 @@
   "countries_distinct_count": 1,
   "counts_by_year": [
    {
+<<<<<<< Updated upstream
     "cited_by_count": 113,
+=======
+    "cited_by_count": 114,
+>>>>>>> Stashed changes
     "year": 2026
    },
    {
@@ -2974,7 +2997,11 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
+<<<<<<< Updated upstream
   "fwci": 21.1626,
+=======
+  "fwci": 21.102,
+>>>>>>> Stashed changes
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -3315,7 +3342,11 @@
    }
   ],
   "type": "article",
+<<<<<<< Updated upstream
   "updated_date": "2026-12-05T11:01:43.913822"
+=======
+  "updated_date": "2026-12-09T08:50:49.936800"
+>>>>>>> Stashed changes
  },
  {
   "abstract_inverted_index": null,
@@ -3950,10 +3981,14 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": true,
+<<<<<<< Updated upstream
    "value": 0.99740703
+=======
+   "value": 0.99740353
+>>>>>>> Stashed changes
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4402748908",
-  "cited_by_count": 160,
+  "cited_by_count": 161,
   "cited_by_percentile_year": {
    "max": 100,
    "min": 99
@@ -4061,7 +4096,7 @@
   "countries_distinct_count": 1,
   "counts_by_year": [
    {
-    "cited_by_count": 76,
+    "cited_by_count": 77,
     "year": 2026
    },
    {
@@ -4112,7 +4147,11 @@
     "ror": "https://ror.org/011e9bt93"
    }
   ],
+<<<<<<< Updated upstream
   "fwci": 16.0498,
+=======
+  "fwci": 16.0938,
+>>>>>>> Stashed changes
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -4684,7 +4723,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-02T15:51:56.393564"
+  "updated_date": "2026-12-08T11:01:30.141942"
  },
  {
   "abstract_inverted_index": {
@@ -5374,10 +5413,14 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
+<<<<<<< Updated upstream
    "value": 0.97241294
+=======
+   "value": 0.9759731
+>>>>>>> Stashed changes
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4415994385",
-  "cited_by_count": 10,
+  "cited_by_count": 11,
   "cited_by_percentile_year": {
    "max": 100,
    "min": 99
@@ -5640,7 +5683,7 @@
   "countries_distinct_count": 1,
   "counts_by_year": [
    {
-    "cited_by_count": 10,
+    "cited_by_count": 11,
     "year": 2026
    }
   ],
@@ -5654,7 +5697,11 @@
     "ror": "https://ror.org/021nxhr62"
    }
   ],
+<<<<<<< Updated upstream
   "fwci": 7.23,
+=======
+  "fwci": 7.8814,
+>>>>>>> Stashed changes
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -6056,7 +6103,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-11-25T09:40:18.809321"
+  "updated_date": "2026-12-08T11:01:30.141942"
  },
  {
   "abstract_inverted_index": {
@@ -11214,7 +11261,11 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
+<<<<<<< Updated upstream
    "value": 0.85706944
+=======
+   "value": 0.85494278
+>>>>>>> Stashed changes
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4417178381",
   "cited_by_count": 5,
@@ -11357,7 +11408,11 @@
     "ror": "https://ror.org/011e9bt93"
    }
   ],
+<<<<<<< Updated upstream
   "fwci": 2.169,
+=======
+  "fwci": 2.138,
+>>>>>>> Stashed changes
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -14959,7 +15014,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.95617469
+   "value": 0.95481407
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3203986501",
   "cited_by_count": 57,
@@ -15156,7 +15211,7 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 4.0253,
+  "fwci": 3.9235,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -16484,10 +16539,17 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
+<<<<<<< Updated upstream
    "value": 0.92459072
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4417267605",
   "cited_by_count": 16,
+=======
+   "value": 0.93061
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4417267605",
+  "cited_by_count": 17,
+>>>>>>> Stashed changes
   "cited_by_percentile_year": {
    "max": 98,
    "min": 97
@@ -16689,7 +16751,11 @@
   "countries_distinct_count": 1,
   "counts_by_year": [
    {
+<<<<<<< Updated upstream
     "cited_by_count": 12,
+=======
+    "cited_by_count": 13,
+>>>>>>> Stashed changes
     "year": 2026
    },
    {
@@ -16717,7 +16783,11 @@
     "ror": "https://ror.org/02caytj08"
    }
   ],
+<<<<<<< Updated upstream
   "fwci": 3.0293,
+=======
+  "fwci": 3.2093,
+>>>>>>> Stashed changes
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -17071,7 +17141,11 @@
    }
   ],
   "type": "article",
+<<<<<<< Updated upstream
   "updated_date": "2026-12-07T08:38:52.554165"
+=======
+  "updated_date": "2026-12-08T11:01:30.141942"
+>>>>>>> Stashed changes
  },
  {
   "abstract_inverted_index": null,
@@ -18576,7 +18650,11 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
+<<<<<<< Updated upstream
    "value": 0.93453165
+=======
+   "value": 0.93267271
+>>>>>>> Stashed changes
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4385556047",
   "cited_by_count": 40,
@@ -18847,7 +18925,11 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
+<<<<<<< Updated upstream
   "fwci": 3.1282,
+=======
+  "fwci": 3.0603,
+>>>>>>> Stashed changes
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -21857,10 +21939,10 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.92679947
+   "value": 0.92137876
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2369715877",
-  "cited_by_count": 55,
+  "cited_by_count": 54,
   "cited_by_percentile_year": {
    "max": 95,
    "min": 94
@@ -22018,7 +22100,7 @@
     "year": 2021
    },
    {
-    "cited_by_count": 7,
+    "cited_by_count": 6,
     "year": 2020
    },
    {
@@ -22054,7 +22136,7 @@
     "ror": "https://ror.org/000dswa46"
    }
   ],
-  "fwci": 2.9832,
+  "fwci": 2.8628,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -22481,7 +22563,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-11-25T09:40:18.809321"
+  "updated_date": "2026-12-09T08:50:49.936800"
  },
  {
   "abstract_inverted_index": {
@@ -24771,7 +24853,11 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
+<<<<<<< Updated upstream
    "value": 0.64412285
+=======
+   "value": 0.64256148
+>>>>>>> Stashed changes
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7163904799",
   "cited_by_count": 1,
@@ -24948,7 +25034,11 @@
     "ror": "https://ror.org/01bj3aw27"
    }
   ],
+<<<<<<< Updated upstream
   "fwci": 0.723,
+=======
+  "fwci": 0.7127,
+>>>>>>> Stashed changes
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -28390,13 +28480,7 @@
       "institution_ids": [
        "https://openalex.org/I170897317"
       ],
-      "raw_affiliation_string": "Department of Electrical and Computer Engineering , Department of Physics , Duke Quantum Center , Duke University , Durham , NC 27708 , USA"
-     },
-     {
-      "institution_ids": [
-       "https://openalex.org/I4396570658"
-      ],
-      "raw_affiliation_string": "Quantinuum , 303 South Technology Court , Broomfield , Colorado 80021 , USA"
+      "raw_affiliation_string": "Department of Electrical and Computer Engineering, Department of Physics, Duke Quantum Center, Duke University, Durham, NC 27708, USA"
      }
     ],
     "author": {
@@ -28423,22 +28507,11 @@
       ],
       "ror": "https://ror.org/00py81415",
       "type": "education"
-     },
-     {
-      "country_code": "US",
-      "display_name": "Quantinuum (United States)",
-      "id": "https://openalex.org/I4396570658",
-      "lineage": [
-       "https://openalex.org/I4396570658"
-      ],
-      "ror": "https://ror.org/03ssvsv78",
-      "type": "company"
      }
     ],
     "is_corresponding": false,
     "raw_affiliation_strings": [
-     "Department of Electrical and Computer Engineering , Department of Physics , Duke Quantum Center , Duke University , Durham , NC 27708 , USA",
-     "Quantinuum , 303 South Technology Court , Broomfield , Colorado 80021 , USA"
+     "Department of Electrical and Computer Engineering, Department of Physics, Duke Quantum Center, Duke University, Durham, NC 27708, USA"
     ],
     "raw_author_name": "Kozhanov, A.",
     "raw_orcid": null
@@ -28929,7 +29002,7 @@
    "datacite"
   ],
   "institutions": [],
-  "institutions_distinct_count": 3,
+  "institutions_distinct_count": 2,
   "is_authors_truncated": false,
   "is_paratext": false,
   "is_pulled": false,
@@ -29187,7 +29260,7 @@
    }
   ],
   "type": "preprint",
-  "updated_date": "2026-12-04T08:57:22.847569"
+  "updated_date": "2026-12-09T08:50:49.936800"
  },
  {
   "abstract_inverted_index": {
@@ -29671,7 +29744,34 @@
   "authorships": [
    {
     "acted_on_behalf_of": [],
-    "affiliations": [],
+    "affiliations": [
+     {
+      "institution_ids": [
+       "https://openalex.org/I4210151733",
+       "https://openalex.org/I66946132"
+      ],
+      "raw_affiliation_string": "Joint Quantum Institute, Departments of Physics and Electrical and Computer Engineering, University of Maryland, College Park, MD 20742, USA"
+     },
+     {
+      "institution_ids": [
+       "https://openalex.org/I4210108409",
+       "https://openalex.org/I66946132"
+      ],
+      "raw_affiliation_string": "Joint Center for Quantum Information and Computer Science, NIST/University of Maryland, College Park, MD 20742, USA"
+     },
+     {
+      "institution_ids": [
+       "https://openalex.org/I4210119158"
+      ],
+      "raw_affiliation_string": "IonQ, Inc., College Park, MD 20740, USA"
+     },
+     {
+      "institution_ids": [
+       "https://openalex.org/I66946132"
+      ],
+      "raw_affiliation_string": "Departments of Electrical and Computer Engineering, University of Maryland, College Park, MD 20742, USA"
+     }
+    ],
     "author": {
      "display_name": "Daiwei Zhu",
      "id": "https://openalex.org/A5087226580",
@@ -29683,10 +29783,64 @@
     },
     "author_position": "first",
     "contributor_roles": [],
-    "countries": [],
-    "institutions": [],
+    "countries": [
+     "US"
+    ],
+    "institutions": [
+     {
+      "country_code": "US",
+      "display_name": "Joint Center for Quantum Information and Computer Science",
+      "id": "https://openalex.org/I4210108409",
+      "lineage": [
+       "https://openalex.org/I1321296531",
+       "https://openalex.org/I1343035065",
+       "https://openalex.org/I4210108409",
+       "https://openalex.org/I66946132"
+      ],
+      "ror": "https://ror.org/02048n894",
+      "type": "facility"
+     },
+     {
+      "country_code": "US",
+      "display_name": "IonQ (United States)",
+      "id": "https://openalex.org/I4210119158",
+      "lineage": [
+       "https://openalex.org/I4210119158"
+      ],
+      "ror": "https://ror.org/02ft1jb97",
+      "type": "company"
+     },
+     {
+      "country_code": "US",
+      "display_name": "Joint Quantum Institute",
+      "id": "https://openalex.org/I4210151733",
+      "lineage": [
+       "https://openalex.org/I1321296531",
+       "https://openalex.org/I1343035065",
+       "https://openalex.org/I4210151733",
+       "https://openalex.org/I66946132"
+      ],
+      "ror": "https://ror.org/04xz38214",
+      "type": "facility"
+     },
+     {
+      "country_code": "US",
+      "display_name": "University of Maryland, College Park",
+      "id": "https://openalex.org/I66946132",
+      "lineage": [
+       "https://openalex.org/I66946132"
+      ],
+      "ror": "https://ror.org/047s2c258",
+      "type": "education"
+     }
+    ],
     "is_corresponding": false,
-    "raw_affiliation_strings": [],
+    "raw_affiliation_strings": [
+     "Joint Quantum Institute, Departments of Physics and Electrical and Computer Engineering, University of Maryland, College Park, MD 20742, USA",
+     "Joint Center for Quantum Information and Computer Science, NIST/University of Maryland, College Park, MD 20742, USA",
+     "IonQ, Inc., College Park, MD 20740, USA",
+     "Departments of Electrical and Computer Engineering, University of Maryland, College Park, MD 20742, USA"
+    ],
     "raw_author_name": "Zhu, Daiwei",
     "raw_orcid": null
    },
@@ -29804,7 +29958,27 @@
    },
    {
     "acted_on_behalf_of": [],
-    "affiliations": [],
+    "affiliations": [
+     {
+      "institution_ids": [
+       "https://openalex.org/I4210151733",
+       "https://openalex.org/I66946132"
+      ],
+      "raw_affiliation_string": "Joint Quantum Institute, Departments of Physics and Electrical and Computer Engineering, University of Maryland, College Park, MD 20742, USA"
+     },
+     {
+      "institution_ids": [
+       "https://openalex.org/I170897317"
+      ],
+      "raw_affiliation_string": "Duke Quantum Center and Department of Physics, Duke University, Durham, NC 27708, USA"
+     },
+     {
+      "institution_ids": [
+       "https://openalex.org/I170897317"
+      ],
+      "raw_affiliation_string": "Department of Electrical and Computer Engineering, Duke University, Durham, NC 27708, USA"
+     }
+    ],
     "author": {
      "display_name": "Crystal Noel",
      "id": "https://openalex.org/A5063874922",
@@ -29816,10 +29990,50 @@
     },
     "author_position": "middle",
     "contributor_roles": [],
-    "countries": [],
-    "institutions": [],
+    "countries": [
+     "US"
+    ],
+    "institutions": [
+     {
+      "country_code": "US",
+      "display_name": "Duke University",
+      "id": "https://openalex.org/I170897317",
+      "lineage": [
+       "https://openalex.org/I170897317"
+      ],
+      "ror": "https://ror.org/00py81415",
+      "type": "education"
+     },
+     {
+      "country_code": "US",
+      "display_name": "Joint Quantum Institute",
+      "id": "https://openalex.org/I4210151733",
+      "lineage": [
+       "https://openalex.org/I1321296531",
+       "https://openalex.org/I1343035065",
+       "https://openalex.org/I4210151733",
+       "https://openalex.org/I66946132"
+      ],
+      "ror": "https://ror.org/04xz38214",
+      "type": "facility"
+     },
+     {
+      "country_code": "US",
+      "display_name": "University of Maryland, College Park",
+      "id": "https://openalex.org/I66946132",
+      "lineage": [
+       "https://openalex.org/I66946132"
+      ],
+      "ror": "https://ror.org/047s2c258",
+      "type": "education"
+     }
+    ],
     "is_corresponding": false,
-    "raw_affiliation_strings": [],
+    "raw_affiliation_strings": [
+     "Joint Quantum Institute, Departments of Physics and Electrical and Computer Engineering, University of Maryland, College Park, MD 20742, USA",
+     "Duke Quantum Center and Department of Physics, Duke University, Durham, NC 27708, USA",
+     "Department of Electrical and Computer Engineering, Duke University, Durham, NC 27708, USA"
+    ],
     "raw_author_name": "Noel, Crystal",
     "raw_orcid": null
    },
@@ -29930,7 +30144,28 @@
    },
    {
     "acted_on_behalf_of": [],
-    "affiliations": [],
+    "affiliations": [
+     {
+      "institution_ids": [
+       "https://openalex.org/I4210151733",
+       "https://openalex.org/I66946132"
+      ],
+      "raw_affiliation_string": "Joint Quantum Institute, Departments of Physics and Electrical and Computer Engineering, University of Maryland, College Park, MD 20742, USA"
+     },
+     {
+      "institution_ids": [
+       "https://openalex.org/I4210108409",
+       "https://openalex.org/I66946132"
+      ],
+      "raw_affiliation_string": "Joint Center for Quantum Information and Computer Science, NIST/University of Maryland, College Park, MD 20742, USA"
+     },
+     {
+      "institution_ids": [
+       "https://openalex.org/I66946132"
+      ],
+      "raw_affiliation_string": "Chemical Physics Program and Institute for Physical Science and Technology, University of Maryland, College Park, MD 20742, USA"
+     }
+    ],
     "author": {
      "display_name": "Qingfeng Wang",
      "id": "https://openalex.org/A5104022010",
@@ -29942,10 +30177,53 @@
     },
     "author_position": "middle",
     "contributor_roles": [],
-    "countries": [],
-    "institutions": [],
+    "countries": [
+     "US"
+    ],
+    "institutions": [
+     {
+      "country_code": "US",
+      "display_name": "Joint Center for Quantum Information and Computer Science",
+      "id": "https://openalex.org/I4210108409",
+      "lineage": [
+       "https://openalex.org/I1321296531",
+       "https://openalex.org/I1343035065",
+       "https://openalex.org/I4210108409",
+       "https://openalex.org/I66946132"
+      ],
+      "ror": "https://ror.org/02048n894",
+      "type": "facility"
+     },
+     {
+      "country_code": "US",
+      "display_name": "Joint Quantum Institute",
+      "id": "https://openalex.org/I4210151733",
+      "lineage": [
+       "https://openalex.org/I1321296531",
+       "https://openalex.org/I1343035065",
+       "https://openalex.org/I4210151733",
+       "https://openalex.org/I66946132"
+      ],
+      "ror": "https://ror.org/04xz38214",
+      "type": "facility"
+     },
+     {
+      "country_code": "US",
+      "display_name": "University of Maryland, College Park",
+      "id": "https://openalex.org/I66946132",
+      "lineage": [
+       "https://openalex.org/I66946132"
+      ],
+      "ror": "https://ror.org/047s2c258",
+      "type": "education"
+     }
+    ],
     "is_corresponding": false,
-    "raw_affiliation_strings": [],
+    "raw_affiliation_strings": [
+     "Joint Quantum Institute, Departments of Physics and Electrical and Computer Engineering, University of Maryland, College Park, MD 20742, USA",
+     "Joint Center for Quantum Information and Computer Science, NIST/University of Maryland, College Park, MD 20742, USA",
+     "Chemical Physics Program and Institute for Physical Science and Technology, University of Maryland, College Park, MD 20742, USA"
+    ],
     "raw_author_name": "Wang, Qingfeng",
     "raw_orcid": null
    },
@@ -30668,7 +30946,40 @@
    },
    {
     "acted_on_behalf_of": [],
-    "affiliations": [],
+    "affiliations": [
+     {
+      "institution_ids": [
+       "https://openalex.org/I4210151733",
+       "https://openalex.org/I66946132"
+      ],
+      "raw_affiliation_string": "Joint Quantum Institute, Departments of Physics and Electrical and Computer Engineering, University of Maryland, College Park, MD 20742, USA"
+     },
+     {
+      "institution_ids": [
+       "https://openalex.org/I4210108409",
+       "https://openalex.org/I66946132"
+      ],
+      "raw_affiliation_string": "Joint Center for Quantum Information and Computer Science, NIST/University of Maryland, College Park, MD 20742, USA"
+     },
+     {
+      "institution_ids": [
+       "https://openalex.org/I170897317"
+      ],
+      "raw_affiliation_string": "Duke Quantum Center and Department of Physics, Duke University, Durham, NC 27708, USA"
+     },
+     {
+      "institution_ids": [
+       "https://openalex.org/I170897317"
+      ],
+      "raw_affiliation_string": "Department of Electrical and Computer Engineering, Duke University, Durham, NC 27708, USA"
+     },
+     {
+      "institution_ids": [
+       "https://openalex.org/I4210119158"
+      ],
+      "raw_affiliation_string": "IonQ, Inc., College Park, MD 20740, USA"
+     }
+    ],
     "author": {
      "display_name": "Christopher R. Monroe",
      "id": "https://openalex.org/A5005759724",
@@ -30680,10 +30991,75 @@
     },
     "author_position": "last",
     "contributor_roles": [],
-    "countries": [],
-    "institutions": [],
+    "countries": [
+     "US"
+    ],
+    "institutions": [
+     {
+      "country_code": "US",
+      "display_name": "Duke University",
+      "id": "https://openalex.org/I170897317",
+      "lineage": [
+       "https://openalex.org/I170897317"
+      ],
+      "ror": "https://ror.org/00py81415",
+      "type": "education"
+     },
+     {
+      "country_code": "US",
+      "display_name": "Joint Center for Quantum Information and Computer Science",
+      "id": "https://openalex.org/I4210108409",
+      "lineage": [
+       "https://openalex.org/I1321296531",
+       "https://openalex.org/I1343035065",
+       "https://openalex.org/I4210108409",
+       "https://openalex.org/I66946132"
+      ],
+      "ror": "https://ror.org/02048n894",
+      "type": "facility"
+     },
+     {
+      "country_code": "US",
+      "display_name": "IonQ (United States)",
+      "id": "https://openalex.org/I4210119158",
+      "lineage": [
+       "https://openalex.org/I4210119158"
+      ],
+      "ror": "https://ror.org/02ft1jb97",
+      "type": "company"
+     },
+     {
+      "country_code": "US",
+      "display_name": "Joint Quantum Institute",
+      "id": "https://openalex.org/I4210151733",
+      "lineage": [
+       "https://openalex.org/I1321296531",
+       "https://openalex.org/I1343035065",
+       "https://openalex.org/I4210151733",
+       "https://openalex.org/I66946132"
+      ],
+      "ror": "https://ror.org/04xz38214",
+      "type": "facility"
+     },
+     {
+      "country_code": "US",
+      "display_name": "University of Maryland, College Park",
+      "id": "https://openalex.org/I66946132",
+      "lineage": [
+       "https://openalex.org/I66946132"
+      ],
+      "ror": "https://ror.org/047s2c258",
+      "type": "education"
+     }
+    ],
     "is_corresponding": false,
-    "raw_affiliation_strings": [],
+    "raw_affiliation_strings": [
+     "Joint Quantum Institute, Departments of Physics and Electrical and Computer Engineering, University of Maryland, College Park, MD 20742, USA",
+     "Joint Center for Quantum Information and Computer Science, NIST/University of Maryland, College Park, MD 20742, USA",
+     "Duke Quantum Center and Department of Physics, Duke University, Durham, NC 27708, USA",
+     "Department of Electrical and Computer Engineering, Duke University, Durham, NC 27708, USA",
+     "IonQ, Inc., College Park, MD 20740, USA"
+    ],
     "raw_author_name": "Monroe, Christopher",
     "raw_orcid": null
    }
@@ -31331,7 +31707,11 @@
    }
   ],
   "type": "preprint",
+<<<<<<< Updated upstream
   "updated_date": "2026-12-05T11:01:43.913822"
+=======
+  "updated_date": "2026-12-09T08:50:49.936800"
+>>>>>>> Stashed changes
  },
  {
   "abstract_inverted_index": {
@@ -34772,7 +35152,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
-   "value": 0.62503891
+   "value": 0.62053131
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4403714940",
   "cited_by_count": 7,
@@ -34875,7 +35255,7 @@
     "ror": "https://ror.org/01bj3aw27"
    }
   ],
-  "fwci": 0.7227,
+  "fwci": 0.713,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -40529,13 +40909,17 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
+<<<<<<< Updated upstream
    "value": 0.86445808
+=======
+   "value": 0.89437092
+>>>>>>> Stashed changes
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3168195048",
-  "cited_by_count": 4,
+  "cited_by_count": 5,
   "cited_by_percentile_year": {
-   "max": 75,
-   "min": 72
+   "max": 78,
+   "min": 75
   },
   "concepts": [
    {
@@ -40661,7 +41045,7 @@
   "countries_distinct_count": 1,
   "counts_by_year": [
    {
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "year": 2026
    },
    {
@@ -40673,7 +41057,11 @@
   "display_name": "Next-generation trapped-ion quantum computing system",
   "doi": "https://doi.org/10.1364/quantum.2023.qm3a.2",
   "funders": [],
+<<<<<<< Updated upstream
   "fwci": 1.7466,
+=======
+  "fwci": 2.1849,
+>>>>>>> Stashed changes
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -40910,7 +41298,11 @@
    }
   ],
   "type": "conference-paper",
+<<<<<<< Updated upstream
   "updated_date": "2026-12-07T08:38:52.554165"
+=======
+  "updated_date": "2026-12-08T11:01:30.141942"
+>>>>>>> Stashed changes
  },
  {
   "abstract_inverted_index": {
@@ -45860,10 +46252,14 @@
     "raw_type": null,
     "source": {
      "display_name": "APS Division of Atomic, Molecular and Optical Physics Meeting Abstracts",
-     "host_organization": null,
-     "host_organization_lineage": [],
-     "host_organization_lineage_names": [],
-     "host_organization_name": null,
+     "host_organization": "https://openalex.org/P4310320261",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320261"
+     ],
+     "host_organization_lineage_names": [
+      "American Physical Society"
+     ],
+     "host_organization_name": "American Physical Society",
      "id": "https://openalex.org/S4306502656",
      "is_core": false,
      "is_in_doaj": false,
@@ -45900,10 +46296,14 @@
    "raw_type": null,
    "source": {
     "display_name": "APS Division of Atomic, Molecular and Optical Physics Meeting Abstracts",
-    "host_organization": null,
-    "host_organization_lineage": [],
-    "host_organization_lineage_names": [],
-    "host_organization_name": null,
+    "host_organization": "https://openalex.org/P4310320261",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320261"
+    ],
+    "host_organization_lineage_names": [
+     "American Physical Society"
+    ],
+    "host_organization_name": "American Physical Society",
     "id": "https://openalex.org/S4306502656",
     "is_core": false,
     "is_in_doaj": false,
@@ -46009,7 +46409,7 @@
    }
   ],
   "type": "conference-abstract",
-  "updated_date": "2026-11-24T14:10:38.155754"
+  "updated_date": "2026-12-08T11:01:30.141942"
  },
  {
   "abstract_inverted_index": null,
@@ -50570,8 +50970,8 @@
   "alternate_titles": [],
   "apc_list": {
    "currency": "USD",
-   "value": 12690,
-   "value_usd": 12690
+   "value": 12850,
+   "value_usd": 12850
   },
   "apc_paid": null,
   "authorships": [
@@ -51063,6 +51463,1256 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-11-24T14:10:38.155754"
+  "updated_date": "2026-12-09T08:50:49.936800"
+ },
+ {
+  "abstract_inverted_index": {
+   "$i\\mathrm{SWAP}^{\\dagger}$": [
+    132
+   ],
+   "Lamb-Dicke": [
+    90
+   ],
+   "Parity": [
+    0
+   ],
+   "SNAP": [
+    146
+   ],
+   "These": [
+    122
+   ],
+   "Unlike": [
+    47
+   ],
+   "We": [
+    20,
+    92
+   ],
+   "Wigner": [
+    9
+   ],
+   "a": [
+    22,
+    34,
+    102
+   ],
+   "an": [
+    31,
+    58,
+    131,
+    140
+   ],
+   "and": [
+    14,
+    41,
+    69,
+    135,
+    148
+   ],
+   "approximation.": [
+    91
+   ],
+   "as": [
+    127,
+    142,
+    144
+   ],
+   "at": [
+    109
+   ],
+   "auxiliary": [
+    59
+   ],
+   "basis": [
+    129
+   ],
+   "be": [
+    125
+   ],
+   "between": [
+    133
+   ],
+   "bit": [
+    138
+   ],
+   "bosonic": [
+    3
+   ],
+   "can": [
+    124
+   ],
+   "complex": [
+    82
+   ],
+   "contrast": [
+    118
+   ],
+   "create": [
+    79
+   ],
+   "demonstrate": [
+    94
+   ],
+   "design": [
+    21
+   ],
+   "direct": [
+    6
+   ],
+   "dispersive": [
+    55
+   ],
+   "displacement": [
+    12
+   ],
+   "do": [
+    85
+   ],
+   "drives": [
+    64
+   ],
+   "elements,": [
+    74
+   ],
+   "enable": [
+    5
+   ],
+   "enabling": [
+    145
+   ],
+   "exact": [
+    72
+   ],
+   "existing": [
+    48
+   ],
+   "experimentally": [
+    93
+   ],
+   "faster,": [
+    80
+   ],
+   "find": [
+    42
+   ],
+   "first": [
+    67
+   ],
+   "fitted": [
+    120
+   ],
+   "for": [
+    130
+   ],
+   "functions,": [
+    10
+   ],
+   "gates": [
+    147
+   ],
+   "heating": [
+    108
+   ],
+   "independently": [
+    111
+   ],
+   "ion,": [
+    105
+   ],
+   "it": [
+    76
+   ],
+   "its": [
+    43,
+    71
+   ],
+   "joint-parity": [
+    150
+   ],
+   "less": [
+    81
+   ],
+   "limit.": [
+    46
+   ],
+   "making": [
+    75
+   ],
+   "mappings": [
+    83,
+    123
+   ],
+   "maps": [
+    27
+   ],
+   "matrix": [
+    73
+   ],
+   "measured": [
+    112,
+    116
+   ],
+   "measurement-based": [
+    15
+   ],
+   "measurements": [
+    1
+   ],
+   "measurements.": [
+    151
+   ],
+   "method": [
+    25,
+    96
+   ],
+   "mode": [
+    100
+   ],
+   "mode,": [
+    61
+   ],
+   "modes": [
+    4
+   ],
+   "motional": [
+    60,
+    99,
+    107
+   ],
+   "multimode": [
+    149
+   ],
+   "nonclassical": [
+    18
+   ],
+   "not": [
+    86
+   ],
+   "of": [
+    2,
+    8,
+    17,
+    30,
+    101,
+    139
+   ],
+   "on": [
+    54,
+    88,
+    97
+   ],
+   "one": [
+    98
+   ],
+   "onto": [
+    33
+   ],
+   "or": [
+    57
+   ],
+   "oscillator": [
+    32
+   ],
+   "oscillator,": [
+    141
+   ],
+   "our": [
+    62
+   ],
+   "parameters.": [
+    121
+   ],
+   "parity": [
+    29,
+    117,
+    137
+   ],
+   "parity-readout": [
+    50
+   ],
+   "phase-modulated": [
+    37
+   ],
+   "possible": [
+    77
+   ],
+   "preparation": [
+    16
+   ],
+   "protocol": [
+    63
+   ],
+   "pulses,": [
+    40
+   ],
+   "quantum": [
+    44
+   ],
+   "quantum-enhanced": [
+    11
+   ],
+   "qubit": [
+    35
+   ],
+   "rate": [
+    113
+   ],
+   "rely": [
+    53,
+    87
+   ],
+   "reproduces": [
+    114
+   ],
+   "resonant": [
+    38,
+    66
+   ],
+   "robust": [
+    23
+   ],
+   "sampling": [
+    7
+   ],
+   "schemes,": [
+    51
+   ],
+   "sensing,": [
+    13
+   ],
+   "shifts": [
+    56
+   ],
+   "sideband": [
+    39,
+    68
+   ],
+   "single": [
+    103
+   ],
+   "single-shot": [
+    24
+   ],
+   "speed": [
+    45
+   ],
+   "spins": [
+    134
+   ],
+   "states.": [
+    19
+   ],
+   "that": [
+    26,
+    84
+   ],
+   "the": [
+    28,
+    65,
+    89,
+    95,
+    110,
+    115,
+    128,
+    136
+   ],
+   "to": [
+    78
+   ],
+   "trapped": [
+    104
+   ],
+   "trapped-ion": [
+    49
+   ],
+   "used": [
+    126
+   ],
+   "uses": [
+    70
+   ],
+   "using": [
+    36
+   ],
+   "well": [
+    143
+   ],
+   "where": [
+    106
+   ],
+   "which": [
+    52
+   ],
+   "without": [
+    119
+   ]
+  },
+  "alternate_titles": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "authorships": [
+   {
+    "acted_on_behalf_of": [],
+    "affiliations": [
+     {
+      "institution_ids": [
+       "https://openalex.org/I170897317"
+      ],
+      "raw_affiliation_string": "Duke Quantum Center , Department of Electrical and Computer Engineering and"
+     }
+    ],
+    "author": {
+     "display_name": "Joseph M. Ryan",
+     "id": "https://openalex.org/A5058180003",
+     "observed_orcids": [],
+     "orcid": null,
+     "type": null
+    },
+    "author_position": "first",
+    "contributor_roles": [],
+    "countries": [
+     "US"
+    ],
+    "institutions": [
+     {
+      "country_code": "US",
+      "display_name": "Duke University",
+      "id": "https://openalex.org/I170897317",
+      "lineage": [
+       "https://openalex.org/I170897317"
+      ],
+      "ror": "https://ror.org/00py81415",
+      "type": "education"
+     }
+    ],
+    "is_corresponding": false,
+    "raw_affiliation_strings": [
+     "Duke Quantum Center , Department of Electrical and Computer Engineering and"
+    ],
+    "raw_author_name": "Ryan, Joseph M.",
+    "raw_orcid": null
+   },
+   {
+    "acted_on_behalf_of": [],
+    "affiliations": [
+     {
+      "institution_ids": [
+       "https://openalex.org/I170897317"
+      ],
+      "raw_affiliation_string": "Duke Quantum Center , Department of Electrical and Computer Engineering and"
+     }
+    ],
+    "author": {
+     "display_name": "Bahaa Harraz",
+     "id": "https://openalex.org/A5047392646",
+     "observed_orcids": [],
+     "orcid": null,
+     "type": null
+    },
+    "author_position": "middle",
+    "contributor_roles": [],
+    "countries": [
+     "US"
+    ],
+    "institutions": [
+     {
+      "country_code": "US",
+      "display_name": "Duke University",
+      "id": "https://openalex.org/I170897317",
+      "lineage": [
+       "https://openalex.org/I170897317"
+      ],
+      "ror": "https://ror.org/00py81415",
+      "type": "education"
+     }
+    ],
+    "is_corresponding": false,
+    "raw_affiliation_strings": [
+     "Duke Quantum Center , Department of Electrical and Computer Engineering and"
+    ],
+    "raw_author_name": "Harraz, Bahaa",
+    "raw_orcid": null
+   },
+   {
+    "acted_on_behalf_of": [],
+    "affiliations": [
+     {
+      "institution_ids": [
+       "https://openalex.org/I170897317"
+      ],
+      "raw_affiliation_string": "Department of Physics , Duke University , Durham , NC 27708 , USA"
+     }
+    ],
+    "author": {
+     "display_name": "Keqin Yan",
+     "id": "https://openalex.org/A5159798131",
+     "observed_orcids": [
+      "https://orcid.org/0009-0005-2739-9829"
+     ],
+     "orcid": "https://orcid.org/0009-0005-2739-9829",
+     "type": null
+    },
+    "author_position": "middle",
+    "contributor_roles": [],
+    "countries": [
+     "US"
+    ],
+    "institutions": [
+     {
+      "country_code": "US",
+      "display_name": "Duke University",
+      "id": "https://openalex.org/I170897317",
+      "lineage": [
+       "https://openalex.org/I170897317"
+      ],
+      "ror": "https://ror.org/00py81415",
+      "type": "education"
+     }
+    ],
+    "is_corresponding": false,
+    "raw_affiliation_strings": [
+     "Department of Physics , Duke University , Durham , NC 27708 , USA"
+    ],
+    "raw_author_name": "Yan, Keqin",
+    "raw_orcid": null
+   },
+   {
+    "acted_on_behalf_of": [],
+    "affiliations": [
+     {
+      "institution_ids": [
+       "https://openalex.org/I170897317"
+      ],
+      "raw_affiliation_string": "Department of Physics , Duke University , Durham , NC 27708 , USA"
+     }
+    ],
+    "author": {
+     "display_name": "Vivian Zhang",
+     "id": "https://openalex.org/A5103114370",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3282-5766"
+     ],
+     "orcid": "https://orcid.org/0000-0002-3282-5766",
+     "type": null
+    },
+    "author_position": "middle",
+    "contributor_roles": [],
+    "countries": [
+     "US"
+    ],
+    "institutions": [
+     {
+      "country_code": "US",
+      "display_name": "Duke University",
+      "id": "https://openalex.org/I170897317",
+      "lineage": [
+       "https://openalex.org/I170897317"
+      ],
+      "ror": "https://ror.org/00py81415",
+      "type": "education"
+     }
+    ],
+    "is_corresponding": false,
+    "raw_affiliation_strings": [
+     "Department of Physics , Duke University , Durham , NC 27708 , USA"
+    ],
+    "raw_author_name": "Zhang, Vivian Ni",
+    "raw_orcid": null
+   },
+   {
+    "acted_on_behalf_of": [],
+    "affiliations": [
+     {
+      "institution_ids": [
+       "https://openalex.org/I170897317"
+      ],
+      "raw_affiliation_string": "Duke Quantum Center , Department of Electrical and Computer Engineering and"
+     }
+    ],
+    "author": {
+     "display_name": "Yichao Yu",
+     "id": "https://openalex.org/A5103113625",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7110-3678"
+     ],
+     "orcid": "https://orcid.org/0000-0002-7110-3678",
+     "type": null
+    },
+    "author_position": "middle",
+    "contributor_roles": [],
+    "countries": [
+     "US"
+    ],
+    "institutions": [
+     {
+      "country_code": "US",
+      "display_name": "Duke University",
+      "id": "https://openalex.org/I170897317",
+      "lineage": [
+       "https://openalex.org/I170897317"
+      ],
+      "ror": "https://ror.org/00py81415",
+      "type": "education"
+     }
+    ],
+    "is_corresponding": false,
+    "raw_affiliation_strings": [
+     "Duke Quantum Center , Department of Electrical and Computer Engineering and"
+    ],
+    "raw_author_name": "Yu, Yichao",
+    "raw_orcid": null
+   },
+   {
+    "acted_on_behalf_of": [],
+    "affiliations": [
+     {
+      "institution_ids": [
+       "https://openalex.org/I170897317"
+      ],
+      "raw_affiliation_string": "Duke Quantum Center , Department of Electrical and Computer Engineering and"
+     }
+    ],
+    "author": {
+     "display_name": "Christopher R. Monroe",
+     "id": "https://openalex.org/A5005759724",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0551-3713"
+     ],
+     "orcid": "https://orcid.org/0000-0003-0551-3713",
+     "type": null
+    },
+    "author_position": "middle",
+    "contributor_roles": [],
+    "countries": [
+     "US"
+    ],
+    "institutions": [
+     {
+      "country_code": "US",
+      "display_name": "Duke University",
+      "id": "https://openalex.org/I170897317",
+      "lineage": [
+       "https://openalex.org/I170897317"
+      ],
+      "ror": "https://ror.org/00py81415",
+      "type": "education"
+     }
+    ],
+    "is_corresponding": false,
+    "raw_affiliation_strings": [
+     "Duke Quantum Center , Department of Electrical and Computer Engineering and"
+    ],
+    "raw_author_name": "Monroe, Christopher",
+    "raw_orcid": null
+   },
+   {
+    "acted_on_behalf_of": [],
+    "affiliations": [
+     {
+      "institution_ids": [
+       "https://openalex.org/I170897317"
+      ],
+      "raw_affiliation_string": "Department of Physics , Duke University , Durham , NC 27708 , USA"
+     }
+    ],
+    "author": {
+     "display_name": "Alexander Kozhanov",
+     "id": "https://openalex.org/A5109258265",
+     "observed_orcids": [],
+     "orcid": null,
+     "type": null
+    },
+    "author_position": "middle",
+    "contributor_roles": [],
+    "countries": [
+     "US"
+    ],
+    "institutions": [
+     {
+      "country_code": "US",
+      "display_name": "Duke University",
+      "id": "https://openalex.org/I170897317",
+      "lineage": [
+       "https://openalex.org/I170897317"
+      ],
+      "ror": "https://ror.org/00py81415",
+      "type": "education"
+     }
+    ],
+    "is_corresponding": false,
+    "raw_affiliation_strings": [
+     "Department of Physics , Duke University , Durham , NC 27708 , USA"
+    ],
+    "raw_author_name": "Kozhanov, Alexander",
+    "raw_orcid": null
+   },
+   {
+    "acted_on_behalf_of": [],
+    "affiliations": [
+     {
+      "institution_ids": [
+       "https://openalex.org/I170897317"
+      ],
+      "raw_affiliation_string": "Department of Physics , Duke University , Durham , NC 27708 , USA"
+     }
+    ],
+    "author": {
+     "display_name": "Crystal Noel",
+     "id": "https://openalex.org/A5063874922",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2977-2747"
+     ],
+     "orcid": "https://orcid.org/0000-0002-2977-2747",
+     "type": null
+    },
+    "author_position": "last",
+    "contributor_roles": [],
+    "countries": [
+     "US"
+    ],
+    "institutions": [
+     {
+      "country_code": "US",
+      "display_name": "Duke University",
+      "id": "https://openalex.org/I170897317",
+      "lineage": [
+       "https://openalex.org/I170897317"
+      ],
+      "ror": "https://ror.org/00py81415",
+      "type": "education"
+     }
+    ],
+    "is_corresponding": false,
+    "raw_affiliation_strings": [
+     "Department of Physics , Duke University , Durham , NC 27708 , USA"
+    ],
+    "raw_author_name": "Noel, Crystal",
+    "raw_orcid": null
+   }
+  ],
+  "awards": [],
+  "best_oa_location": {
+   "doi": "https://doi.org/10.48550/arxiv.2612.08274",
+   "id": "pmh:oai:arXiv.org:2612.08274",
+   "is_accepted": false,
+   "is_oa": true,
+   "is_published": false,
+   "landing_page_url": "https://arxiv.org/abs/2612.08274",
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "pdf_url": "https://arxiv.org/pdf/2612.08274",
+   "raw_source_name": null,
+   "raw_type": "text",
+   "source": {
+    "display_name": "arXiv",
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "host_organization_name": "arXiv",
+    "id": "https://openalex.org/S4306400194",
+    "is_core": false,
+    "is_in_doaj": false,
+    "is_oa": true,
+    "is_suspected_hijacked": false,
+    "issn": [
+     "2331-8422"
+    ],
+    "issn_l": "2331-8422",
+    "listed_in": [],
+    "type": "repository"
+   },
+   "version": "submittedVersion"
+  },
+  "biblio": {
+   "first_page": null,
+   "issue": null,
+   "last_page": null,
+   "volume": null
+  },
+  "child_works_count": 0,
+  "citation_normalized_percentile": null,
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7247811830",
+  "cited_by_count": 0,
+  "cited_by_percentile_year": null,
+  "concepts": [
+   {
+    "display_name": "Parity (physics)",
+    "id": "https://openalex.org/C2777151079",
+    "level": 2,
+    "score": 0.6780999898910522,
+    "wikidata": "https://www.wikidata.org/wiki/Q141160"
+   },
+   {
+    "display_name": "Sideband",
+    "id": "https://openalex.org/C2776499502",
+    "level": 3,
+    "score": 0.6575999855995178,
+    "wikidata": "https://www.wikidata.org/wiki/Q2267009"
+   },
+   {
+    "display_name": "Spins",
+    "id": "https://openalex.org/C2778870898",
+    "level": 2,
+    "score": 0.6223000288009644,
+    "wikidata": "https://www.wikidata.org/wiki/Q7577658"
+   },
+   {
+    "display_name": "Qubit",
+    "id": "https://openalex.org/C203087015",
+    "level": 3,
+    "score": 0.6060000061988831,
+    "wikidata": "https://www.wikidata.org/wiki/Q378201"
+   },
+   {
+    "display_name": "Physics",
+    "id": "https://openalex.org/C121332964",
+    "level": 0,
+    "score": 0.5976999998092651,
+    "wikidata": "https://www.wikidata.org/wiki/Q413"
+   },
+   {
+    "display_name": "Quantum mechanics",
+    "id": "https://openalex.org/C62520636",
+    "level": 1,
+    "score": 0.49950000643730164,
+    "wikidata": "https://www.wikidata.org/wiki/Q944"
+   },
+   {
+    "display_name": "Quantum",
+    "id": "https://openalex.org/C84114770",
+    "level": 2,
+    "score": 0.444599986076355,
+    "wikidata": "https://www.wikidata.org/wiki/Q46344"
+   },
+   {
+    "display_name": "Multi-mode optical fiber",
+    "id": "https://openalex.org/C101645829",
+    "level": 3,
+    "score": 0.42739999294281006,
+    "wikidata": "https://www.wikidata.org/wiki/Q1781857"
+   },
+   {
+    "display_name": "Parity bit",
+    "id": "https://openalex.org/C131521367",
+    "level": 2,
+    "score": 0.41429999470710754,
+    "wikidata": "https://www.wikidata.org/wiki/Q625502"
+   },
+   {
+    "display_name": "Basis (linear algebra)",
+    "id": "https://openalex.org/C12426560",
+    "level": 2,
+    "score": 0.37209999561309814,
+    "wikidata": "https://www.wikidata.org/wiki/Q189569"
+   },
+   {
+    "display_name": "Realization (probability)",
+    "id": "https://openalex.org/C2781089630",
+    "level": 2,
+    "score": 0.35019999742507935,
+    "wikidata": "https://www.wikidata.org/wiki/Q21856745"
+   },
+   {
+    "display_name": "Motional narrowing",
+    "id": "https://openalex.org/C2777094241",
+    "level": 3,
+    "score": 0.34310001134872437,
+    "wikidata": "https://www.wikidata.org/wiki/Q6917815"
+   },
+   {
+    "display_name": "Mathematics",
+    "id": "https://openalex.org/C33923547",
+    "level": 0,
+    "score": 0.3312000036239624,
+    "wikidata": "https://www.wikidata.org/wiki/Q395"
+   },
+   {
+    "display_name": "Statistical physics",
+    "id": "https://openalex.org/C121864883",
+    "level": 1,
+    "score": 0.29429998993873596,
+    "wikidata": "https://www.wikidata.org/wiki/Q677916"
+   },
+   {
+    "display_name": "Asymmetry",
+    "id": "https://openalex.org/C38976095",
+    "level": 2,
+    "score": 0.29010000824928284,
+    "wikidata": "https://www.wikidata.org/wiki/Q752641"
+   },
+   {
+    "display_name": "Adiabatic process",
+    "id": "https://openalex.org/C109663097",
+    "level": 2,
+    "score": 0.2827000021934509,
+    "wikidata": "https://www.wikidata.org/wiki/Q182453"
+   },
+   {
+    "display_name": "Density matrix",
+    "id": "https://openalex.org/C56911000",
+    "level": 3,
+    "score": 0.2768999934196472,
+    "wikidata": "https://www.wikidata.org/wiki/Q831774"
+   },
+   {
+    "display_name": "Single-mode optical fiber",
+    "id": "https://openalex.org/C180861198",
+    "level": 3,
+    "score": 0.2757999897003174,
+    "wikidata": "https://www.wikidata.org/wiki/Q3503585"
+   },
+   {
+    "display_name": "Measure (data warehouse)",
+    "id": "https://openalex.org/C2780009758",
+    "level": 2,
+    "score": 0.2736000120639801,
+    "wikidata": "https://www.wikidata.org/wiki/Q6804172"
+   },
+   {
+    "display_name": "Algorithm",
+    "id": "https://openalex.org/C11413529",
+    "level": 1,
+    "score": 0.2694000005722046,
+    "wikidata": "https://www.wikidata.org/wiki/Q8366"
+   },
+   {
+    "display_name": "Quantum error correction",
+    "id": "https://openalex.org/C51003876",
+    "level": 4,
+    "score": 0.2689000070095062,
+    "wikidata": "https://www.wikidata.org/wiki/Q1536431"
+   },
+   {
+    "display_name": "Quantum computer",
+    "id": "https://openalex.org/C58053490",
+    "level": 3,
+    "score": 0.2515999972820282,
+    "wikidata": "https://www.wikidata.org/wiki/Q176555"
+   },
+   {
+    "display_name": "Quantum gate",
+    "id": "https://openalex.org/C58849907",
+    "level": 4,
+    "score": 0.25,
+    "wikidata": "https://www.wikidata.org/wiki/Q2118982"
+   }
+  ],
+  "content_urls": {
+   "grobid_xml": "https://content.openalex.org/works/W7247811830.grobid-xml",
+   "pdf": "https://content.openalex.org/works/W7247811830.pdf"
+  },
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I170897317"
+  ],
+  "countries_distinct_count": 1,
+  "counts_by_year": [],
+  "created_date": "2026-12-08T00:00:00",
+  "display_name": "Robust single-shot parity measurement of a bosonic mode",
+  "doi": "https://doi.org/10.48550/arxiv.2612.08274",
+  "funders": [],
+  "fwci": null,
+  "has_content": {
+   "grobid_xml": true,
+   "pdf": true
+  },
+  "has_fulltext": true,
+  "id": "https://openalex.org/W7247811830",
+  "ids": {
+   "arxiv": "https://arxiv.org/abs/2612.08274",
+   "doi": "https://doi.org/10.48550/arxiv.2612.08274",
+   "openalex": "https://openalex.org/W7247811830"
+  },
+  "indexed_in": [
+   "arxiv",
+   "datacite"
+  ],
+  "institutions": [],
+  "institutions_distinct_count": 1,
+  "is_authors_truncated": false,
+  "is_paratext": false,
+  "is_pulled": false,
+  "is_retracted": false,
+  "is_traditional": true,
+  "is_xpac": false,
+  "keywords": [
+   {
+    "display_name": "parity measurement",
+    "id": "https://openalex.org/keywords/parity-measurement",
+    "score": 0.9229999780654907
+   },
+   {
+    "display_name": "bosonic modes",
+    "id": "https://openalex.org/keywords/bosonic-modes",
+    "score": 0.7900000214576721
+   },
+   {
+    "display_name": "single-shot measurement",
+    "id": "https://openalex.org/keywords/single-shot-measurement",
+    "score": 0.6880000233650208
+   },
+   {
+    "display_name": "trapped ions",
+    "id": "https://openalex.org/keywords/trapped-ions",
+    "score": 0.5720000267028809
+   },
+   {
+    "display_name": "displacement sensing",
+    "id": "https://openalex.org/keywords/displacement-sensing",
+    "score": 0.8529999852180481
+   },
+   {
+    "display_name": "quantum speed limit",
+    "id": "https://openalex.org/keywords/quantum-speed-limit",
+    "score": 0.8169999718666077
+   },
+   {
+    "display_name": "motional heating",
+    "id": "https://openalex.org/keywords/motional-heating",
+    "score": 0.875
+   },
+   {
+    "display_name": "iSWAP gate",
+    "id": "https://openalex.org/keywords/iswap-gate",
+    "score": 0.8190000057220459
+   }
+  ],
+  "language": "en",
+  "lineage": [
+   "https://openalex.org/W7247811830"
+  ],
+  "locations": [
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2612.08274",
+    "id": "pmh:oai:arXiv.org:2612.08274",
+    "is_accepted": false,
+    "is_oa": true,
+    "is_published": false,
+    "landing_page_url": "https://arxiv.org/abs/2612.08274",
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "pdf_url": "https://arxiv.org/pdf/2612.08274",
+    "raw_source_name": null,
+    "raw_type": "text",
+    "source": {
+     "display_name": "arXiv",
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "host_organization_name": "arXiv",
+     "id": "https://openalex.org/S4306400194",
+     "is_core": false,
+     "is_in_doaj": false,
+     "is_oa": true,
+     "is_suspected_hijacked": false,
+     "issn": [
+      "2331-8422"
+     ],
+     "issn_l": "2331-8422",
+     "listed_in": [],
+     "type": "repository"
+    },
+    "version": "submittedVersion"
+   }
+  ],
+  "locations_count": 1,
+  "mesh": [],
+  "open_access": {
+   "any_repository_has_fulltext": true,
+   "is_oa": true,
+   "oa_status": "green",
+   "oa_url": "https://arxiv.org/pdf/2612.08274"
+  },
+  "parent_works": [],
+  "primary_location": {
+   "doi": "https://doi.org/10.48550/arxiv.2612.08274",
+   "id": "pmh:oai:arXiv.org:2612.08274",
+   "is_accepted": false,
+   "is_oa": true,
+   "is_published": false,
+   "landing_page_url": "https://arxiv.org/abs/2612.08274",
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "pdf_url": "https://arxiv.org/pdf/2612.08274",
+   "raw_source_name": null,
+   "raw_type": "text",
+   "source": {
+    "display_name": "arXiv",
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "host_organization_name": "arXiv",
+    "id": "https://openalex.org/S4306400194",
+    "is_core": false,
+    "is_in_doaj": false,
+    "is_oa": true,
+    "is_suspected_hijacked": false,
+    "issn": [
+     "2331-8422"
+    ],
+    "issn_l": "2331-8422",
+    "listed_in": [],
+    "type": "repository"
+   },
+   "version": "submittedVersion"
+  },
+  "primary_topic": {
+   "display_name": "Quantum Information and Cryptography",
+   "domain": {
+    "display_name": "Physical Sciences",
+    "id": "https://openalex.org/domains/3"
+   },
+   "field": {
+    "display_name": "Physics and Astronomy",
+    "id": "https://openalex.org/fields/31"
+   },
+   "id": "https://openalex.org/T10020",
+   "score": 0.8467000126838684,
+   "subfield": {
+    "display_name": "Atomic and Molecular Physics, and Optics",
+    "id": "https://openalex.org/subfields/3107"
+   }
+  },
+  "publication_date": "2026-12-04",
+  "publication_date_precision": "day",
+  "publication_year": 2026,
+  "pull_notice_works": [],
+  "referenced_works": [
+   "https://openalex.org/W1541592093",
+   "https://openalex.org/W1963657000",
+   "https://openalex.org/W1981272288",
+   "https://openalex.org/W1983018703",
+   "https://openalex.org/W1989443586",
+   "https://openalex.org/W1995672555",
+   "https://openalex.org/W2001403108",
+   "https://openalex.org/W2006854636",
+   "https://openalex.org/W2014704465",
+   "https://openalex.org/W2026572866",
+   "https://openalex.org/W2028020725",
+   "https://openalex.org/W2040136860",
+   "https://openalex.org/W2049107360",
+   "https://openalex.org/W2067184005",
+   "https://openalex.org/W2081210383",
+   "https://openalex.org/W2100013267",
+   "https://openalex.org/W2103024360",
+   "https://openalex.org/W2129198554",
+   "https://openalex.org/W2133433359",
+   "https://openalex.org/W2142024874",
+   "https://openalex.org/W2146239137",
+   "https://openalex.org/W2165865793",
+   "https://openalex.org/W2167366302",
+   "https://openalex.org/W2468792555",
+   "https://openalex.org/W2502126115",
+   "https://openalex.org/W2523348816",
+   "https://openalex.org/W2563989350",
+   "https://openalex.org/W2619071992",
+   "https://openalex.org/W2809935594",
+   "https://openalex.org/W2810177214",
+   "https://openalex.org/W2961556379",
+   "https://openalex.org/W2970143778",
+   "https://openalex.org/W3083584604",
+   "https://openalex.org/W3159589884",
+   "https://openalex.org/W3168195048",
+   "https://openalex.org/W3196370019",
+   "https://openalex.org/W4233474106",
+   "https://openalex.org/W4312122816",
+   "https://openalex.org/W4313251067",
+   "https://openalex.org/W4362470454",
+   "https://openalex.org/W4386216168",
+   "https://openalex.org/W4386225469",
+   "https://openalex.org/W4396965984",
+   "https://openalex.org/W4400676660",
+   "https://openalex.org/W4401973308",
+   "https://openalex.org/W4415994385",
+   "https://openalex.org/W4416975294",
+   "https://openalex.org/W4417258170",
+   "https://openalex.org/W4417267605",
+   "https://openalex.org/W7018237880",
+   "https://openalex.org/W7119659473",
+   "https://openalex.org/W7128540652",
+   "https://openalex.org/W7157638869",
+   "https://openalex.org/W7165870499",
+   "https://openalex.org/W7203612059",
+   "https://openalex.org/W7207849118"
+  ],
+  "referenced_works_count": 56,
+  "related_works": [
+   "https://openalex.org/W7128540652",
+   "https://openalex.org/W4416975294",
+   "https://openalex.org/W7119659473",
+   "https://openalex.org/W2788757867",
+   "https://openalex.org/W1978457113",
+   "https://openalex.org/W4415240953",
+   "https://openalex.org/W2276875748",
+   "https://openalex.org/W387088958",
+   "https://openalex.org/W35756345",
+   "https://openalex.org/W2896513188"
+  ],
+  "reviewed_by_count": 0,
+  "study_designs": [],
+  "sustainable_development_goals": [],
+  "title": "Robust single-shot parity measurement of a bosonic mode",
+  "topics": [
+   {
+    "display_name": "Quantum Information and Cryptography",
+    "domain": {
+     "display_name": "Physical Sciences",
+     "id": "https://openalex.org/domains/3"
+    },
+    "field": {
+     "display_name": "Physics and Astronomy",
+     "id": "https://openalex.org/fields/31"
+    },
+    "id": "https://openalex.org/T10020",
+    "score": 0.8467000126838684,
+    "subfield": {
+     "display_name": "Atomic and Molecular Physics, and Optics",
+     "id": "https://openalex.org/subfields/3107"
+    }
+   },
+   {
+    "display_name": "Mechanical and Optical Resonators",
+    "domain": {
+     "display_name": "Physical Sciences",
+     "id": "https://openalex.org/domains/3"
+    },
+    "field": {
+     "display_name": "Physics and Astronomy",
+     "id": "https://openalex.org/fields/31"
+    },
+    "id": "https://openalex.org/T11449",
+    "score": 0.05939999967813492,
+    "subfield": {
+     "display_name": "Atomic and Molecular Physics, and Optics",
+     "id": "https://openalex.org/subfields/3107"
+    }
+   },
+   {
+    "display_name": "Quantum Mechanics and Applications",
+    "domain": {
+     "display_name": "Physical Sciences",
+     "id": "https://openalex.org/domains/3"
+    },
+    "field": {
+     "display_name": "Physics and Astronomy",
+     "id": "https://openalex.org/fields/31"
+    },
+    "id": "https://openalex.org/T10622",
+    "score": 0.041099999099969864,
+    "subfield": {
+     "display_name": "Atomic and Molecular Physics, and Optics",
+     "id": "https://openalex.org/subfields/3107"
+    }
+   }
+  ],
+  "type": "preprint",
+  "updated_date": "2026-12-09T08:50:49.936800"
  }
 ]

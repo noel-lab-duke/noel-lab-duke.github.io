@@ -8,6 +8,20 @@
 #   image:  picture in images/news/ (optional)
 #   body:   text; Markdown works (optional). Use `body: |` for several paragraphs.
 
+- date: 2026-12-04
+  title: "New paper: Robust single-shot parity measurement of a bosonic mode"
+  type: paper
+  image: /images/news/2026-12-parity-paper.webp
+  url: https://arxiv.org/abs/2612.08274
+  body: >-
+    We designed a robust single-shot method that maps the parity of an oscillator onto a
+    qubit using phase-modulated resonant sideband pulses, without relying on the
+    Lamb-Dicke approximation, and demonstrated it on a motional mode of a single trapped
+    ion. Parity readout enables direct sampling of Wigner functions, quantum-enhanced
+    displacement sensing and measurement-based preparation of nonclassical states.
+    The team: Joseph Ryan, Bahaa Harraz, Keqin Yan, Vivian Ni Zhang, Yichao Yu,
+    Christopher Monroe, Alexander Kozhanov and Crystal Noel.
+
 - date: 2026-11-20
   title: "On the emergence of spacetime"
   source: Live Science

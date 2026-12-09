@@ -431,5 +431,22 @@
   "journal_ref": "",
   "published": "2026-10-06",
   "title": "Heating and Escape of Confined Atoms Subject to Colored Noise"
+ },
+ "2612.08274": {
+  "abstract": "Parity measurements of bosonic modes enable direct sampling of Wigner functions, quantum-enhanced displacement sensing, and measurement-based preparation of nonclassical states. We design a robust single-shot method that maps the parity of an oscillator onto a qubit using phase-modulated resonant sideband pulses, and find its quantum speed limit. Unlike existing trapped-ion parity-readout schemes, which rely on dispersive shifts or an auxiliary motional mode, our protocol drives the resonant first sideband and uses its exact matrix elements, making it possible to create faster, less complex mappings that do not rely on the Lamb-Dicke approximation. We experimentally demonstrate the method on one motional mode of a single trapped ion, where motional heating at the independently measured rate reproduces the measured parity contrast without fitted parameters. These mappings can be used as the basis for an $i\\mathrm{SWAP}^{\\dagger}$ between spins and the parity bit of an oscillator, as well as enabling SNAP gates and multimode joint-parity measurements.",
+  "authors": [
+   "Joseph M. Ryan",
+   "Bahaa Harraz",
+   "Keqin Yan",
+   "Vivian Ni Zhang",
+   "Yichao Yu",
+   "Christopher Monroe",
+   "Alexander Kozhanov",
+   "Crystal Noel"
+  ],
+  "doi": "",
+  "journal_ref": "",
+  "published": "2026-12-04",
+  "title": "Robust single-shot parity measurement of a bosonic mode"
  }
 }

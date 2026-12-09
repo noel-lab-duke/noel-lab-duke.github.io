@@ -52,7 +52,15 @@ edit:
 #    topics: [surface-sensing]
 
 # Papers that are in no database (book chapters …).
-add: []
+add:
+  # Not on ORCID or Scholars@Duke yet (added 2026-12-09); the arXiv lookup fills the rest
+  - title: "Robust single-shot parity measurement of a bosonic mode"
+    authors: ["Joseph M. Ryan", "Bahaa Harraz", "Keqin Yan", "Vivian Ni Zhang", "Yichao Yu",
+              "Christopher Monroe", "Alexander Kozhanov", "Crystal Noel"]
+    date: "2026-12-04"
+    arxiv: "2612.08274"
+    type: preprint
+    url: "https://arxiv.org/abs/2612.08274"
 #  - title: "Title"
 #    authors: ["First Author", "Crystal Noel"]
 #    date: "2019-05-01"

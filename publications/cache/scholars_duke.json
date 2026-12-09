@@ -339,6 +339,54 @@
  },
  {
   "attributes": {
+   "abstract": "Integrated photonics offers trapped-ion experiments scalable performance advantages and opportunities for monolithic optical control. We present plans for adding thin-film lithium niobate to the trapped-ion photonics toolkit, enabling on-chip modulator inte-gration.",
+   "apaCitation": "<div>Kessler, T. J., Gorbaty, S., Zhao, L., Ryan, J. M., &amp; Noel, C. (2024). <a href=\"https://scholars.duke.edu/individual/pub1656509\">Integrating Thin-Film Lithium Niobate Photonics and Surface-Electrode Ion Traps</a>. In <i>2024 Conference on Lasers and Electro-Optics, CLEO 2024</i>.</div>",
+   "authorList": "Kessler, TJ; Gorbaty, S; Zhao, L; Ryan, JM; Noel, C",
+   "authorshipType": "http://vivoweb.org/ontology/core#Authorship",
+   "chicagoCitation": "<div>Kessler, T. J., S. Gorbaty, L. Zhao, J. M. Ryan, and C. Noel. “<a href=\"https://scholars.duke.edu/individual/pub1656509\">Integrating Thin-Film Lithium Niobate Photonics and Surface-Electrode Ion Traps</a>.” In <i>2024 Conference on Lasers and Electro-Optics, CLEO 2024</i>, 2024.</div>",
+   "datetime": "https://scholars.duke.edu/individual/dateValue20240101",
+   "icmjeCitation": "<div>Kessler TJ, Gorbaty S, Zhao L, Ryan JM, Noel C. <a href=\"https://scholars.duke.edu/individual/pub1656509\">Integrating Thin-Film Lithium Niobate Photonics and Surface-Electrode Ion Traps</a>. In: 2024 Conference on Lasers and Electro-Optics, CLEO 2024. 2024.</div>",
+   "isFavorite": "false",
+   "mlaCitation": "<div>Kessler, T. J., et al. “<a href=\"https://scholars.duke.edu/individual/pub1656509\">Integrating Thin-Film Lithium Niobate Photonics and Surface-Electrode Ion Traps</a>.” <i>2024 Conference on Lasers and Electro-Optics, CLEO 2024</i>, 2024.</div>",
+   "nlmCitation": "<div>Kessler TJ, Gorbaty S, Zhao L, Ryan JM, Noel C. <a href=\"https://scholars.duke.edu/individual/pub1656509\">Integrating Thin-Film Lithium Niobate Photonics and Surface-Electrode Ion Traps</a>. 2024 Conference on Lasers and Electro-Optics, CLEO 2024. 2024.</div>",
+   "publicationSource": "scopus",
+   "publicationStatus": "Published",
+   "publishedIn": "2024 Conference on Lasers and Electro-Optics, CLEO 2024",
+   "subtypes": "",
+   "year": "2024-01-01T00:00:00"
+  },
+  "label": "Integrating Thin-Film Lithium Niobate Photonics and Surface-Electrode Ion Traps",
+  "uri": "https://scholars.duke.edu/individual/pub1656509",
+  "vivoType": "http://vivoweb.org/ontology/core#ConferencePaper"
+ },
+ {
+  "attributes": {
+   "abstract": "A test of quantumness is a protocol where a classical user issues challenges to a quantum device to determine if it exhibits nonclassical behavior, under certain cryptographic assumptions. Recent attempts to implement such tests on current quantum computers rely on either interactive challenges with efficient verification or noninteractive challenges with inefficient (exponential time) verification. In this paper, we execute an efficient noninteractive test of quantumness on an ion-trap quantum computer. Our results significantly exceed the bound for a classical device's success.",
+   "apaCitation": "<div>Lewis, L., Zhu, D., Gheorghiu, A., Noel, C., Katz, O., Harraz, B., … Monroe, C. (2024). <a href=\"https://scholars.duke.edu/individual/pub1614573\">Experimental implementation of an efficient test of quantumness</a>. <i>Physical Review A</i>, <i>109</i>(1). https://doi.org/10.1103/PhysRevA.109.012610</div>",
+   "authorList": "Lewis, L; Zhu, D; Gheorghiu, A; Noel, C; Katz, O; Harraz, B; Wang, Q; Risinger, A; Feng, L; Biswas, D; Egan, L; Vidick, T; Cetina, M; Monroe, C",
+   "authorshipType": "http://vivoweb.org/ontology/core#Authorship",
+   "chicagoCitation": "<div>Lewis, L., D. Zhu, A. Gheorghiu, C. Noel, O. Katz, B. Harraz, Q. Wang, et al. “<a href=\"https://scholars.duke.edu/individual/pub1614573\">Experimental implementation of an efficient test of quantumness</a>.” <i>Physical Review A</i> 109, no. 1 (January 1, 2024). https://doi.org/10.1103/PhysRevA.109.012610.</div>",
+   "datetime": "https://scholars.duke.edu/individual/dateValue20240101",
+   "doi": "10.1103/PhysRevA.109.012610",
+   "icmjeCitation": "<div>Lewis L, Zhu D, Gheorghiu A, Noel C, Katz O, Harraz B, et al. <a href=\"https://scholars.duke.edu/individual/pub1614573\">Experimental implementation of an efficient test of quantumness</a>. Physical Review A. 2024 Jan 1;109(1).</div>",
+   "isFavorite": "false",
+   "issue": "1",
+   "mlaCitation": "<div>Lewis, L., et al. “<a href=\"https://scholars.duke.edu/individual/pub1614573\">Experimental implementation of an efficient test of quantumness</a>.” <i>Physical Review A</i>, vol. 109, no. 1, Jan. 2024. <i>Scopus</i>, doi:10.1103/PhysRevA.109.012610.</div>",
+   "nlmCitation": "<div>Lewis L, Zhu D, Gheorghiu A, Noel C, Katz O, Harraz B, Wang Q, Risinger A, Feng L, Biswas D, Egan L, Vidick T, Cetina M, Monroe C. <a href=\"https://scholars.duke.edu/individual/pub1614573\">Experimental implementation of an efficient test of quantumness</a>. Physical Review A. 2024 Jan 1;109(1).</div>",
+   "publicationSource": "scopus",
+   "publicationStatus": "Published",
+   "publicationVenue": "https://scholars.duke.edu/individual/jou2469-9926",
+   "publishedIn": "Physical Review A",
+   "subtypes": "Journal Article",
+   "volume": "109",
+   "year": "2024-01-01T00:00:00"
+  },
+  "label": "Experimental implementation of an efficient test of quantumness",
+  "uri": "https://scholars.duke.edu/individual/pub1614573",
+  "vivoType": "http://purl.org/ontology/bibo/AcademicArticle"
+ },
+ {
+  "attributes": {
    "abstract": "Magic is a property of quantum states that enables universal fault-tolerant quantum computing using simple sets of gate operations. Understanding the mechanisms by which magic is created or destroyed is, therefore, a crucial step towards efficient and practical fault-tolerant computation. We observe that a random stabilizer code subject to coherent errors exhibits a phase transition in magic, which we characterize through analytic, numeric and experimental probes. Below a critical error rate, stabilizer syndrome measurements remove the accumulated magic in the circuit, effectively protecting against coherent errors; above the critical error rate syndrome measurements concentrate magic. A better understanding of such rich behavior in the resource theory of magic could shed more light on origins of quantum speedup and pave pathways for more efficient magic state generation.",
    "apaCitation": "<div>Niroula, P., White, C. D., Wang, Q., Johri, S., Zhu, D., Monroe, C., … Gullans, M. J. (2024). <a href=\"https://scholars.duke.edu/individual/pub1648284\">Phase transition in magic with random quantum circuits.</a> <i>Nature Physics</i>, <i>20</i>(11). https://doi.org/10.1038/s41567-024-02637-3</div>",
    "authorList": "Niroula, P; White, CD; Wang, Q; Johri, S; Zhu, D; Monroe, C; Noel, C; Gullans, MJ",
@@ -390,6 +438,7 @@
  {
   "attributes": {
    "abstract": "Integrated photonics offers trapped-ion experiments scalable performance advantages and opportunities for monolithic optical control. We present plans for adding thin-film lithium niobate to the trapped-ion photonics toolkit, enabling on-chip modulator inte-gration.",
+<<<<<<< Updated upstream
    "apaCitation": "<div>Kessler, T. J., Gorbaty, S., Zhao, L., Ryan, J. M., &amp; Noel, C. (2024). <a href=\"https://scholars.duke.edu/individual/pub1656509\">Integrating Thin-Film Lithium Niobate Photonics and Surface-Electrode Ion Traps</a>. In <i>2024 Conference on Lasers and Electro-Optics, CLEO 2024</i>.</div>",
    "authorList": "Kessler, TJ; Gorbaty, S; Zhao, L; Ryan, JM; Noel, C",
    "authorshipType": "http://vivoweb.org/ontology/core#Authorship",
@@ -438,6 +487,8 @@
  {
   "attributes": {
    "abstract": "Integrated photonics offers trapped-ion experiments scalable performance advantages and opportunities for monolithic optical control. We present plans for adding thin-film lithium niobate to the trapped-ion photonics toolkit, enabling on-chip modulator inte-gration.",
+=======
+>>>>>>> Stashed changes
    "apaCitation": "<div>Kessler, T. J., Gorbaty, S., Zhao, L., Ryan, J. M., &amp; Noel, C. (2024). <a href=\"https://scholars.duke.edu/individual/pub1664257\">Integrating Thin-Film Lithium Niobate Photonics and Surface-Electrode Ion Traps</a>. In <i>2024 Conference on Lasers and Electro Optics CLEO 2024</i>. https://doi.org/10.1364/cleo_at.2024.jw2a.91</div>",
    "authorList": "Kessler, TJ; Gorbaty, S; Zhao, L; Ryan, JM; Noel, C",
    "authorshipType": "http://vivoweb.org/ontology/core#Authorship",
