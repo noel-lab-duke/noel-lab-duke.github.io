@@ -51,8 +51,11 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
   by `scripts/make_icons.py` (Pillow; no SVG rasterizer on this machine).
 - `other_publications:` in a person's file → `_data/personal_publications.json` (person page
   only, never the lab list). Joseph's Monroe paper (arXiv:2610.09047) lives there by request.
-- Home "Recent highlight" = Debo's holographic-codes paper (arXiv:2607.12047), set via
-  `featured: true` in overrides.yml (user's choice, 2026-12-02).
+- Home "Recent highlight" = the newest paper with `featured: true` in overrides.yml. Since
+  2026-12-09 that's Joseph's parity-measurement preprint (arXiv:2612.08274, added by an `add:`
+  entry), shown with Joseph's Bloch-sphere animation (images/news/2026-12-parity-bloch.webp,
+  also its news thumbnail: GIF padded to 4:3, animated WebP 720x540). Before that, Debo's
+  holographic-codes paper (arXiv:2607.12047), which still carries `featured: true`.
 - Home page (2026-12-03): very light blue-grey ground (`body.page-home`, #f2f5f9; Crystal asked
   for bluer, Joseph then found #e9f0f9 too blue). Order: hero, research, featured paper,
   publications, News, people band, funder logos. News is a carousel built to match the "Recent

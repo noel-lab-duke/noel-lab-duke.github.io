@@ -47,6 +47,10 @@ edit:
   # Parity readout: "motional heating" in the abstract also tagged Surface Sensing (Joseph, 2026-12-09)
   - match: { arxiv: "2612.08274" }
     topics: [quantum-computation]
+    # Home "Recent highlight" since 2026-12-09 (newest featured paper wins)
+    featured: true
+    image: /images/news/2026-12-parity-bloch.webp
+    image_alt: "Animation: a population-only pulse sequence rotating the Bloch vectors of Fock states n = 0 to 5, each coupled at a different sideband strength, alongside the pulse phase against time."
   - match: { title: "High temperature studies of electric-field noise in a surface ion trap" }
     type: thesis
     venue: "PhD thesis, University of California, Berkeley (2019)"
