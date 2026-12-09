@@ -1,6 +1,6 @@
 # Publication update report
 
-List last changed: 2026-12-09T16:26Z. This file is rewritten by `scripts/update_publications.py`; fix problems in `publications/overrides.yml`, not here.
+List last changed: 2026-12-09T16:43Z. This file is rewritten by `scripts/update_publications.py`; fix problems in `publications/overrides.yml`, not here.
 
 ## Sources
 

@@ -44,6 +44,9 @@ edit:
   # The multi-junction trap paper belongs under Quantum Computation (Joseph, 2026-12-03)
   - match: { doi: "10.1116/5.0332336" }
     topics: [quantum-computation]
+  # Parity readout: "motional heating" in the abstract also tagged Surface Sensing (Joseph, 2026-12-09)
+  - match: { arxiv: "2612.08274" }
+    topics: [quantum-computation]
   - match: { title: "High temperature studies of electric-field noise in a surface ion trap" }
     type: thesis
     venue: "PhD thesis, University of California, Berkeley (2019)"

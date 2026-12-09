@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:26Z",
+ "updated": "2026-12-09T16:43Z",
  "count": 29,
  "sources": [
   "ORCID",
@@ -34,8 +34,7 @@
     "openalex"
    ],
    "topics": [
-    "quantum-computation",
-    "surface-sensing"
+    "quantum-computation"
    ],
    "authors_shown": [
     {
