@@ -1198,14 +1198,10 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": true,
-<<<<<<< Updated upstream
-   "value": 0.99898883
-=======
    "value": 0.99898778
->>>>>>> Stashed changes
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3203972939",
-  "cited_by_count": 582,
+  "cited_by_count": 581,
   "cited_by_percentile_year": {
    "max": 100,
    "min": 99
@@ -1389,11 +1385,7 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-<<<<<<< Updated upstream
-  "fwci": 30.8238,
-=======
   "fwci": 30.7375,
->>>>>>> Stashed changes
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -1889,11 +1881,7 @@
    }
   ],
   "type": "article",
-<<<<<<< Updated upstream
-  "updated_date": "2026-12-06T13:09:03.798945"
-=======
   "updated_date": "2026-12-08T11:01:30.141942"
->>>>>>> Stashed changes
  },
  {
   "abstract_inverted_index": null,
@@ -2766,17 +2754,10 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": true,
-<<<<<<< Updated upstream
-   "value": 0.99853077
-  },
-  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4281651499",
-  "cited_by_count": 399,
-=======
    "value": 0.9985266
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4281651499",
   "cited_by_count": 400,
->>>>>>> Stashed changes
   "cited_by_percentile_year": {
    "max": 100,
    "min": 99
@@ -2924,11 +2905,7 @@
   "countries_distinct_count": 1,
   "counts_by_year": [
    {
-<<<<<<< Updated upstream
-    "cited_by_count": 113,
-=======
     "cited_by_count": 114,
->>>>>>> Stashed changes
     "year": 2026
    },
    {
@@ -2997,11 +2974,7 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-<<<<<<< Updated upstream
-  "fwci": 21.1626,
-=======
   "fwci": 21.102,
->>>>>>> Stashed changes
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -3342,11 +3315,7 @@
    }
   ],
   "type": "article",
-<<<<<<< Updated upstream
-  "updated_date": "2026-12-05T11:01:43.913822"
-=======
   "updated_date": "2026-12-09T08:50:49.936800"
->>>>>>> Stashed changes
  },
  {
   "abstract_inverted_index": null,
@@ -3981,11 +3950,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": true,
-<<<<<<< Updated upstream
-   "value": 0.99740703
-=======
    "value": 0.99740353
->>>>>>> Stashed changes
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4402748908",
   "cited_by_count": 161,
@@ -4147,11 +4112,7 @@
     "ror": "https://ror.org/011e9bt93"
    }
   ],
-<<<<<<< Updated upstream
-  "fwci": 16.0498,
-=======
   "fwci": 16.0938,
->>>>>>> Stashed changes
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -5413,11 +5374,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-<<<<<<< Updated upstream
-   "value": 0.97241294
-=======
    "value": 0.9759731
->>>>>>> Stashed changes
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4415994385",
   "cited_by_count": 11,
@@ -5697,11 +5654,7 @@
     "ror": "https://ror.org/021nxhr62"
    }
   ],
-<<<<<<< Updated upstream
-  "fwci": 7.23,
-=======
   "fwci": 7.8814,
->>>>>>> Stashed changes
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -11261,11 +11214,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
-<<<<<<< Updated upstream
-   "value": 0.85706944
-=======
    "value": 0.85494278
->>>>>>> Stashed changes
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4417178381",
   "cited_by_count": 5,
@@ -11408,11 +11357,7 @@
     "ror": "https://ror.org/011e9bt93"
    }
   ],
-<<<<<<< Updated upstream
-  "fwci": 2.169,
-=======
   "fwci": 2.138,
->>>>>>> Stashed changes
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -16539,17 +16484,10 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-<<<<<<< Updated upstream
-   "value": 0.92459072
-  },
-  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4417267605",
-  "cited_by_count": 16,
-=======
    "value": 0.93061
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4417267605",
   "cited_by_count": 17,
->>>>>>> Stashed changes
   "cited_by_percentile_year": {
    "max": 98,
    "min": 97
@@ -16751,11 +16689,7 @@
   "countries_distinct_count": 1,
   "counts_by_year": [
    {
-<<<<<<< Updated upstream
-    "cited_by_count": 12,
-=======
     "cited_by_count": 13,
->>>>>>> Stashed changes
     "year": 2026
    },
    {
@@ -16783,11 +16717,7 @@
     "ror": "https://ror.org/02caytj08"
    }
   ],
-<<<<<<< Updated upstream
-  "fwci": 3.0293,
-=======
   "fwci": 3.2093,
->>>>>>> Stashed changes
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -17141,11 +17071,7 @@
    }
   ],
   "type": "article",
-<<<<<<< Updated upstream
-  "updated_date": "2026-12-07T08:38:52.554165"
-=======
   "updated_date": "2026-12-08T11:01:30.141942"
->>>>>>> Stashed changes
  },
  {
   "abstract_inverted_index": null,
@@ -18650,11 +18576,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-<<<<<<< Updated upstream
-   "value": 0.93453165
-=======
    "value": 0.93267271
->>>>>>> Stashed changes
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4385556047",
   "cited_by_count": 40,
@@ -18925,11 +18847,7 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-<<<<<<< Updated upstream
-  "fwci": 3.1282,
-=======
   "fwci": 3.0603,
->>>>>>> Stashed changes
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -24853,11 +24771,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
-<<<<<<< Updated upstream
-   "value": 0.64412285
-=======
    "value": 0.64256148
->>>>>>> Stashed changes
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7163904799",
   "cited_by_count": 1,
@@ -25034,11 +24948,7 @@
     "ror": "https://ror.org/01bj3aw27"
    }
   ],
-<<<<<<< Updated upstream
-  "fwci": 0.723,
-=======
   "fwci": 0.7127,
->>>>>>> Stashed changes
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -31707,11 +31617,7 @@
    }
   ],
   "type": "preprint",
-<<<<<<< Updated upstream
-  "updated_date": "2026-12-05T11:01:43.913822"
-=======
   "updated_date": "2026-12-09T08:50:49.936800"
->>>>>>> Stashed changes
  },
  {
   "abstract_inverted_index": {
@@ -40909,11 +40815,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
-<<<<<<< Updated upstream
-   "value": 0.86445808
-=======
    "value": 0.89437092
->>>>>>> Stashed changes
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3168195048",
   "cited_by_count": 5,
@@ -41057,11 +40959,7 @@
   "display_name": "Next-generation trapped-ion quantum computing system",
   "doi": "https://doi.org/10.1364/quantum.2023.qm3a.2",
   "funders": [],
-<<<<<<< Updated upstream
-  "fwci": 1.7466,
-=======
   "fwci": 2.1849,
->>>>>>> Stashed changes
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -41298,11 +41196,7 @@
    }
   ],
   "type": "conference-paper",
-<<<<<<< Updated upstream
-  "updated_date": "2026-12-07T08:38:52.554165"
-=======
   "updated_date": "2026-12-08T11:01:30.141942"
->>>>>>> Stashed changes
  },
  {
   "abstract_inverted_index": {
