@@ -9,7 +9,7 @@ List last changed: 2026-12-09T17:09Z. This file is rewritten by `scripts/update_
 | ORCID | ok | 21 |
 | Scholars@Duke | ok | 35 |
 | Google Scholar | skipped (set user_id in sources.yml and a SERPAPI_KEY secret) | 0 |
-| OpenAlex | ok | 45 |
+| OpenAlex | ok | 46 |
 | arXiv | ok | 23 |
 | Crossref | ok | 25 |
 
@@ -98,9 +98,9 @@ Each line is one entry on the site; the indented lines are the records merged in
   - arXiv: “Experimental Implementation of an Efficient Test of Quantumness” arXiv:2209.14316 [preprint]
   - Crossref: “Experimental implementation of an efficient test of quantumness” 10.1103/physreva.109.012610 [journal]
 - **Integrating Thin-Film Lithium Niobate Photonics and Surface-Electrode Ion Traps** — CLEO 2024, JW2A.91 (2024)
-  - Scholars@Duke: “Integrating Thin-Film Lithium Niobate Photonics and Surface-Electrode Ion Traps”  [conference]
-  - Scholars@Duke: “Integrating Thin-Film Lithium Niobate Photonics and Surface-Electrode Ion Traps”  [conference]
   - Scholars@Duke: “Integrating Thin-Film Lithium Niobate Photonics and Surface-Electrode Ion Traps” 10.1364/cleo_at.2024.jw2a.91 [conference]
+  - Scholars@Duke: “Integrating Thin-Film Lithium Niobate Photonics and Surface-Electrode Ion Traps”  [conference]
+  - Scholars@Duke: “Integrating Thin-Film Lithium Niobate Photonics and Surface-Electrode Ion Traps”  [conference]
   - OpenAlex: “Integrating Thin-Film Lithium Niobate Photonics and Surface-Electrode Ion Traps” 10.1364/cleo_at.2024.jw2a.91 [conference]
   - Crossref: “Integrating Thin-Film Lithium Niobate Photonics and Surface-Electrode Ion Traps” 10.1364/cleo_at.2024.jw2a.91 [conference]
 - **Digital quantum simulation of NMR experiments** — Science Advances 9, eadh2594 (2023) (2023)
@@ -196,3 +196,7 @@ Add one with an `include:` entry in overrides.yml if it belongs on the site.
 ## Records skipped by the filters in sources.yml
 
 - none
+
+## Warnings
+
+-    crossref: no record for 10.7924/r4r605 (GET https://api.crossref.org/works/10.7924%2Fr4r605 failed: HTTP Error 404: Not Found)

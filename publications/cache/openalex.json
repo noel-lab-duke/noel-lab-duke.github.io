@@ -1,6 +1,7 @@
 [
  {
   "abstract_inverted_index": null,
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": {
    "currency": "USD",
@@ -1198,10 +1199,10 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": true,
-   "value": 0.99898778
+   "value": 0.99900448
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3203972939",
-  "cited_by_count": 581,
+  "cited_by_count": 585,
   "cited_by_percentile_year": {
    "max": 100,
    "min": 99
@@ -1322,7 +1323,7 @@
   "countries_distinct_count": 1,
   "counts_by_year": [
    {
-    "cited_by_count": 103,
+    "cited_by_count": 104,
     "year": 2026
    },
    {
@@ -1334,15 +1335,15 @@
     "year": 2024
    },
    {
-    "cited_by_count": 117,
+    "cited_by_count": 115,
     "year": 2023
    },
    {
-    "cited_by_count": 98,
+    "cited_by_count": 101,
     "year": 2022
    },
    {
-    "cited_by_count": 37,
+    "cited_by_count": 39,
     "year": 2021
    },
    {
@@ -1385,7 +1386,8 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 30.7375,
+  "fwci": 30.8074,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -1751,7 +1753,7 @@
   "publication_year": 2021,
   "pull_notice_works": [],
   "referenced_works": [
-   "https://openalex.org/W1533024485",
+   "https://openalex.org/W68066231",
    "https://openalex.org/W1607705556",
    "https://openalex.org/W1656594904",
    "https://openalex.org/W1968850365",
@@ -1804,14 +1806,14 @@
    "https://openalex.org/W3011844650",
    "https://openalex.org/W3033912009",
    "https://openalex.org/W3045800111",
+   "https://openalex.org/W3046827789",
    "https://openalex.org/W3086805038",
    "https://openalex.org/W3093300190",
    "https://openalex.org/W3125185787",
    "https://openalex.org/W3147660836",
    "https://openalex.org/W3216414171",
    "https://openalex.org/W4214816530",
-   "https://openalex.org/W4233474106",
-   "https://openalex.org/W6929272106"
+   "https://openalex.org/W4233474106"
   ],
   "referenced_works_count": 61,
   "related_works": [
@@ -1881,10 +1883,11 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-08T11:01:30.141942"
+  "updated_date": "2026-12-14T07:07:11.269271"
  },
  {
   "abstract_inverted_index": null,
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": {
    "currency": "USD",
@@ -2754,10 +2757,10 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": true,
-   "value": 0.9985266
+   "value": 0.99851518
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4281651499",
-  "cited_by_count": 400,
+  "cited_by_count": 401,
   "cited_by_percentile_year": {
    "max": 100,
    "min": 99
@@ -2905,19 +2908,19 @@
   "countries_distinct_count": 1,
   "counts_by_year": [
    {
-    "cited_by_count": 114,
+    "cited_by_count": 117,
     "year": 2026
    },
    {
-    "cited_by_count": 91,
+    "cited_by_count": 89,
     "year": 2025
    },
    {
-    "cited_by_count": 86,
+    "cited_by_count": 87,
     "year": 2024
    },
    {
-    "cited_by_count": 67,
+    "cited_by_count": 66,
     "year": 2023
    },
    {
@@ -2974,7 +2977,8 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 21.102,
+  "fwci": 20.7993,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -3315,10 +3319,11 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-09T08:50:49.936800"
+  "updated_date": "2026-12-14T07:07:11.269271"
  },
  {
   "abstract_inverted_index": null,
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": {
    "currency": "USD",
@@ -3950,10 +3955,10 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": true,
-   "value": 0.99740353
+   "value": 0.99733133
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4402748908",
-  "cited_by_count": 161,
+  "cited_by_count": 162,
   "cited_by_percentile_year": {
    "max": 100,
    "min": 99
@@ -4061,7 +4066,7 @@
   "countries_distinct_count": 1,
   "counts_by_year": [
    {
-    "cited_by_count": 77,
+    "cited_by_count": 78,
     "year": 2026
    },
    {
@@ -4112,7 +4117,8 @@
     "ror": "https://ror.org/011e9bt93"
    }
   ],
-  "fwci": 16.0938,
+  "fwci": 15.8878,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -4610,10 +4616,9 @@
    "https://openalex.org/W4386224680",
    "https://openalex.org/W4392359283",
    "https://openalex.org/W4396872491",
-   "https://openalex.org/W4399930156",
-   "https://openalex.org/W6966442566"
+   "https://openalex.org/W4399930156"
   ],
-  "referenced_works_count": 37,
+  "referenced_works_count": 36,
   "related_works": [
    "https://openalex.org/W7133334997",
    "https://openalex.org/W6959914438",
@@ -4684,7 +4689,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-08T11:01:30.141942"
+  "updated_date": "2026-12-14T07:07:11.269271"
  },
  {
   "abstract_inverted_index": {
@@ -5031,6 +5036,7 @@
     122
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": {
    "currency": "USD",
@@ -5374,7 +5380,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.9759731
+   "value": 0.97498786
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4415994385",
   "cited_by_count": 11,
@@ -5654,7 +5660,8 @@
     "ror": "https://ror.org/021nxhr62"
    }
   ],
-  "fwci": 7.8814,
+  "fwci": 7.6733,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -5800,9 +5807,9 @@
    {
     "doi": null,
     "id": "pmh:oai:doaj.org/article:94245afcfbd648c79669298b16af0f0f",
-    "is_accepted": false,
+    "is_accepted": true,
     "is_oa": false,
-    "is_published": false,
+    "is_published": true,
     "landing_page_url": "https://doaj.org/article/94245afcfbd648c79669298b16af0f0f",
     "license": null,
     "license_id": null,
@@ -5825,7 +5832,7 @@
      "listed_in": [],
      "type": "repository"
     },
-    "version": "submittedVersion"
+    "version": "publishedVersion"
    }
   ],
   "locations_count": 3,
@@ -6056,7 +6063,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-08T11:01:30.141942"
+  "updated_date": "2026-12-11T08:11:17.765722"
  },
  {
   "abstract_inverted_index": {
@@ -6348,6 +6355,7 @@
     48
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": {
    "currency": "USD",
@@ -7096,7 +7104,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.97592304
+   "value": 0.97591484
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4214816530",
   "cited_by_count": 94,
@@ -7305,7 +7313,8 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 5.5482,
+  "fwci": 5.5248,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -7455,9 +7464,9 @@
    {
     "doi": null,
     "id": "pmh:oai:doaj.org/article:5478123732944dab83b0789438134204",
-    "is_accepted": false,
+    "is_accepted": true,
     "is_oa": false,
-    "is_published": false,
+    "is_published": true,
     "landing_page_url": "https://doaj.org/article/5478123732944dab83b0789438134204",
     "license": null,
     "license_id": null,
@@ -7480,7 +7489,7 @@
      "listed_in": [],
      "type": "repository"
     },
-    "version": "submittedVersion"
+    "version": "publishedVersion"
    }
   ],
   "locations_count": 3,
@@ -7666,7 +7675,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-04T08:57:22.847569"
+  "updated_date": "2026-12-11T08:11:17.765722"
  },
  {
   "abstract_inverted_index": {
@@ -8060,6 +8069,7 @@
     148
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": {
    "currency": "USD",
@@ -9272,7 +9282,7 @@
      }
     ],
     "author": {
-     "display_name": "Mohammad Hafezi",
+     "display_name": "Mohammad Reza Hafezi",
      "id": "https://openalex.org/A5008265631",
      "observed_orcids": [
       "https://orcid.org/0000-0003-1679-4880"
@@ -9644,10 +9654,10 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.96461136
+   "value": 0.96443225
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4308203312",
-  "cited_by_count": 83,
+  "cited_by_count": 85,
   "cited_by_percentile_year": {
    "max": 99,
    "min": 98
@@ -9767,7 +9777,7 @@
   "countries_distinct_count": 1,
   "counts_by_year": [
    {
-    "cited_by_count": 27,
+    "cited_by_count": 29,
     "year": 2026
    },
    {
@@ -9831,7 +9841,8 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 4.4554,
+  "fwci": 4.4293,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -10113,9 +10124,9 @@
    {
     "doi": null,
     "id": "pmh:oai:doaj.org/article:52e46379345d4d928babbf37d286215a",
-    "is_accepted": false,
+    "is_accepted": true,
     "is_oa": false,
-    "is_published": false,
+    "is_published": true,
     "landing_page_url": "https://doaj.org/article/52e46379345d4d928babbf37d286215a",
     "license": null,
     "license_id": null,
@@ -10138,7 +10149,7 @@
      "listed_in": [],
      "type": "repository"
     },
-    "version": "submittedVersion"
+    "version": "publishedVersion"
    },
    {
     "doi": null,
@@ -10356,7 +10367,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-04T08:57:22.847569"
+  "updated_date": "2026-12-12T07:42:16.572039"
  },
  {
   "abstract_inverted_index": {
@@ -10658,6 +10669,7 @@
     82
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": {
    "currency": "USD",
@@ -11023,10 +11035,12 @@
      }
     ],
     "author": {
-     "display_name": "Christopher Monroe",
-     "id": null,
-     "observed_orcids": [],
-     "orcid": null,
+     "display_name": "Christopher R. Monroe",
+     "id": "https://openalex.org/A5005759724",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0551-3713"
+     ],
+     "orcid": "https://orcid.org/0000-0003-0551-3713",
      "type": null
     },
     "author_position": "middle",
@@ -11214,7 +11228,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
-   "value": 0.85494278
+   "value": 0.85154913
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4417178381",
   "cited_by_count": 5,
@@ -11357,7 +11371,8 @@
     "ror": "https://ror.org/011e9bt93"
    }
   ],
-  "fwci": 2.138,
+  "fwci": 2.0837,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -11716,7 +11731,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-01T09:48:08.866793"
+  "updated_date": "2026-12-13T07:27:06.082647"
  },
  {
   "abstract_inverted_index": {
@@ -12096,6 +12111,7 @@
     144
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -12301,7 +12317,9 @@
     },
     "author_position": "middle",
     "contributor_roles": [],
-    "countries": [],
+    "countries": [
+     "US"
+    ],
     "institutions": [],
     "is_corresponding": false,
     "raw_affiliation_strings": [
@@ -12329,7 +12347,9 @@
     },
     "author_position": "middle",
     "contributor_roles": [],
-    "countries": [],
+    "countries": [
+     "US"
+    ],
     "institutions": [],
     "is_corresponding": false,
     "raw_affiliation_strings": [
@@ -13099,6 +13119,7 @@
    }
   ],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -13418,7 +13439,7 @@
    }
   ],
   "type": "preprint",
-  "updated_date": "2026-12-06T13:09:03.798945"
+  "updated_date": "2026-12-14T07:07:11.269271"
  },
  {
   "abstract_inverted_index": {
@@ -13762,6 +13783,7 @@
     100
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": {
    "currency": "USD",
@@ -14959,10 +14981,10 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.95481407
+   "value": 0.95272236
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3203986501",
-  "cited_by_count": 57,
+  "cited_by_count": 56,
   "cited_by_percentile_year": {
    "max": 98,
    "min": 97
@@ -15089,7 +15111,7 @@
     "year": 2025
    },
    {
-    "cited_by_count": 11,
+    "cited_by_count": 10,
     "year": 2024
    },
    {
@@ -15156,7 +15178,8 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 3.9235,
+  "fwci": 3.8072,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -15663,7 +15686,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-04T08:57:22.847569"
+  "updated_date": "2026-12-11T08:11:17.765722"
  },
  {
   "abstract_inverted_index": {
@@ -16045,6 +16068,7 @@
     92
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": {
    "currency": "USD",
@@ -16324,10 +16348,12 @@
      }
     ],
     "author": {
-     "display_name": "Christopher Monroe",
-     "id": null,
-     "observed_orcids": [],
-     "orcid": null,
+     "display_name": "Christopher R. Monroe",
+     "id": "https://openalex.org/A5005759724",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0551-3713"
+     ],
+     "orcid": "https://orcid.org/0000-0003-0551-3713",
      "type": null
     },
     "author_position": "middle",
@@ -16484,7 +16510,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.93061
+   "value": 0.92874399
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4417267605",
   "cited_by_count": 17,
@@ -16717,7 +16743,8 @@
     "ror": "https://ror.org/02caytj08"
    }
   ],
-  "fwci": 3.2093,
+  "fwci": 3.1297,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -16858,9 +16885,9 @@
    {
     "doi": null,
     "id": "pmh:oai:doaj.org/article:8bfcd46606bf4527b45a1ee3427abdd6",
-    "is_accepted": false,
+    "is_accepted": true,
     "is_oa": false,
-    "is_published": false,
+    "is_published": true,
     "landing_page_url": "https://doaj.org/article/8bfcd46606bf4527b45a1ee3427abdd6",
     "license": null,
     "license_id": null,
@@ -16883,7 +16910,7 @@
      "listed_in": [],
      "type": "repository"
     },
-    "version": "submittedVersion"
+    "version": "publishedVersion"
    }
   ],
   "locations_count": 3,
@@ -17071,10 +17098,11 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-08T11:01:30.141942"
+  "updated_date": "2026-12-13T07:27:06.082647"
  },
  {
   "abstract_inverted_index": null,
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": {
    "currency": "USD",
@@ -18576,10 +18604,10 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.93267271
+   "value": 0.93421292
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4385556047",
-  "cited_by_count": 40,
+  "cited_by_count": 41,
   "cited_by_percentile_year": {
    "max": 97,
    "min": 96
@@ -18756,7 +18784,7 @@
   "countries_distinct_count": 3,
   "counts_by_year": [
    {
-    "cited_by_count": 19,
+    "cited_by_count": 20,
     "year": 2026
    },
    {
@@ -18847,7 +18875,8 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 3.0603,
+  "fwci": 3.0923,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -19143,7 +19172,6 @@
    "https://openalex.org/W3107463944",
    "https://openalex.org/W3110252421",
    "https://openalex.org/W3127557285",
-   "https://openalex.org/W3133657164",
    "https://openalex.org/W3135400847",
    "https://openalex.org/W3142878809",
    "https://openalex.org/W3146146328",
@@ -19157,6 +19185,7 @@
    "https://openalex.org/W3209967515",
    "https://openalex.org/W3210059693",
    "https://openalex.org/W4200629850",
+   "https://openalex.org/W4205738707",
    "https://openalex.org/W4214816530",
    "https://openalex.org/W4281651499",
    "https://openalex.org/W4292651864",
@@ -19232,7 +19261,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-05T11:01:43.913822"
+  "updated_date": "2026-12-14T07:07:11.269271"
  },
  {
   "abstract_inverted_index": {
@@ -19499,6 +19528,7 @@
     60
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -20704,6 +20734,7 @@
    }
   ],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -21262,6 +21293,7 @@
     101
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": {
    "currency": "USD",
@@ -21814,7 +21846,7 @@
    }
   ],
   "best_oa_location": {
-   "doi": null,
+   "doi": "https://doi.org/10.48550/arxiv.1605.02143",
    "id": "pmh:oai:arXiv.org:1605.02143",
    "is_accepted": false,
    "is_oa": true,
@@ -21857,13 +21889,13 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.92137876
+   "value": 0.92647099
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2369715877",
-  "cited_by_count": 54,
+  "cited_by_count": 56,
   "cited_by_percentile_year": {
-   "max": 95,
-   "min": 94
+   "max": 96,
+   "min": 95
   },
   "concepts": [
    {
@@ -22022,7 +22054,7 @@
     "year": 2020
    },
    {
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "year": 2019
    },
    {
@@ -22032,6 +22064,10 @@
    {
     "cited_by_count": 8,
     "year": 2017
+   },
+   {
+    "cited_by_count": 1,
+    "year": 2016
    }
   ],
   "created_date": "2016-06-24T00:00:00",
@@ -22054,7 +22090,8 @@
     "ror": "https://ror.org/000dswa46"
    }
   ],
-  "fwci": 2.8628,
+  "fwci": 2.9637,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -22071,6 +22108,7 @@
   "indexed_in": [
    "arxiv",
    "crossref",
+   "datacite",
    "pubmed"
   ],
   "institutions": [],
@@ -22200,7 +22238,7 @@
     "version": "publishedVersion"
    },
    {
-    "doi": null,
+    "doi": "https://doi.org/10.48550/arxiv.1605.02143",
     "id": "pmh:oai:arXiv.org:1605.02143",
     "is_accepted": false,
     "is_oa": true,
@@ -22412,7 +22450,6 @@
   ],
   "referenced_works_count": 31,
   "related_works": [
-   "https://openalex.org/W6891829496",
    "https://openalex.org/W7206292991",
    "https://openalex.org/W4385896546",
    "https://openalex.org/W1988243271",
@@ -22481,7 +22518,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-09T08:50:49.936800"
+  "updated_date": "2026-12-11T08:11:17.765722"
  },
  {
   "abstract_inverted_index": {
@@ -22561,6 +22598,7 @@
     11
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -23355,6 +23393,7 @@
   "doi": "https://doi.org/10.5281/zenodo.20028810",
   "funders": [],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -24036,6 +24075,7 @@
     159
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -24771,7 +24811,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
-   "value": 0.64256148
+   "value": 0.63817387
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7163904799",
   "cited_by_count": 1,
@@ -24948,7 +24988,8 @@
     "ror": "https://ror.org/01bj3aw27"
    }
   ],
-  "fwci": 0.7127,
+  "fwci": 0.6976,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -25163,7 +25204,7 @@
    "https://openalex.org/W3201153681",
    "https://openalex.org/W4388349967",
    "https://openalex.org/W1971092217",
-   "https://openalex.org/W7101814853",
+   "https://openalex.org/W7161295052",
    "https://openalex.org/W3138109497",
    "https://openalex.org/W1976340511",
    "https://openalex.org/W7166008777",
@@ -25228,7 +25269,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-11-30T10:53:49.223530"
+  "updated_date": "2026-12-11T08:11:17.765722"
  },
  {
   "abstract_inverted_index": {
@@ -25610,6 +25651,7 @@
     96
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -25648,7 +25690,7 @@
       "type": "education"
      }
     ],
-    "is_corresponding": false,
+    "is_corresponding": true,
     "raw_affiliation_strings": [
      "Duke Quantum Center , Department of Electrical and Computer Engineering and"
     ],
@@ -25988,7 +26030,9 @@
    "grobid_xml": "https://content.openalex.org/works/W7202180150.grobid-xml",
    "pdf": "https://content.openalex.org/works/W7202180150.pdf"
   },
-  "corresponding_author_ids": [],
+  "corresponding_author_ids": [
+   "https://openalex.org/A5058180003"
+  ],
   "corresponding_institution_ids": [
    "https://openalex.org/I170897317"
   ],
@@ -26010,6 +26054,7 @@
    }
   ],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -26318,7 +26363,7 @@
    }
   ],
   "type": "preprint",
-  "updated_date": "2026-11-24T14:10:38.155754"
+  "updated_date": "2026-12-13T07:27:06.082647"
  },
  {
   "abstract_inverted_index": {
@@ -26664,6 +26709,7 @@
     75
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": {
    "currency": "USD",
@@ -27265,6 +27311,7 @@
    }
   ],
   "fwci": 2.2076,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -28021,6 +28068,7 @@
     125
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -28063,7 +28111,7 @@
       "type": "facility"
      }
     ],
-    "is_corresponding": false,
+    "is_corresponding": true,
     "raw_affiliation_strings": [
      "Sandia National Laboratories , Albuquerque , New Mexico 87185 , USA"
     ],
@@ -28853,8 +28901,12 @@
    "grobid_xml": "https://content.openalex.org/works/W4392425980.grobid-xml",
    "pdf": "https://content.openalex.org/works/W4392425980.pdf"
   },
-  "corresponding_author_ids": [],
-  "corresponding_institution_ids": [],
+  "corresponding_author_ids": [
+   "https://openalex.org/A5066832775"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I4210104735"
+  ],
   "countries_distinct_count": 1,
   "counts_by_year": [
    {
@@ -28896,6 +28948,7 @@
    }
   ],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -29109,7 +29162,6 @@
    "https://openalex.org/W2260354700",
    "https://openalex.org/W3162314885",
    "https://openalex.org/W143999867",
-   "https://openalex.org/W7095864400",
    "https://openalex.org/W2951030528"
   ],
   "reviewed_by_count": 0,
@@ -29170,7 +29222,7 @@
    }
   ],
   "type": "preprint",
-  "updated_date": "2026-12-09T08:50:49.936800"
+  "updated_date": "2026-12-14T07:07:11.269271"
  },
  {
   "abstract_inverted_index": {
@@ -29648,6 +29700,7 @@
     187
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -29744,7 +29797,7 @@
       "type": "education"
      }
     ],
-    "is_corresponding": false,
+    "is_corresponding": true,
     "raw_affiliation_strings": [
      "Joint Quantum Institute, Departments of Physics and Electrical and Computer Engineering, University of Maryland, College Park, MD 20742, USA",
      "Joint Center for Quantum Information and Computer Science, NIST/University of Maryland, College Park, MD 20742, USA",
@@ -31219,8 +31272,15 @@
    "grobid_xml": "https://content.openalex.org/works/W4225722250.grobid-xml",
    "pdf": "https://content.openalex.org/works/W4225722250.pdf"
   },
-  "corresponding_author_ids": [],
-  "corresponding_institution_ids": [],
+  "corresponding_author_ids": [
+   "https://openalex.org/A5087226580"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I4210108409",
+   "https://openalex.org/I4210119158",
+   "https://openalex.org/I4210151733",
+   "https://openalex.org/I66946132"
+  ],
   "countries_distinct_count": 2,
   "counts_by_year": [
    {
@@ -31290,6 +31350,7 @@
    }
   ],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -31528,7 +31589,6 @@
    "https://openalex.org/W3025214758",
    "https://openalex.org/W3107463944",
    "https://openalex.org/W3127557285",
-   "https://openalex.org/W3133657164",
    "https://openalex.org/W3135400847",
    "https://openalex.org/W3142878809",
    "https://openalex.org/W3146146328",
@@ -31542,6 +31602,7 @@
    "https://openalex.org/W3209967515",
    "https://openalex.org/W3210059693",
    "https://openalex.org/W4200629850",
+   "https://openalex.org/W4205738707",
    "https://openalex.org/W4214816530",
    "https://openalex.org/W4281651499",
    "https://openalex.org/W4292651864",
@@ -31617,7 +31678,7 @@
    }
   ],
   "type": "preprint",
-  "updated_date": "2026-12-09T08:50:49.936800"
+  "updated_date": "2026-12-12T07:42:16.572039"
  },
  {
   "abstract_inverted_index": {
@@ -31937,6 +31998,7 @@
     81
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": {
    "currency": "USD",
@@ -32943,6 +33005,7 @@
    }
   ],
   "fwci": 0.6843,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -33596,6 +33659,7 @@
     56
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": {
    "currency": "USD",
@@ -33640,9 +33704,11 @@
     ],
     "author": {
      "display_name": "Tongcang Li",
-     "id": null,
-     "observed_orcids": [],
-     "orcid": null,
+     "id": "https://openalex.org/A5087211403",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3308-8718"
+     ],
+     "orcid": "https://orcid.org/0000-0003-3308-8718",
      "type": null
     },
     "author_position": "middle",
@@ -33693,8 +33759,8 @@
      }
     ],
     "author": {
-     "display_name": "A Chuang",
-     "id": null,
+     "display_name": "Alexander Chuang",
+     "id": "https://openalex.org/A5038261283",
      "observed_orcids": [],
      "orcid": null,
      "type": null
@@ -33823,7 +33889,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
-   "value": 0.67627269
+   "value": 0.67102201
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1739739489",
   "cited_by_count": 15,
@@ -34063,7 +34129,8 @@
     "ror": "https://ror.org/000dswa46"
    }
   ],
-  "fwci": 0.8814,
+  "fwci": 0.8679,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -34422,7 +34489,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-02T15:51:56.393564"
+  "updated_date": "2026-12-13T07:27:06.082647"
  },
  {
   "abstract_inverted_index": {
@@ -34868,6 +34935,7 @@
     167
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -35058,7 +35126,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
-   "value": 0.62053131
+   "value": 0.61658106
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4403714940",
   "cited_by_count": 7,
@@ -35161,7 +35229,8 @@
     "ror": "https://ror.org/01bj3aw27"
    }
   ],
-  "fwci": 0.713,
+  "fwci": 0.7035,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -35582,6 +35651,7 @@
     13
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": {
    "currency": "USD",
@@ -36770,7 +36840,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
-   "value": 0.5201364
+   "value": 0.51325225
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4390783182",
   "cited_by_count": 6,
@@ -36956,7 +37026,8 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 0.5116,
+  "fwci": 0.5025,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -37747,6 +37818,7 @@
     136
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -38633,6 +38705,7 @@
    }
   ],
   "fwci": 0.4578,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -39370,6 +39443,7 @@
     79
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": {
    "currency": "USD",
@@ -39825,6 +39899,7 @@
   "doi": "https://doi.org/10.1103/physreva.87.032105",
   "funders": [],
   "fwci": 0.5339,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -40230,6 +40305,7 @@
     2
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -40815,7 +40891,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
-   "value": 0.89437092
+   "value": 0.89267677
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3168195048",
   "cited_by_count": 5,
@@ -40959,7 +41035,8 @@
   "display_name": "Next-generation trapped-ion quantum computing system",
   "doi": "https://doi.org/10.1364/quantum.2023.qm3a.2",
   "funders": [],
-  "fwci": 2.1849,
+  "fwci": 2.1622,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -41848,6 +41925,7 @@
     302
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -42039,6 +42117,7 @@
   "doi": null,
   "funders": [],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -42300,6 +42379,7 @@
  },
  {
   "abstract_inverted_index": null,
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -42700,6 +42780,7 @@
   "doi": null,
   "funders": [],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -42933,6 +43014,7 @@
  },
  {
   "abstract_inverted_index": null,
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": {
    "currency": "USD",
@@ -43244,6 +43326,7 @@
   "doi": "https://doi.org/10.1103/physreva.87.039907",
   "funders": [],
   "fwci": 0.0,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -43500,6 +43583,7 @@
  },
  {
   "abstract_inverted_index": null,
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -43769,6 +43853,7 @@
   "doi": null,
   "funders": [],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -44007,6 +44092,7 @@
  },
  {
   "abstract_inverted_index": null,
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -44236,6 +44322,7 @@
   "doi": null,
   "funders": [],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -44468,6 +44555,7 @@
  },
  {
   "abstract_inverted_index": null,
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -44657,6 +44745,7 @@
   "doi": null,
   "funders": [],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -44885,6 +44974,7 @@
  },
  {
   "abstract_inverted_index": null,
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -45130,6 +45220,7 @@
   "doi": null,
   "funders": [],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -45363,6 +45454,7 @@
  },
  {
   "abstract_inverted_index": null,
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -45624,6 +45716,7 @@
   "doi": null,
   "funders": [],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -45867,6 +45960,7 @@
  },
  {
   "abstract_inverted_index": null,
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -46086,6 +46180,7 @@
   "doi": null,
   "funders": [],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -46307,6 +46402,7 @@
  },
  {
   "abstract_inverted_index": null,
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -46512,6 +46608,7 @@
   "doi": null,
   "funders": [],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -46690,7 +46787,7 @@
    "https://openalex.org/W2342058389",
    "https://openalex.org/W3048823675",
    "https://openalex.org/W3021178370",
-   "https://openalex.org/W6961221721",
+   "https://openalex.org/W3195124448",
    "https://openalex.org/W3035266114"
   ],
   "reviewed_by_count": 0,
@@ -46751,10 +46848,11 @@
    }
   ],
   "type": "conference-abstract",
-  "updated_date": "2026-11-24T14:10:38.155754"
+  "updated_date": "2026-12-11T08:11:17.765722"
  },
  {
   "abstract_inverted_index": null,
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -46931,7 +47029,7 @@
     "acted_on_behalf_of": [],
     "affiliations": [],
     "author": {
-     "display_name": "Mohammad Hafezi",
+     "display_name": "Mohammad Reza Hafezi",
      "id": "https://openalex.org/A5008265631",
      "observed_orcids": [
       "https://orcid.org/0000-0003-1679-4880"
@@ -47065,6 +47163,7 @@
   "doi": null,
   "funders": [],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -47303,10 +47402,11 @@
    }
   ],
   "type": "conference-abstract",
-  "updated_date": "2026-11-24T14:10:38.155754"
+  "updated_date": "2026-12-12T07:42:16.572039"
  },
  {
   "abstract_inverted_index": null,
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -47666,6 +47766,7 @@
   "doi": null,
   "funders": [],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -47898,6 +47999,7 @@
  },
  {
   "abstract_inverted_index": null,
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -48227,6 +48329,7 @@
   "doi": "https://doi.org/10.26226/m.6275705766d5dcf63a311383",
   "funders": [],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -48515,6 +48618,7 @@
     24
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -48895,6 +48999,7 @@
   "doi": "https://doi.org/10.1364/cleo_at.2024.jw2a.91",
   "funders": [],
   "fwci": 0.0,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -49237,6 +49342,7 @@
     21
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -49374,6 +49480,7 @@
   "doi": "https://doi.org/10.1364/ofc.2025.m1a.3",
   "funders": [],
   "fwci": 0.0,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -49606,6 +49713,7 @@
  },
  {
   "abstract_inverted_index": null,
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -49781,6 +49889,7 @@
   "doi": "https://doi.org/10.26081/k6nt82",
   "funders": [],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -50238,6 +50347,7 @@
     34
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -50606,6 +50716,7 @@
    }
   ],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -50861,6 +50972,7 @@
  },
  {
   "abstract_inverted_index": null,
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": {
    "currency": "USD",
@@ -51058,6 +51170,7 @@
   "doi": "https://doi.org/10.1038/d41586-026-01702-6",
   "funders": [],
   "fwci": 0.0,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": false,
    "pdf": false
@@ -51742,6 +51855,7 @@
     119
    ]
   },
+  "ai_disclosure": null,
   "alternate_titles": [],
   "apc_list": null,
   "apc_paid": null,
@@ -51780,7 +51894,7 @@
       "type": "education"
      }
     ],
-    "is_corresponding": false,
+    "is_corresponding": true,
     "raw_affiliation_strings": [
      "Duke Quantum Center , Department of Electrical and Computer Engineering and"
     ],
@@ -52085,7 +52199,36 @@
     "raw_orcid": null
    }
   ],
-  "awards": [],
+  "awards": [
+   {
+    "display_name": "Software-Tailored Architecture for Quantum Co-Design (STAQ)",
+    "funder_award_id": "2325080",
+    "funder_display_name": "National Science Foundation",
+    "funder_id": "https://openalex.org/F4320306076",
+    "id": "https://openalex.org/G1850916760"
+   },
+   {
+    "display_name": "QLCI-CI: NSF Quantum Leap Challenge Institute for Robust Quantum Simulation",
+    "funder_award_id": "2120757",
+    "funder_display_name": "National Science Foundation",
+    "funder_id": "https://openalex.org/F4320306076",
+    "id": "https://openalex.org/G2697164521"
+   },
+   {
+    "display_name": null,
+    "funder_award_id": "DE-SCL0000121",
+    "funder_display_name": "Office of Science",
+    "funder_id": "https://openalex.org/F4320332359",
+    "id": "https://openalex.org/G8616913"
+   },
+   {
+    "display_name": "QLCI: Institute for Robust Quantum Simulation (RQS)",
+    "funder_award_id": "2553574",
+    "funder_display_name": "National Science Foundation",
+    "funder_id": "https://openalex.org/F4320306076",
+    "id": "https://openalex.org/G9001307755"
+   }
+  ],
   "best_oa_location": {
    "doi": "https://doi.org/10.48550/arxiv.2612.08274",
    "id": "pmh:oai:arXiv.org:2612.08274",
@@ -52298,7 +52441,9 @@
    "grobid_xml": "https://content.openalex.org/works/W7247811830.grobid-xml",
    "pdf": "https://content.openalex.org/works/W7247811830.pdf"
   },
-  "corresponding_author_ids": [],
+  "corresponding_author_ids": [
+   "https://openalex.org/A5058180003"
+  ],
   "corresponding_institution_ids": [
    "https://openalex.org/I170897317"
   ],
@@ -52307,8 +52452,25 @@
   "created_date": "2026-12-08T00:00:00",
   "display_name": "Robust single-shot parity measurement of a bosonic mode",
   "doi": "https://doi.org/10.48550/arxiv.2612.08274",
-  "funders": [],
+  "funders": [
+   {
+    "display_name": "National Science Foundation",
+    "id": "https://openalex.org/F4320306076",
+    "ror": "https://ror.org/021nxhr62"
+   },
+   {
+    "display_name": "U.S. Department of Energy",
+    "id": "https://openalex.org/F4320306084",
+    "ror": "https://ror.org/01bj3aw27"
+   },
+   {
+    "display_name": "Office of Science",
+    "id": "https://openalex.org/F4320332359",
+    "ror": "https://ror.org/00mmn6b08"
+   }
+  ],
   "fwci": null,
+  "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
    "pdf": true
@@ -52607,6 +52769,1231 @@
    }
   ],
   "type": "preprint",
-  "updated_date": "2026-12-09T08:50:49.936800"
+  "updated_date": "2026-12-13T07:27:06.082647"
+ },
+ {
+  "abstract_inverted_index": {
+   "171Yb+": [
+    21
+   ],
+   "Experimental": [
+    0
+   ],
+   "Lamb-Dicke": [
+    113
+   ],
+   "Parity": [
+    23
+   ],
+   "SNAP": [
+    169
+   ],
+   "These": [
+    145
+   ],
+   "Unlike": [
+    70
+   ],
+   "We": [
+    43,
+    115
+   ],
+   "Wigner": [
+    32
+   ],
+   "a": [
+    10,
+    18,
+    45,
+    57,
+    125
+   ],
+   "an": [
+    54,
+    81,
+    154,
+    163
+   ],
+   "and": [
+    2,
+    37,
+    64,
+    92,
+    158,
+    171
+   ],
+   "approximation.": [
+    114
+   ],
+   "as": [
+    150,
+    165,
+    167
+   ],
+   "at": [
+    132
+   ],
+   "auxiliary": [
+    82
+   ],
+   "basis": [
+    152
+   ],
+   "be": [
+    148
+   ],
+   "between": [
+    156
+   ],
+   "bit": [
+    161
+   ],
+   "bosonic": [
+    11,
+    26
+   ],
+   "can": [
+    147
+   ],
+   "complex": [
+    105
+   ],
+   "contrast": [
+    141
+   ],
+   "create": [
+    102
+   ],
+   "data": [
+    1
+   ],
+   "demonstrate": [
+    117
+   ],
+   "design": [
+    44
+   ],
+   "direct": [
+    29
+   ],
+   "dispersive": [
+    78
+   ],
+   "displacement": [
+    35
+   ],
+   "do": [
+    108
+   ],
+   "drives": [
+    87
+   ],
+   "elements,": [
+    97
+   ],
+   "enable": [
+    28
+   ],
+   "enabling": [
+    168
+   ],
+   "exact": [
+    95
+   ],
+   "existing": [
+    71
+   ],
+   "experimentally": [
+    116
+   ],
+   "faster,": [
+    103
+   ],
+   "find": [
+    65
+   ],
+   "first": [
+    90
+   ],
+   "fitted": [
+    143
+   ],
+   "for": [
+    5,
+    153
+   ],
+   "functions,": [
+    33
+   ],
+   "gates": [
+    170
+   ],
+   "heating": [
+    131
+   ],
+   "iSWAP†": [
+    155
+   ],
+   "independently": [
+    134
+   ],
+   "ion,": [
+    128
+   ],
+   "ion.": [
+    22
+   ],
+   "it": [
+    99
+   ],
+   "its": [
+    66,
+    94
+   ],
+   "joint-parity": [
+    173
+   ],
+   "less": [
+    104
+   ],
+   "limit.": [
+    69
+   ],
+   "making": [
+    98
+   ],
+   "mappings": [
+    106,
+    146
+   ],
+   "maps": [
+    50
+   ],
+   "matrix": [
+    96
+   ],
+   "measured": [
+    135,
+    139
+   ],
+   "measurement": [
+    8
+   ],
+   "measurement-based": [
+    38
+   ],
+   "measurements": [
+    24
+   ],
+   "measurements.": [
+    174
+   ],
+   "method": [
+    48,
+    119
+   ],
+   "mode": [
+    12,
+    123
+   ],
+   "mode,": [
+    84
+   ],
+   "modes": [
+    27
+   ],
+   "motional": [
+    83,
+    122,
+    130
+   ],
+   "multimode": [
+    172
+   ],
+   "nonclassical": [
+    41
+   ],
+   "not": [
+    109
+   ],
+   "of": [
+    9,
+    25,
+    31,
+    40,
+    53,
+    124,
+    162
+   ],
+   "on": [
+    17,
+    77,
+    111,
+    120
+   ],
+   "one": [
+    121
+   ],
+   "onto": [
+    56
+   ],
+   "or": [
+    80
+   ],
+   "oscillator": [
+    55
+   ],
+   "oscillator,": [
+    164
+   ],
+   "our": [
+    85
+   ],
+   "parameters.": [
+    144
+   ],
+   "parity": [
+    7,
+    52,
+    140,
+    160
+   ],
+   "parity-readout": [
+    73
+   ],
+   "phase-modulated": [
+    60
+   ],
+   "possible": [
+    100
+   ],
+   "preparation": [
+    39
+   ],
+   "protocol": [
+    86
+   ],
+   "pulse": [
+    3
+   ],
+   "pulses": [
+    16
+   ],
+   "pulses,": [
+    63
+   ],
+   "quantum": [
+    67
+   ],
+   "quantum-enhanced": [
+    34
+   ],
+   "qubit": [
+    58
+   ],
+   "rate": [
+    136
+   ],
+   "rely": [
+    76,
+    110
+   ],
+   "reproduces": [
+    137
+   ],
+   "resonant": [
+    14,
+    61,
+    89
+   ],
+   "robust": [
+    46
+   ],
+   "sampling": [
+    30
+   ],
+   "schemes,": [
+    74
+   ],
+   "sensing,": [
+    36
+   ],
+   "sequences": [
+    4
+   ],
+   "shifts": [
+    79
+   ],
+   "sideband": [
+    15,
+    62,
+    91
+   ],
+   "single": [
+    19,
+    126
+   ],
+   "single-shot": [
+    6,
+    47
+   ],
+   "speed": [
+    68
+   ],
+   "spins": [
+    157
+   ],
+   "states.": [
+    42
+   ],
+   "that": [
+    49,
+    107
+   ],
+   "the": [
+    51,
+    88,
+    112,
+    118,
+    133,
+    138,
+    151,
+    159
+   ],
+   "to": [
+    101
+   ],
+   "trapped": [
+    20,
+    127
+   ],
+   "trapped-ion": [
+    72
+   ],
+   "used": [
+    149
+   ],
+   "uses": [
+    93
+   ],
+   "using": [
+    13,
+    59
+   ],
+   "well": [
+    166
+   ],
+   "where": [
+    129
+   ],
+   "which": [
+    75
+   ],
+   "without": [
+    142
+   ]
+  },
+  "ai_disclosure": null,
+  "alternate_titles": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "authorships": [
+   {
+    "acted_on_behalf_of": [],
+    "affiliations": [
+     {
+      "institution_ids": [
+       "https://openalex.org/I170897317"
+      ],
+      "raw_affiliation_string": "Duke University"
+     }
+    ],
+    "author": {
+     "display_name": "Joseph M. Ryan",
+     "id": "https://openalex.org/A5058180003",
+     "observed_orcids": [],
+     "orcid": null,
+     "type": null
+    },
+    "author_position": "first",
+    "contributor_roles": [],
+    "countries": [
+     "US"
+    ],
+    "institutions": [
+     {
+      "country_code": "US",
+      "display_name": "Duke University",
+      "id": "https://openalex.org/I170897317",
+      "lineage": [
+       "https://openalex.org/I170897317"
+      ],
+      "ror": "https://ror.org/00py81415",
+      "type": "education"
+     }
+    ],
+    "is_corresponding": false,
+    "raw_affiliation_strings": [
+     "Duke University"
+    ],
+    "raw_author_name": "Ryan, Joseph M.",
+    "raw_orcid": "https://orcid.org/0009-0003-1864-7873"
+   },
+   {
+    "acted_on_behalf_of": [],
+    "affiliations": [
+     {
+      "institution_ids": [
+       "https://openalex.org/I170897317"
+      ],
+      "raw_affiliation_string": "Duke University"
+     }
+    ],
+    "author": {
+     "display_name": "Bahaa Harraz",
+     "id": "https://openalex.org/A5047392646",
+     "observed_orcids": [],
+     "orcid": null,
+     "type": null
+    },
+    "author_position": "middle",
+    "contributor_roles": [],
+    "countries": [
+     "US"
+    ],
+    "institutions": [
+     {
+      "country_code": "US",
+      "display_name": "Duke University",
+      "id": "https://openalex.org/I170897317",
+      "lineage": [
+       "https://openalex.org/I170897317"
+      ],
+      "ror": "https://ror.org/00py81415",
+      "type": "education"
+     }
+    ],
+    "is_corresponding": false,
+    "raw_affiliation_strings": [
+     "Duke University"
+    ],
+    "raw_author_name": "Harraz, Bahaa",
+    "raw_orcid": "https://orcid.org/0009-0001-4630-892X"
+   },
+   {
+    "acted_on_behalf_of": [],
+    "affiliations": [
+     {
+      "institution_ids": [
+       "https://openalex.org/I170897317"
+      ],
+      "raw_affiliation_string": "Duke University"
+     }
+    ],
+    "author": {
+     "display_name": "Keqin Yan",
+     "id": "https://openalex.org/A5159798131",
+     "observed_orcids": [
+      "https://orcid.org/0009-0005-2739-9829"
+     ],
+     "orcid": "https://orcid.org/0009-0005-2739-9829",
+     "type": null
+    },
+    "author_position": "middle",
+    "contributor_roles": [],
+    "countries": [
+     "US"
+    ],
+    "institutions": [
+     {
+      "country_code": "US",
+      "display_name": "Duke University",
+      "id": "https://openalex.org/I170897317",
+      "lineage": [
+       "https://openalex.org/I170897317"
+      ],
+      "ror": "https://ror.org/00py81415",
+      "type": "education"
+     }
+    ],
+    "is_corresponding": false,
+    "raw_affiliation_strings": [
+     "Duke University"
+    ],
+    "raw_author_name": "Yan, Keqin",
+    "raw_orcid": "https://orcid.org/0009-0005-2739-9829"
+   },
+   {
+    "acted_on_behalf_of": [],
+    "affiliations": [
+     {
+      "institution_ids": [
+       "https://openalex.org/I170897317"
+      ],
+      "raw_affiliation_string": "Duke University"
+     }
+    ],
+    "author": {
+     "display_name": "Vivian Zhang",
+     "id": "https://openalex.org/A5103114370",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3282-5766"
+     ],
+     "orcid": "https://orcid.org/0000-0002-3282-5766",
+     "type": null
+    },
+    "author_position": "middle",
+    "contributor_roles": [],
+    "countries": [
+     "US"
+    ],
+    "institutions": [
+     {
+      "country_code": "US",
+      "display_name": "Duke University",
+      "id": "https://openalex.org/I170897317",
+      "lineage": [
+       "https://openalex.org/I170897317"
+      ],
+      "ror": "https://ror.org/00py81415",
+      "type": "education"
+     }
+    ],
+    "is_corresponding": false,
+    "raw_affiliation_strings": [
+     "Duke University"
+    ],
+    "raw_author_name": "Zhang, Vivian Ni",
+    "raw_orcid": "https://orcid.org/0009-0001-9462-9867"
+   },
+   {
+    "acted_on_behalf_of": [],
+    "affiliations": [
+     {
+      "institution_ids": [
+       "https://openalex.org/I170897317"
+      ],
+      "raw_affiliation_string": "Duke University"
+     }
+    ],
+    "author": {
+     "display_name": "Yichao Yu",
+     "id": "https://openalex.org/A5103113625",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7110-3678"
+     ],
+     "orcid": "https://orcid.org/0000-0002-7110-3678",
+     "type": null
+    },
+    "author_position": "middle",
+    "contributor_roles": [],
+    "countries": [
+     "US"
+    ],
+    "institutions": [
+     {
+      "country_code": "US",
+      "display_name": "Duke University",
+      "id": "https://openalex.org/I170897317",
+      "lineage": [
+       "https://openalex.org/I170897317"
+      ],
+      "ror": "https://ror.org/00py81415",
+      "type": "education"
+     }
+    ],
+    "is_corresponding": false,
+    "raw_affiliation_strings": [
+     "Duke University"
+    ],
+    "raw_author_name": "Yu, Yichao",
+    "raw_orcid": "https://orcid.org/0000-0002-7110-3678"
+   },
+   {
+    "acted_on_behalf_of": [],
+    "affiliations": [
+     {
+      "institution_ids": [
+       "https://openalex.org/I4210119158"
+      ],
+      "raw_affiliation_string": "IonQ (United States)"
+     }
+    ],
+    "author": {
+     "display_name": "Christopher R. Monroe",
+     "id": "https://openalex.org/A5005759724",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0551-3713"
+     ],
+     "orcid": "https://orcid.org/0000-0003-0551-3713",
+     "type": null
+    },
+    "author_position": "middle",
+    "contributor_roles": [],
+    "countries": [
+     "US"
+    ],
+    "institutions": [
+     {
+      "country_code": "US",
+      "display_name": "IonQ (United States)",
+      "id": "https://openalex.org/I4210119158",
+      "lineage": [
+       "https://openalex.org/I4210119158"
+      ],
+      "ror": "https://ror.org/02ft1jb97",
+      "type": "company"
+     }
+    ],
+    "is_corresponding": false,
+    "raw_affiliation_strings": [
+     "IonQ (United States)"
+    ],
+    "raw_author_name": "Monroe, Christopher",
+    "raw_orcid": "https://orcid.org/0000-0003-0551-3713"
+   },
+   {
+    "acted_on_behalf_of": [],
+    "affiliations": [
+     {
+      "institution_ids": [
+       "https://openalex.org/I170897317"
+      ],
+      "raw_affiliation_string": "Duke University"
+     }
+    ],
+    "author": {
+     "display_name": "Alexander E. Kozhanov",
+     "id": "https://openalex.org/A5029692182",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1324-1332"
+     ],
+     "orcid": "https://orcid.org/0000-0003-1324-1332",
+     "type": null
+    },
+    "author_position": "middle",
+    "contributor_roles": [],
+    "countries": [
+     "US"
+    ],
+    "institutions": [
+     {
+      "country_code": "US",
+      "display_name": "Duke University",
+      "id": "https://openalex.org/I170897317",
+      "lineage": [
+       "https://openalex.org/I170897317"
+      ],
+      "ror": "https://ror.org/00py81415",
+      "type": "education"
+     }
+    ],
+    "is_corresponding": false,
+    "raw_affiliation_strings": [
+     "Duke University"
+    ],
+    "raw_author_name": "Kozhanov, Alexander",
+    "raw_orcid": "https://orcid.org/0000-0003-1324-1332"
+   },
+   {
+    "acted_on_behalf_of": [],
+    "affiliations": [
+     {
+      "institution_ids": [
+       "https://openalex.org/I170897317"
+      ],
+      "raw_affiliation_string": "Duke University"
+     }
+    ],
+    "author": {
+     "display_name": "Crystal Noel",
+     "id": "https://openalex.org/A5063874922",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2977-2747"
+     ],
+     "orcid": "https://orcid.org/0000-0002-2977-2747",
+     "type": null
+    },
+    "author_position": "last",
+    "contributor_roles": [],
+    "countries": [
+     "US"
+    ],
+    "institutions": [
+     {
+      "country_code": "US",
+      "display_name": "Duke University",
+      "id": "https://openalex.org/I170897317",
+      "lineage": [
+       "https://openalex.org/I170897317"
+      ],
+      "ror": "https://ror.org/00py81415",
+      "type": "education"
+     }
+    ],
+    "is_corresponding": false,
+    "raw_affiliation_strings": [
+     "Duke University"
+    ],
+    "raw_author_name": "Noel, Crystal",
+    "raw_orcid": "https://orcid.org/0000-0002-2977-2747"
+   }
+  ],
+  "awards": [],
+  "best_oa_location": {
+   "doi": "https://doi.org/10.7924/r4r605",
+   "id": "doi:10.7924/r4r605",
+   "is_accepted": false,
+   "is_oa": true,
+   "is_published": false,
+   "landing_page_url": "https://doi.org/10.7924/r4r605",
+   "license": "public-domain",
+   "license_id": "https://openalex.org/licenses/public-domain",
+   "pdf_url": null,
+   "raw_source_name": null,
+   "raw_type": "Dataset",
+   "source": {
+    "display_name": "Johns Hopkins Research Data Repository",
+    "host_organization": "https://openalex.org/I145311948",
+    "host_organization_lineage": [
+     "https://openalex.org/I145311948"
+    ],
+    "host_organization_lineage_names": [],
+    "host_organization_name": "Johns Hopkins University",
+    "id": "https://openalex.org/S4363607694",
+    "is_core": false,
+    "is_in_doaj": false,
+    "is_oa": false,
+    "is_suspected_hijacked": false,
+    "issn": null,
+    "issn_l": null,
+    "listed_in": [],
+    "type": "repository"
+   },
+   "version": null
+  },
+  "biblio": {
+   "first_page": null,
+   "issue": null,
+   "last_page": null,
+   "volume": null
+  },
+  "child_works_count": 0,
+  "citation_normalized_percentile": null,
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7249937086",
+  "cited_by_count": 0,
+  "cited_by_percentile_year": null,
+  "concepts": [
+   {
+    "display_name": "Sideband",
+    "id": "https://openalex.org/C2776499502",
+    "level": 3,
+    "score": 0.6873000264167786,
+    "wikidata": "https://www.wikidata.org/wiki/Q2267009"
+   },
+   {
+    "display_name": "Parity (physics)",
+    "id": "https://openalex.org/C2777151079",
+    "level": 2,
+    "score": 0.6633999943733215,
+    "wikidata": "https://www.wikidata.org/wiki/Q141160"
+   },
+   {
+    "display_name": "Physics",
+    "id": "https://openalex.org/C121332964",
+    "level": 0,
+    "score": 0.6190999746322632,
+    "wikidata": "https://www.wikidata.org/wiki/Q413"
+   },
+   {
+    "display_name": "Qubit",
+    "id": "https://openalex.org/C203087015",
+    "level": 3,
+    "score": 0.5817000269889832,
+    "wikidata": "https://www.wikidata.org/wiki/Q378201"
+   },
+   {
+    "display_name": "Spins",
+    "id": "https://openalex.org/C2778870898",
+    "level": 2,
+    "score": 0.572700023651123,
+    "wikidata": "https://www.wikidata.org/wiki/Q7577658"
+   },
+   {
+    "display_name": "Quantum mechanics",
+    "id": "https://openalex.org/C62520636",
+    "level": 1,
+    "score": 0.46779999136924744,
+    "wikidata": "https://www.wikidata.org/wiki/Q944"
+   },
+   {
+    "display_name": "Parity bit",
+    "id": "https://openalex.org/C131521367",
+    "level": 2,
+    "score": 0.4065999984741211,
+    "wikidata": "https://www.wikidata.org/wiki/Q625502"
+   },
+   {
+    "display_name": "Quantum",
+    "id": "https://openalex.org/C84114770",
+    "level": 2,
+    "score": 0.4016000032424927,
+    "wikidata": "https://www.wikidata.org/wiki/Q46344"
+   },
+   {
+    "display_name": "Multi-mode optical fiber",
+    "id": "https://openalex.org/C101645829",
+    "level": 3,
+    "score": 0.3919000029563904,
+    "wikidata": "https://www.wikidata.org/wiki/Q1781857"
+   },
+   {
+    "display_name": "Algorithm",
+    "id": "https://openalex.org/C11413529",
+    "level": 1,
+    "score": 0.3248000144958496,
+    "wikidata": "https://www.wikidata.org/wiki/Q8366"
+   },
+   {
+    "display_name": "Basis (linear algebra)",
+    "id": "https://openalex.org/C12426560",
+    "level": 2,
+    "score": 0.32170000672340393,
+    "wikidata": "https://www.wikidata.org/wiki/Q189569"
+   },
+   {
+    "display_name": "Realization (probability)",
+    "id": "https://openalex.org/C2781089630",
+    "level": 2,
+    "score": 0.30550000071525574,
+    "wikidata": "https://www.wikidata.org/wiki/Q21856745"
+   },
+   {
+    "display_name": "Asymmetry",
+    "id": "https://openalex.org/C38976095",
+    "level": 2,
+    "score": 0.2924000024795532,
+    "wikidata": "https://www.wikidata.org/wiki/Q752641"
+   },
+   {
+    "display_name": "Single-mode optical fiber",
+    "id": "https://openalex.org/C180861198",
+    "level": 3,
+    "score": 0.2888999879360199,
+    "wikidata": "https://www.wikidata.org/wiki/Q3503585"
+   },
+   {
+    "display_name": "Statistical physics",
+    "id": "https://openalex.org/C121864883",
+    "level": 1,
+    "score": 0.2881999909877777,
+    "wikidata": "https://www.wikidata.org/wiki/Q677916"
+   },
+   {
+    "display_name": "Mathematics",
+    "id": "https://openalex.org/C33923547",
+    "level": 0,
+    "score": 0.2809000015258789,
+    "wikidata": "https://www.wikidata.org/wiki/Q395"
+   },
+   {
+    "display_name": "Computational physics",
+    "id": "https://openalex.org/C30475298",
+    "level": 1,
+    "score": 0.2687999904155731,
+    "wikidata": "https://www.wikidata.org/wiki/Q909554"
+   },
+   {
+    "display_name": "Quantum computer",
+    "id": "https://openalex.org/C58053490",
+    "level": 3,
+    "score": 0.2628999948501587,
+    "wikidata": "https://www.wikidata.org/wiki/Q176555"
+   },
+   {
+    "display_name": "Compatible sideband transmission",
+    "id": "https://openalex.org/C72419100",
+    "level": 4,
+    "score": 0.26080000400543213,
+    "wikidata": "https://www.wikidata.org/wiki/Q5156161"
+   },
+   {
+    "display_name": "Motional narrowing",
+    "id": "https://openalex.org/C2777094241",
+    "level": 3,
+    "score": 0.25780001282691956,
+    "wikidata": "https://www.wikidata.org/wiki/Q6917815"
+   },
+   {
+    "display_name": "Density matrix",
+    "id": "https://openalex.org/C56911000",
+    "level": 3,
+    "score": 0.2563999891281128,
+    "wikidata": "https://www.wikidata.org/wiki/Q831774"
+   },
+   {
+    "display_name": "Quantum decoherence",
+    "id": "https://openalex.org/C122527463",
+    "level": 3,
+    "score": 0.25519999861717224,
+    "wikidata": "https://www.wikidata.org/wiki/Q578430"
+   },
+   {
+    "display_name": "Adiabatic process",
+    "id": "https://openalex.org/C109663097",
+    "level": 2,
+    "score": 0.25279998779296875,
+    "wikidata": "https://www.wikidata.org/wiki/Q182453"
+   },
+   {
+    "display_name": "Quantum error correction",
+    "id": "https://openalex.org/C51003876",
+    "level": 4,
+    "score": 0.25,
+    "wikidata": "https://www.wikidata.org/wiki/Q1536431"
+   }
+  ],
+  "content_urls": null,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "countries_distinct_count": 1,
+  "counts_by_year": [],
+  "created_date": "2026-12-10T00:00:00",
+  "display_name": "Data from: Robust single-shot parity measurement of a bosonic mode",
+  "doi": "https://doi.org/10.7924/r4r605",
+  "funders": [],
+  "fwci": null,
+  "has_ai_disclosure": false,
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "has_fulltext": false,
+  "id": "https://openalex.org/W7249937086",
+  "ids": {
+   "doi": "https://doi.org/10.7924/r4r605",
+   "openalex": "https://openalex.org/W7249937086"
+  },
+  "indexed_in": [
+   "datacite"
+  ],
+  "institutions": [],
+  "institutions_distinct_count": 2,
+  "is_authors_truncated": false,
+  "is_paratext": false,
+  "is_pulled": false,
+  "is_retracted": false,
+  "is_traditional": false,
+  "is_xpac": false,
+  "keywords": [
+   {
+    "display_name": "parity measurement",
+    "id": "https://openalex.org/keywords/parity-measurement",
+    "score": 0.8259999752044678
+   },
+   {
+    "display_name": "bosonic modes",
+    "id": "https://openalex.org/keywords/bosonic-modes",
+    "score": 0.8289999961853027
+   },
+   {
+    "display_name": "171Yb+ ions",
+    "id": "https://openalex.org/keywords/171yb-ions",
+    "score": 0.9210000038146973
+   },
+   {
+    "display_name": "quantum speed limit",
+    "id": "https://openalex.org/keywords/quantum-speed-limit",
+    "score": 0.7870000004768372
+   },
+   {
+    "display_name": "motional heating",
+    "id": "https://openalex.org/keywords/motional-heating",
+    "score": 0.9160000085830688
+   },
+   {
+    "display_name": "iSWAP gate",
+    "id": "https://openalex.org/keywords/iswap-gate",
+    "score": 0.7059999704360962
+   },
+   {
+    "display_name": "displacement sensing",
+    "id": "https://openalex.org/keywords/displacement-sensing",
+    "score": 0.6449999809265137
+   }
+  ],
+  "language": "en",
+  "lineage": [
+   "https://openalex.org/W7249937086"
+  ],
+  "locations": [
+   {
+    "doi": "https://doi.org/10.7924/r4r605",
+    "id": "doi:10.7924/r4r605",
+    "is_accepted": false,
+    "is_oa": true,
+    "is_published": false,
+    "landing_page_url": "https://doi.org/10.7924/r4r605",
+    "license": "public-domain",
+    "license_id": "https://openalex.org/licenses/public-domain",
+    "pdf_url": null,
+    "raw_source_name": null,
+    "raw_type": "Dataset",
+    "source": {
+     "display_name": "Johns Hopkins Research Data Repository",
+     "host_organization": "https://openalex.org/I145311948",
+     "host_organization_lineage": [
+      "https://openalex.org/I145311948"
+     ],
+     "host_organization_lineage_names": [],
+     "host_organization_name": "Johns Hopkins University",
+     "id": "https://openalex.org/S4363607694",
+     "is_core": false,
+     "is_in_doaj": false,
+     "is_oa": false,
+     "is_suspected_hijacked": false,
+     "issn": null,
+     "issn_l": null,
+     "listed_in": [],
+     "type": "repository"
+    },
+    "version": null
+   }
+  ],
+  "locations_count": 1,
+  "mesh": [],
+  "open_access": {
+   "any_repository_has_fulltext": true,
+   "is_oa": true,
+   "oa_status": "green",
+   "oa_url": "https://doi.org/10.7924/r4r605"
+  },
+  "parent_works": [],
+  "primary_location": {
+   "doi": "https://doi.org/10.7924/r4r605",
+   "id": "doi:10.7924/r4r605",
+   "is_accepted": false,
+   "is_oa": true,
+   "is_published": false,
+   "landing_page_url": "https://doi.org/10.7924/r4r605",
+   "license": "public-domain",
+   "license_id": "https://openalex.org/licenses/public-domain",
+   "pdf_url": null,
+   "raw_source_name": null,
+   "raw_type": "Dataset",
+   "source": {
+    "display_name": "Johns Hopkins Research Data Repository",
+    "host_organization": "https://openalex.org/I145311948",
+    "host_organization_lineage": [
+     "https://openalex.org/I145311948"
+    ],
+    "host_organization_lineage_names": [],
+    "host_organization_name": "Johns Hopkins University",
+    "id": "https://openalex.org/S4363607694",
+    "is_core": false,
+    "is_in_doaj": false,
+    "is_oa": false,
+    "is_suspected_hijacked": false,
+    "issn": null,
+    "issn_l": null,
+    "listed_in": [],
+    "type": "repository"
+   },
+   "version": null
+  },
+  "primary_topic": {
+   "display_name": "Quantum Information and Cryptography",
+   "domain": {
+    "display_name": "Physical Sciences",
+    "id": "https://openalex.org/domains/3"
+   },
+   "field": {
+    "display_name": "Physics and Astronomy",
+    "id": "https://openalex.org/fields/31"
+   },
+   "id": "https://openalex.org/T10020",
+   "score": 0.8076000213623047,
+   "subfield": {
+    "display_name": "Atomic and Molecular Physics, and Optics",
+    "id": "https://openalex.org/subfields/3107"
+   }
+  },
+  "publication_date": "2026-12-09",
+  "publication_date_precision": "day",
+  "publication_year": 2026,
+  "pull_notice_works": [],
+  "referenced_works": [],
+  "referenced_works_count": 0,
+  "related_works": [
+   "https://openalex.org/W7247811830",
+   "https://openalex.org/W4416975294",
+   "https://openalex.org/W7119659473",
+   "https://openalex.org/W7128540652",
+   "https://openalex.org/W1978457113",
+   "https://openalex.org/W4235219260",
+   "https://openalex.org/W2054252572",
+   "https://openalex.org/W2788757867",
+   "https://openalex.org/W4415240953",
+   "https://openalex.org/W2980622222"
+  ],
+  "reviewed_by_count": 0,
+  "study_designs": [],
+  "sustainable_development_goals": [],
+  "title": "Data from: Robust single-shot parity measurement of a bosonic mode",
+  "topics": [
+   {
+    "display_name": "Quantum Information and Cryptography",
+    "domain": {
+     "display_name": "Physical Sciences",
+     "id": "https://openalex.org/domains/3"
+    },
+    "field": {
+     "display_name": "Physics and Astronomy",
+     "id": "https://openalex.org/fields/31"
+    },
+    "id": "https://openalex.org/T10020",
+    "score": 0.8076000213623047,
+    "subfield": {
+     "display_name": "Atomic and Molecular Physics, and Optics",
+     "id": "https://openalex.org/subfields/3107"
+    }
+   },
+   {
+    "display_name": "Cold Atom Physics and Bose-Einstein Condensates",
+    "domain": {
+     "display_name": "Physical Sciences",
+     "id": "https://openalex.org/domains/3"
+    },
+    "field": {
+     "display_name": "Physics and Astronomy",
+     "id": "https://openalex.org/fields/31"
+    },
+    "id": "https://openalex.org/T10425",
+    "score": 0.05490000173449516,
+    "subfield": {
+     "display_name": "Atomic and Molecular Physics, and Optics",
+     "id": "https://openalex.org/subfields/3107"
+    }
+   },
+   {
+    "display_name": "Mechanical and Optical Resonators",
+    "domain": {
+     "display_name": "Physical Sciences",
+     "id": "https://openalex.org/domains/3"
+    },
+    "field": {
+     "display_name": "Physics and Astronomy",
+     "id": "https://openalex.org/fields/31"
+    },
+    "id": "https://openalex.org/T11449",
+    "score": 0.052000001072883606,
+    "subfield": {
+     "display_name": "Atomic and Molecular Physics, and Optics",
+     "id": "https://openalex.org/subfields/3107"
+    }
+   }
+  ],
+  "type": "dataset",
+  "updated_date": "2026-12-10T08:27:13.731797"
  }
 ]
