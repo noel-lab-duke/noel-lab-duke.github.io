@@ -196,7 +196,3 @@ Add one with an `include:` entry in overrides.yml if it belongs on the site.
 ## Records skipped by the filters in sources.yml
 
 - none
-
-## Warnings
-
--    crossref: no record for 10.7924/r4r605 (GET https://api.crossref.org/works/10.7924%2Fr4r605 failed: HTTP Error 404: Not Found)

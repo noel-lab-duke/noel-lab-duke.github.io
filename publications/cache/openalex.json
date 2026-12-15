@@ -1202,7 +1202,7 @@
    "value": 0.99900448
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3203972939",
-  "cited_by_count": 585,
+  "cited_by_count": 586,
   "cited_by_percentile_year": {
    "max": 100,
    "min": 99
@@ -1323,7 +1323,7 @@
   "countries_distinct_count": 1,
   "counts_by_year": [
    {
-    "cited_by_count": 104,
+    "cited_by_count": 105,
     "year": 2026
    },
    {
@@ -1386,7 +1386,7 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 30.8074,
+  "fwci": 30.7983,
   "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
@@ -1883,7 +1883,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-14T07:07:11.269271"
+  "updated_date": "2026-12-15T07:48:57.085620"
  },
  {
   "abstract_inverted_index": null,
@@ -7104,7 +7104,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": true,
    "is_in_top_1_percent": false,
-   "value": 0.97591484
+   "value": 0.9758458
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4214816530",
   "cited_by_count": 94,
@@ -7280,7 +7280,7 @@
    {
     "display_name": "University of Maryland",
     "id": "https://openalex.org/F4320310578",
-    "ror": "https://ror.org/01r0c1p88"
+    "ror": null
    },
    {
     "display_name": "Intelligence Advanced Research Projects Activity",
@@ -7313,7 +7313,7 @@
     "ror": "https://ror.org/05epdh915"
    }
   ],
-  "fwci": 5.5248,
+  "fwci": 5.5047,
   "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
@@ -7675,7 +7675,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-11T08:11:17.765722"
+  "updated_date": "2026-12-15T07:48:57.085620"
  },
  {
   "abstract_inverted_index": {
@@ -33833,51 +33833,38 @@
   ],
   "awards": [],
   "best_oa_location": {
-   "doi": "https://doi.org/10.1088/0953-4075/48/20/205002",
-   "id": "doi:10.1088/0953-4075/48/20/205002",
-   "is_accepted": true,
+   "doi": "https://doi.org/10.48550/arxiv.1412.3551",
+   "id": "pmh:oai:arXiv.org:1412.3551",
+   "is_accepted": false,
    "is_oa": true,
-   "is_published": true,
-   "landing_page_url": "https://doi.org/10.1088/0953-4075/48/20/205002",
+   "is_published": false,
+   "landing_page_url": "http://arxiv.org/abs/1412.3551",
    "license": null,
    "license_id": null,
-   "pdf_url": "https://iopscience.iop.org/article/10.1088/0953-4075/48/20/205002/pdf",
-   "raw_source_name": "Journal of Physics B: Atomic, Molecular and Optical Physics",
-   "raw_type": "journal-article",
+   "pdf_url": "https://arxiv.org/pdf/1412.3551",
+   "raw_source_name": null,
+   "raw_type": "text",
    "source": {
-    "display_name": "Journal of Physics B Atomic Molecular and Optical Physics",
-    "host_organization": "https://openalex.org/P4310320083",
+    "display_name": "arXiv",
+    "host_organization": "https://openalex.org/I4402554005",
     "host_organization_lineage": [
-     "https://openalex.org/P4310320083",
-     "https://openalex.org/P4310311669"
+     "https://openalex.org/I4402554005"
     ],
-    "host_organization_lineage_names": [
-     "IOP Publishing",
-     "Institute of Physics"
-    ],
-    "host_organization_name": "IOP Publishing",
-    "id": "https://openalex.org/S108417319",
-    "is_core": true,
+    "host_organization_lineage_names": [],
+    "host_organization_name": "arXiv",
+    "id": "https://openalex.org/S4306400194",
+    "is_core": false,
     "is_in_doaj": false,
-    "is_oa": false,
+    "is_oa": true,
     "is_suspected_hijacked": false,
     "issn": [
-     "0953-4075",
-     "1361-6455"
+     "2331-8422"
     ],
-    "issn_l": "0953-4075",
-    "listed_in": [
-     "cwts-core",
-     "dongbi-c",
-     "jufo-1",
-     "norway-1",
-     "poland-70",
-     "russia-white-list-2",
-     "vabb-shw"
-    ],
-    "type": "journal"
+    "issn_l": "2331-8422",
+    "listed_in": [],
+    "type": "repository"
    },
-   "version": "publishedVersion"
+   "version": "submittedVersion"
   },
   "biblio": {
    "first_page": "205002",
@@ -33889,7 +33876,7 @@
   "citation_normalized_percentile": {
    "is_in_top_10_percent": false,
    "is_in_top_1_percent": false,
-   "value": 0.67102201
+   "value": 0.6700443
   },
   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1739739489",
   "cited_by_count": 15,
@@ -34129,7 +34116,7 @@
     "ror": "https://ror.org/000dswa46"
    }
   ],
-  "fwci": 0.8679,
+  "fwci": 0.8652,
   "has_ai_disclosure": false,
   "has_content": {
    "grobid_xml": true,
@@ -34202,12 +34189,12 @@
     "doi": "https://doi.org/10.1088/0953-4075/48/20/205002",
     "id": "doi:10.1088/0953-4075/48/20/205002",
     "is_accepted": true,
-    "is_oa": true,
+    "is_oa": false,
     "is_published": true,
     "landing_page_url": "https://doi.org/10.1088/0953-4075/48/20/205002",
     "license": null,
     "license_id": null,
-    "pdf_url": "https://iopscience.iop.org/article/10.1088/0953-4075/48/20/205002/pdf",
+    "pdf_url": null,
     "raw_source_name": "Journal of Physics B: Atomic, Molecular and Optical Physics",
     "raw_type": "journal-article",
     "source": {
@@ -34317,20 +34304,20 @@
   "open_access": {
    "any_repository_has_fulltext": true,
    "is_oa": true,
-   "oa_status": "bronze",
-   "oa_url": "https://iopscience.iop.org/article/10.1088/0953-4075/48/20/205002/pdf"
+   "oa_status": "green",
+   "oa_url": "https://arxiv.org/pdf/1412.3551"
   },
   "parent_works": [],
   "primary_location": {
    "doi": "https://doi.org/10.1088/0953-4075/48/20/205002",
    "id": "doi:10.1088/0953-4075/48/20/205002",
    "is_accepted": true,
-   "is_oa": true,
+   "is_oa": false,
    "is_published": true,
    "landing_page_url": "https://doi.org/10.1088/0953-4075/48/20/205002",
    "license": null,
    "license_id": null,
-   "pdf_url": "https://iopscience.iop.org/article/10.1088/0953-4075/48/20/205002/pdf",
+   "pdf_url": null,
    "raw_source_name": "Journal of Physics B: Atomic, Molecular and Optical Physics",
    "raw_type": "journal-article",
    "source": {
@@ -34489,7 +34476,7 @@
    }
   ],
   "type": "article",
-  "updated_date": "2026-12-13T07:27:06.082647"
+  "updated_date": "2026-12-15T07:48:57.085620"
  },
  {
   "abstract_inverted_index": {
