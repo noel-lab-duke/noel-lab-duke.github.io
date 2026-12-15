@@ -107,6 +107,16 @@ p { margin: 0 0 1em; }
 .link-row { display: flex; flex-wrap: wrap; gap: 12px 28px; }
 @media (max-width: 720px) { .section-head { grid-template-columns: 1fr; gap: 10px; } }
 
+/* ── announcement band (_data/announcements.yml) ────────── */
+.announce { background: var(--navy); color: #fff; }
+.announce-inner { display: flex; align-items: baseline; gap: 10px 20px; padding-top: 14px; padding-bottom: 14px; }
+.announce-label { flex: none; font: 500 11px/1.4 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+.announce-body { font-size: 15px; line-height: 1.55; }
+.announce-body p { margin: 0; }
+.announce-body a { color: #fff; text-decoration-color: var(--gold); }
+.announce-body a:hover { color: var(--gold); }
+@media (max-width: 720px) { .announce-inner { flex-direction: column; gap: 4px; } }
+
 /* ── home ───────────────────────────────────────────────── */
 .hero { padding: clamp(40px, 7vw, 88px) 0 clamp(40px, 6vw, 72px); }
 .hero-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: clamp(32px, 4vw, 56px); align-items: end; }

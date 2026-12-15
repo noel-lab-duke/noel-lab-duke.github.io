@@ -1,0 +1,16 @@
+{%- comment -%}
+  Live announcements from _data/announcements.yml. include.page = "contact" shows only
+  those marked `contact: true`.
+{%- endcomment -%}
+{%- assign today = site.time | date: "%Y-%m-%d" -%}
+{%- for a in site.data.announcements -%}
+  {%- assign until = a.until | date: "%Y-%m-%d" -%}
+  {%- if until < today %}{% continue %}{% endif -%}
+  {%- if include.page == "contact" and a.contact != true %}{% continue %}{% endif %}
+<aside class="announce" aria-label="Announcement">
+  <div class="wrap announce-inner">
+    <span class="announce-label">{{ a.label | default: "Announcement" }}</span>
+    <div class="announce-body">{{ a.body | markdownify }}</div>
+  </div>
+</aside>
+{%- endfor -%}

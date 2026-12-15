@@ -9,6 +9,8 @@ body_class: home
 {%- assign places = talks | where_exp: "t", "t.location != 'Online'" | map: "location" | uniq -%}
 {%- assign current = site.people | where_exp: "p", "p.alumni != true" -%}
 
+{% include announcements.html %}
+
 <section class="hero">
   <div class="wrap">
     <div class="hero-grid">

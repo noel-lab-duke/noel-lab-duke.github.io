@@ -8,6 +8,15 @@
 #   image:  picture in images/news/ (optional)
 #   body:   text; Markdown works (optional). Use `body: |` for several paragraphs.
 
+- date: 2026-12-15
+  title: "IC postdoc fellowship: apply with the Noel Lab"
+  url: https://orise.orau.gov/icpostdoc/postdoc-research/current-research-opportunities.html
+  body: >-
+    The Noel lab is open to working with eligible candidates on an IC postdoc fellowship
+    application. Interested recent graduates or current PhD students should contact
+    [Dr. Noel](mailto:crystal.noel@duke.edu) directly with the proposed topic of research by
+    January 1, 2027.
+
 - date: 2026-12-04
   title: "New paper: Robust single-shot parity measurement of a bosonic mode"
   type: paper

@@ -1,0 +1,14 @@
+# Announcements shown in a band at the top of the home page (and the Contact page, when
+# `contact: true`). Each one disappears on its own after `until` (YYYY-MM-DD); the site
+# rebuilds every Monday, so it can stay up to a week past that unless someone rebuilds sooner.
+# Delete old ones whenever. Markdown works in `body`.
+
+- until: 2027-01-01
+  label: Postdoc fellowship
+  contact: true
+  body: >-
+    The Noel lab is open to working with eligible candidates on an
+    [IC postdoc fellowship](https://orise.orau.gov/icpostdoc/postdoc-research/current-research-opportunities.html)
+    application. Interested recent graduates or current PhD students should contact
+    [Dr. Noel](mailto:crystal.noel@duke.edu) directly with the proposed topic of research by
+    January 1, 2027.

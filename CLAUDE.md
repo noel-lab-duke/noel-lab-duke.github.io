@@ -81,6 +81,10 @@ Started 2026-12-02 by Joseph Ryan; Crystal Noel (PI) asked for the Hudson Group 
 - Home hero (2026-12-04): two group photos (Dec 2026, atrium stairs) as a slides.html click-through
   (`variant="hero"`, 4:3), listed in `_data/home.yml`; the first is also the og:image. The older
   portrait group photo (hero-lab.webp) stays in the gallery.
+- Announcements (2026-12-15): `_data/announcements.yml` → navy band above the home hero (and the
+  Contact page with `contact: true`), hidden by Liquid after `until`; weekly Monday rebuild means up
+  to a week of lag. First one: Crystal's IC postdoc fellowship call (ORISE link), until 2027-01-01,
+  also a news item.
 - News items announcing a paper carry `type: paper` (home card badge "Paper").
 - Avoid "small team" wording (user asked). The AI disclosure deliberately has no "please
   verify" sentence.
